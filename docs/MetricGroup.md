@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **Description** | Pointer to **string** |  | [optional] 
 **Id** | Pointer to **string** |  | [optional] 
 **UnitKindOfQuantity** | Pointer to **string** |  | [optional] 
+**Labels** | Pointer to [**[]MetricGroupLabel**](MetricGroupLabel.md) | The group&#39;s labels. Returned by search and by the metric group write endpoints; ignored on input.  | [optional] [readonly] 
 **Match** | Pointer to [**Match**](Match.md) |  | [optional] [default to UNIQUE]
 
 ## Methods
@@ -128,6 +129,31 @@ SetUnitKindOfQuantity sets UnitKindOfQuantity field to given value.
 `func (o *MetricGroup) HasUnitKindOfQuantity() bool`
 
 HasUnitKindOfQuantity returns a boolean if a field has been set.
+
+### GetLabels
+
+`func (o *MetricGroup) GetLabels() []MetricGroupLabel`
+
+GetLabels returns the Labels field if non-nil, zero value otherwise.
+
+### GetLabelsOk
+
+`func (o *MetricGroup) GetLabelsOk() (*[]MetricGroupLabel, bool)`
+
+GetLabelsOk returns a tuple with the Labels field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLabels
+
+`func (o *MetricGroup) SetLabels(v []MetricGroupLabel)`
+
+SetLabels sets Labels field to given value.
+
+### HasLabels
+
+`func (o *MetricGroup) HasLabels() bool`
+
+HasLabels returns a boolean if a field has been set.
 
 ### GetMatch
 

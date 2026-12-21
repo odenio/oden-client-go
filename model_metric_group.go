@@ -24,6 +24,8 @@ type MetricGroup struct {
 	Description *string `json:"description,omitempty"`
 	Id *string `json:"id,omitempty"`
 	UnitKindOfQuantity *string `json:"unit_kind_of_quantity,omitempty"`
+	// The group's labels. Returned by search and by the metric group write endpoints; ignored on input. 
+	Labels []MetricGroupLabel `json:"labels,omitempty"`
 	Match *Match `json:"match,omitempty"`
 }
 
@@ -176,6 +178,38 @@ func (o *MetricGroup) SetUnitKindOfQuantity(v string) {
 	o.UnitKindOfQuantity = &v
 }
 
+// GetLabels returns the Labels field value if set, zero value otherwise.
+func (o *MetricGroup) GetLabels() []MetricGroupLabel {
+	if o == nil || IsNil(o.Labels) {
+		var ret []MetricGroupLabel
+		return ret
+	}
+	return o.Labels
+}
+
+// GetLabelsOk returns a tuple with the Labels field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *MetricGroup) GetLabelsOk() ([]MetricGroupLabel, bool) {
+	if o == nil || IsNil(o.Labels) {
+		return nil, false
+	}
+	return o.Labels, true
+}
+
+// HasLabels returns a boolean if a field has been set.
+func (o *MetricGroup) HasLabels() bool {
+	if o != nil && !IsNil(o.Labels) {
+		return true
+	}
+
+	return false
+}
+
+// SetLabels gets a reference to the given []MetricGroupLabel and assigns it to the Labels field.
+func (o *MetricGroup) SetLabels(v []MetricGroupLabel) {
+	o.Labels = v
+}
+
 // GetMatch returns the Match field value if set, zero value otherwise.
 func (o *MetricGroup) GetMatch() Match {
 	if o == nil || IsNil(o.Match) {
@@ -229,6 +263,9 @@ func (o MetricGroup) ToMap() (map[string]interface{}, error) {
 	}
 	if !IsNil(o.UnitKindOfQuantity) {
 		toSerialize["unit_kind_of_quantity"] = o.UnitKindOfQuantity
+	}
+	if !IsNil(o.Labels) {
+		toSerialize["labels"] = o.Labels
 	}
 	if !IsNil(o.Match) {
 		toSerialize["match"] = o.Match
