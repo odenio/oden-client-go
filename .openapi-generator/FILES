@@ -39,6 +39,7 @@ docs/DashboardExecuteResultRange.md
 docs/DashboardsAPI.md
 docs/DeleteMetricGroupRequest.md
 docs/DeleteMetricsRequest.md
+docs/Device.md
 docs/Factory.md
 docs/GenericError.md
 docs/Interval.md
@@ -50,6 +51,7 @@ docs/IntervalType.md
 docs/IntervalTypeSet.md
 docs/IntervalsAPI.md
 docs/Line.md
+docs/Machine.md
 docs/MachineGroupsAPI.md
 docs/MaintenanceWorkOrder.md
 docs/MaintenanceWorkOrdersAPI.md
@@ -77,13 +79,19 @@ docs/RunMetadata.md
 docs/ScrapYieldData.md
 docs/ScrapYieldDataAPI.md
 docs/ScrapYieldSchema.md
+docs/SearchDevicesRequest.md
 docs/SearchLines400Response.md
 docs/SearchLines409Response.md
 docs/SearchLines500Response.md
+docs/SearchMachinesRequest.md
 docs/SearchMaintenanceWorkOrdersRequest.md
 docs/SearchMetricsRequest.md
 docs/SearchMetricsRequestMachine.md
 docs/SearchScrapYieldRequest.md
+docs/SetDeviceRequest.md
+docs/SetFactoryRequest.md
+docs/SetLineRequest.md
+docs/SetMachineRequest.md
 docs/SetMetricGroupLabelsRequest.md
 docs/SetMetricGroupMappingsRequest.md
 docs/SetMetricGroupRequest.md
@@ -104,6 +112,7 @@ docs/StatesAPI.md
 docs/Target.md
 docs/TargetsAPI.md
 docs/Unit.md
+docs/WorkflowMode.md
 git_push.sh
 go.mod
 go.sum
@@ -126,6 +135,7 @@ model_dashboard_execute_result.go
 model_dashboard_execute_result_range.go
 model_delete_metric_group_request.go
 model_delete_metrics_request.go
+model_device.go
 model_factory.go
 model_generic_error.go
 model_interval.go
@@ -136,6 +146,7 @@ model_interval_metadata.go
 model_interval_type.go
 model_interval_type_set.go
 model_line.go
+model_machine.go
 model_maintenance_work_order.go
 model_match.go
 model_metric.go
@@ -153,13 +164,19 @@ model_quality_test_.go
 model_run_metadata.go
 model_scrap_yield_data.go
 model_scrap_yield_schema.go
+model_search_devices_request.go
 model_search_lines_400_response.go
 model_search_lines_409_response.go
 model_search_lines_500_response.go
+model_search_machines_request.go
 model_search_maintenance_work_orders_request.go
 model_search_metrics_request.go
 model_search_metrics_request_machine.go
 model_search_scrap_yield_request.go
+model_set_device_request.go
+model_set_factory_request.go
+model_set_line_request.go
+model_set_machine_request.go
 model_set_metric_group_labels_request.go
 model_set_metric_group_mappings_request.go
 model_set_metric_group_request.go
@@ -178,6 +195,7 @@ model_state_reason_search.go
 model_state_reason_set.go
 model_target.go
 model_unit.go
+model_workflow_mode.go
 response.go
 test/api_dashboards_test.go
 test/api_intervals_test.go

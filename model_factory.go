@@ -24,6 +24,9 @@ type Factory struct {
 	Name *string `json:"name,omitempty"`
 	SecondaryName NullableString `json:"secondary_name,omitempty"`
 	Timezone *string `json:"timezone,omitempty"`
+	OrganizationId *string `json:"organization_id,omitempty"`
+	// Hidden factories are kept but not shown to users.
+	Visible *bool `json:"visible,omitempty"`
 	Match *Match `json:"match,omitempty"`
 }
 
@@ -186,6 +189,70 @@ func (o *Factory) SetTimezone(v string) {
 	o.Timezone = &v
 }
 
+// GetOrganizationId returns the OrganizationId field value if set, zero value otherwise.
+func (o *Factory) GetOrganizationId() string {
+	if o == nil || IsNil(o.OrganizationId) {
+		var ret string
+		return ret
+	}
+	return *o.OrganizationId
+}
+
+// GetOrganizationIdOk returns a tuple with the OrganizationId field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *Factory) GetOrganizationIdOk() (*string, bool) {
+	if o == nil || IsNil(o.OrganizationId) {
+		return nil, false
+	}
+	return o.OrganizationId, true
+}
+
+// HasOrganizationId returns a boolean if a field has been set.
+func (o *Factory) HasOrganizationId() bool {
+	if o != nil && !IsNil(o.OrganizationId) {
+		return true
+	}
+
+	return false
+}
+
+// SetOrganizationId gets a reference to the given string and assigns it to the OrganizationId field.
+func (o *Factory) SetOrganizationId(v string) {
+	o.OrganizationId = &v
+}
+
+// GetVisible returns the Visible field value if set, zero value otherwise.
+func (o *Factory) GetVisible() bool {
+	if o == nil || IsNil(o.Visible) {
+		var ret bool
+		return ret
+	}
+	return *o.Visible
+}
+
+// GetVisibleOk returns a tuple with the Visible field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *Factory) GetVisibleOk() (*bool, bool) {
+	if o == nil || IsNil(o.Visible) {
+		return nil, false
+	}
+	return o.Visible, true
+}
+
+// HasVisible returns a boolean if a field has been set.
+func (o *Factory) HasVisible() bool {
+	if o != nil && !IsNil(o.Visible) {
+		return true
+	}
+
+	return false
+}
+
+// SetVisible gets a reference to the given bool and assigns it to the Visible field.
+func (o *Factory) SetVisible(v bool) {
+	o.Visible = &v
+}
+
 // GetMatch returns the Match field value if set, zero value otherwise.
 func (o *Factory) GetMatch() Match {
 	if o == nil || IsNil(o.Match) {
@@ -239,6 +306,12 @@ func (o Factory) ToMap() (map[string]interface{}, error) {
 	}
 	if !IsNil(o.Timezone) {
 		toSerialize["timezone"] = o.Timezone
+	}
+	if !IsNil(o.OrganizationId) {
+		toSerialize["organization_id"] = o.OrganizationId
+	}
+	if !IsNil(o.Visible) {
+		toSerialize["visible"] = o.Visible
 	}
 	if !IsNil(o.Match) {
 		toSerialize["match"] = o.Match

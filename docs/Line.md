@@ -8,6 +8,10 @@ Name | Type | Description | Notes
 **Name** | Pointer to **string** |  | [optional] 
 **SecondaryName** | Pointer to **string** |  | [optional] 
 **Factory** | Pointer to [**Factory**](Factory.md) |  | [optional] 
+**Visible** | Pointer to **bool** | Hidden lines are kept but not shown to users. | [optional] 
+**WorkflowRuns** | Pointer to [**WorkflowMode**](WorkflowMode.md) |  | [optional] 
+**WorkflowBatches** | Pointer to [**WorkflowMode**](WorkflowMode.md) |  | [optional] 
+**WorkflowStates** | Pointer to [**WorkflowMode**](WorkflowMode.md) |  | [optional] 
 **Match** | Pointer to [**Match**](Match.md) |  | [optional] [default to UNIQUE]
 
 ## Methods
@@ -128,6 +132,106 @@ SetFactory sets Factory field to given value.
 `func (o *Line) HasFactory() bool`
 
 HasFactory returns a boolean if a field has been set.
+
+### GetVisible
+
+`func (o *Line) GetVisible() bool`
+
+GetVisible returns the Visible field if non-nil, zero value otherwise.
+
+### GetVisibleOk
+
+`func (o *Line) GetVisibleOk() (*bool, bool)`
+
+GetVisibleOk returns a tuple with the Visible field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetVisible
+
+`func (o *Line) SetVisible(v bool)`
+
+SetVisible sets Visible field to given value.
+
+### HasVisible
+
+`func (o *Line) HasVisible() bool`
+
+HasVisible returns a boolean if a field has been set.
+
+### GetWorkflowRuns
+
+`func (o *Line) GetWorkflowRuns() WorkflowMode`
+
+GetWorkflowRuns returns the WorkflowRuns field if non-nil, zero value otherwise.
+
+### GetWorkflowRunsOk
+
+`func (o *Line) GetWorkflowRunsOk() (*WorkflowMode, bool)`
+
+GetWorkflowRunsOk returns a tuple with the WorkflowRuns field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetWorkflowRuns
+
+`func (o *Line) SetWorkflowRuns(v WorkflowMode)`
+
+SetWorkflowRuns sets WorkflowRuns field to given value.
+
+### HasWorkflowRuns
+
+`func (o *Line) HasWorkflowRuns() bool`
+
+HasWorkflowRuns returns a boolean if a field has been set.
+
+### GetWorkflowBatches
+
+`func (o *Line) GetWorkflowBatches() WorkflowMode`
+
+GetWorkflowBatches returns the WorkflowBatches field if non-nil, zero value otherwise.
+
+### GetWorkflowBatchesOk
+
+`func (o *Line) GetWorkflowBatchesOk() (*WorkflowMode, bool)`
+
+GetWorkflowBatchesOk returns a tuple with the WorkflowBatches field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetWorkflowBatches
+
+`func (o *Line) SetWorkflowBatches(v WorkflowMode)`
+
+SetWorkflowBatches sets WorkflowBatches field to given value.
+
+### HasWorkflowBatches
+
+`func (o *Line) HasWorkflowBatches() bool`
+
+HasWorkflowBatches returns a boolean if a field has been set.
+
+### GetWorkflowStates
+
+`func (o *Line) GetWorkflowStates() WorkflowMode`
+
+GetWorkflowStates returns the WorkflowStates field if non-nil, zero value otherwise.
+
+### GetWorkflowStatesOk
+
+`func (o *Line) GetWorkflowStatesOk() (*WorkflowMode, bool)`
+
+GetWorkflowStatesOk returns a tuple with the WorkflowStates field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetWorkflowStates
+
+`func (o *Line) SetWorkflowStates(v WorkflowMode)`
+
+SetWorkflowStates sets WorkflowStates field to given value.
+
+### HasWorkflowStates
+
+`func (o *Line) HasWorkflowStates() bool`
+
+HasWorkflowStates returns a boolean if a field has been set.
 
 ### GetMatch
 

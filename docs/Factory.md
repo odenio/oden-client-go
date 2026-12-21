@@ -8,6 +8,8 @@ Name | Type | Description | Notes
 **Name** | Pointer to **string** |  | [optional] 
 **SecondaryName** | Pointer to **NullableString** |  | [optional] 
 **Timezone** | Pointer to **string** |  | [optional] 
+**OrganizationId** | Pointer to **string** |  | [optional] [readonly] 
+**Visible** | Pointer to **bool** | Hidden factories are kept but not shown to users. | [optional] 
 **Match** | Pointer to [**Match**](Match.md) |  | [optional] [default to UNIQUE]
 
 ## Methods
@@ -138,6 +140,56 @@ SetTimezone sets Timezone field to given value.
 `func (o *Factory) HasTimezone() bool`
 
 HasTimezone returns a boolean if a field has been set.
+
+### GetOrganizationId
+
+`func (o *Factory) GetOrganizationId() string`
+
+GetOrganizationId returns the OrganizationId field if non-nil, zero value otherwise.
+
+### GetOrganizationIdOk
+
+`func (o *Factory) GetOrganizationIdOk() (*string, bool)`
+
+GetOrganizationIdOk returns a tuple with the OrganizationId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetOrganizationId
+
+`func (o *Factory) SetOrganizationId(v string)`
+
+SetOrganizationId sets OrganizationId field to given value.
+
+### HasOrganizationId
+
+`func (o *Factory) HasOrganizationId() bool`
+
+HasOrganizationId returns a boolean if a field has been set.
+
+### GetVisible
+
+`func (o *Factory) GetVisible() bool`
+
+GetVisible returns the Visible field if non-nil, zero value otherwise.
+
+### GetVisibleOk
+
+`func (o *Factory) GetVisibleOk() (*bool, bool)`
+
+GetVisibleOk returns a tuple with the Visible field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetVisible
+
+`func (o *Factory) SetVisible(v bool)`
+
+SetVisible sets Visible field to given value.
+
+### HasVisible
+
+`func (o *Factory) HasVisible() bool`
+
+HasVisible returns a boolean if a field has been set.
 
 ### GetMatch
 

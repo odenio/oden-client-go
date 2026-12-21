@@ -24,6 +24,11 @@ type Line struct {
 	Name *string `json:"name,omitempty"`
 	SecondaryName *string `json:"secondary_name,omitempty"`
 	Factory *Factory `json:"factory,omitempty"`
+	// Hidden lines are kept but not shown to users.
+	Visible *bool `json:"visible,omitempty"`
+	WorkflowRuns *WorkflowMode `json:"workflow_runs,omitempty"`
+	WorkflowBatches *WorkflowMode `json:"workflow_batches,omitempty"`
+	WorkflowStates *WorkflowMode `json:"workflow_states,omitempty"`
 	Match *Match `json:"match,omitempty"`
 }
 
@@ -176,6 +181,134 @@ func (o *Line) SetFactory(v Factory) {
 	o.Factory = &v
 }
 
+// GetVisible returns the Visible field value if set, zero value otherwise.
+func (o *Line) GetVisible() bool {
+	if o == nil || IsNil(o.Visible) {
+		var ret bool
+		return ret
+	}
+	return *o.Visible
+}
+
+// GetVisibleOk returns a tuple with the Visible field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *Line) GetVisibleOk() (*bool, bool) {
+	if o == nil || IsNil(o.Visible) {
+		return nil, false
+	}
+	return o.Visible, true
+}
+
+// HasVisible returns a boolean if a field has been set.
+func (o *Line) HasVisible() bool {
+	if o != nil && !IsNil(o.Visible) {
+		return true
+	}
+
+	return false
+}
+
+// SetVisible gets a reference to the given bool and assigns it to the Visible field.
+func (o *Line) SetVisible(v bool) {
+	o.Visible = &v
+}
+
+// GetWorkflowRuns returns the WorkflowRuns field value if set, zero value otherwise.
+func (o *Line) GetWorkflowRuns() WorkflowMode {
+	if o == nil || IsNil(o.WorkflowRuns) {
+		var ret WorkflowMode
+		return ret
+	}
+	return *o.WorkflowRuns
+}
+
+// GetWorkflowRunsOk returns a tuple with the WorkflowRuns field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *Line) GetWorkflowRunsOk() (*WorkflowMode, bool) {
+	if o == nil || IsNil(o.WorkflowRuns) {
+		return nil, false
+	}
+	return o.WorkflowRuns, true
+}
+
+// HasWorkflowRuns returns a boolean if a field has been set.
+func (o *Line) HasWorkflowRuns() bool {
+	if o != nil && !IsNil(o.WorkflowRuns) {
+		return true
+	}
+
+	return false
+}
+
+// SetWorkflowRuns gets a reference to the given WorkflowMode and assigns it to the WorkflowRuns field.
+func (o *Line) SetWorkflowRuns(v WorkflowMode) {
+	o.WorkflowRuns = &v
+}
+
+// GetWorkflowBatches returns the WorkflowBatches field value if set, zero value otherwise.
+func (o *Line) GetWorkflowBatches() WorkflowMode {
+	if o == nil || IsNil(o.WorkflowBatches) {
+		var ret WorkflowMode
+		return ret
+	}
+	return *o.WorkflowBatches
+}
+
+// GetWorkflowBatchesOk returns a tuple with the WorkflowBatches field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *Line) GetWorkflowBatchesOk() (*WorkflowMode, bool) {
+	if o == nil || IsNil(o.WorkflowBatches) {
+		return nil, false
+	}
+	return o.WorkflowBatches, true
+}
+
+// HasWorkflowBatches returns a boolean if a field has been set.
+func (o *Line) HasWorkflowBatches() bool {
+	if o != nil && !IsNil(o.WorkflowBatches) {
+		return true
+	}
+
+	return false
+}
+
+// SetWorkflowBatches gets a reference to the given WorkflowMode and assigns it to the WorkflowBatches field.
+func (o *Line) SetWorkflowBatches(v WorkflowMode) {
+	o.WorkflowBatches = &v
+}
+
+// GetWorkflowStates returns the WorkflowStates field value if set, zero value otherwise.
+func (o *Line) GetWorkflowStates() WorkflowMode {
+	if o == nil || IsNil(o.WorkflowStates) {
+		var ret WorkflowMode
+		return ret
+	}
+	return *o.WorkflowStates
+}
+
+// GetWorkflowStatesOk returns a tuple with the WorkflowStates field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *Line) GetWorkflowStatesOk() (*WorkflowMode, bool) {
+	if o == nil || IsNil(o.WorkflowStates) {
+		return nil, false
+	}
+	return o.WorkflowStates, true
+}
+
+// HasWorkflowStates returns a boolean if a field has been set.
+func (o *Line) HasWorkflowStates() bool {
+	if o != nil && !IsNil(o.WorkflowStates) {
+		return true
+	}
+
+	return false
+}
+
+// SetWorkflowStates gets a reference to the given WorkflowMode and assigns it to the WorkflowStates field.
+func (o *Line) SetWorkflowStates(v WorkflowMode) {
+	o.WorkflowStates = &v
+}
+
 // GetMatch returns the Match field value if set, zero value otherwise.
 func (o *Line) GetMatch() Match {
 	if o == nil || IsNil(o.Match) {
@@ -229,6 +362,18 @@ func (o Line) ToMap() (map[string]interface{}, error) {
 	}
 	if !IsNil(o.Factory) {
 		toSerialize["factory"] = o.Factory
+	}
+	if !IsNil(o.Visible) {
+		toSerialize["visible"] = o.Visible
+	}
+	if !IsNil(o.WorkflowRuns) {
+		toSerialize["workflow_runs"] = o.WorkflowRuns
+	}
+	if !IsNil(o.WorkflowBatches) {
+		toSerialize["workflow_batches"] = o.WorkflowBatches
+	}
+	if !IsNil(o.WorkflowStates) {
+		toSerialize["workflow_states"] = o.WorkflowStates
 	}
 	if !IsNil(o.Match) {
 		toSerialize["match"] = o.Match
