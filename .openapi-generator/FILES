@@ -47,6 +47,7 @@ docs/DeleteCalculatedMetricRequest.md
 docs/DeleteMetricGroupRequest.md
 docs/DeleteMetricIntervalTypeMappingRequest.md
 docs/DeleteMetricsRequest.md
+docs/DeleteStateReasonsRequest.md
 docs/Device.md
 docs/Factory.md
 docs/GenericError.md
@@ -138,6 +139,7 @@ docs/StatesAPI.md
 docs/Target.md
 docs/TargetsAPI.md
 docs/Unit.md
+docs/UpdateStateReasonsRequest.md
 docs/WindowedMetric.md
 docs/WindowedMetricSourceMetricsInner.md
 docs/WindowedMetricTemplateFunction.md
@@ -169,6 +171,7 @@ model_delete_calculated_metric_request.go
 model_delete_metric_group_request.go
 model_delete_metric_interval_type_mapping_request.go
 model_delete_metrics_request.go
+model_delete_state_reasons_request.go
 model_device.go
 model_factory.go
 model_generic_error.go
@@ -246,6 +249,7 @@ model_state_reason_search.go
 model_state_reason_set.go
 model_target.go
 model_unit.go
+model_update_state_reasons_request.go
 model_windowed_metric.go
 model_windowed_metric_source_metrics_inner.go
 model_windowed_metric_template_function.go

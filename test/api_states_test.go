@@ -22,6 +22,30 @@ func Test_oden_StatesAPIService(t *testing.T) {
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
 
+	t.Run("Test StatesAPIService DeleteStateCategory", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.StatesAPI.DeleteStateCategory(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test StatesAPIService DeleteStateReasons", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.StatesAPI.DeleteStateReasons(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test StatesAPIService SearchStateCategories", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
@@ -63,6 +87,18 @@ func Test_oden_StatesAPIService(t *testing.T) {
 		t.Skip("skip test")  // remove to run test
 
 		resp, httpRes, err := apiClient.StatesAPI.SetStateReasons(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test StatesAPIService UpdateStateReasons", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.StatesAPI.UpdateStateReasons(context.Background()).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)
