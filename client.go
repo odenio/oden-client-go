@@ -66,6 +66,8 @@ type APIClient struct {
 
 	OQLAPI *OQLAPIService
 
+	ProcessAIAPI *ProcessAIAPIService
+
 	ProductAttributesAPI *ProductAttributesAPIService
 
 	ProductMappingsAPI *ProductMappingsAPIService
@@ -107,6 +109,7 @@ func NewAPIClient(cfg *Configuration) *APIClient {
 	c.MetricGroupsAPI = (*MetricGroupsAPIService)(&c.common)
 	c.MetricsAPI = (*MetricsAPIService)(&c.common)
 	c.OQLAPI = (*OQLAPIService)(&c.common)
+	c.ProcessAIAPI = (*ProcessAIAPIService)(&c.common)
 	c.ProductAttributesAPI = (*ProductAttributesAPIService)(&c.common)
 	c.ProductMappingsAPI = (*ProductMappingsAPIService)(&c.common)
 	c.ProductsAPI = (*ProductsAPIService)(&c.common)

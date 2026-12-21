@@ -11,6 +11,7 @@ api_maintenance_work_orders.go
 api_metric_groups.go
 api_metrics.go
 api_oql.go
+api_process_ai.go
 api_product_attributes.go
 api_product_mappings.go
 api_products.go
@@ -49,6 +50,7 @@ docs/DeleteMetricsRequest.md
 docs/Device.md
 docs/Factory.md
 docs/GenericError.md
+docs/GetProcessAiConfigRequest.md
 docs/Interval.md
 docs/IntervalBulkCreate.md
 docs/IntervalBulkDelete.md
@@ -76,6 +78,8 @@ docs/MetricsAPI.md
 docs/OQLAPI.md
 docs/OQLQuery.md
 docs/ParameterError.md
+docs/ProcessAIAPI.md
+docs/ProcessAIConfig.md
 docs/Product.md
 docs/ProductAttribute.md
 docs/ProductAttributesAPI.md
@@ -99,6 +103,7 @@ docs/SearchMachinesRequest.md
 docs/SearchMaintenanceWorkOrdersRequest.md
 docs/SearchMetricIntervalTypeMappingsRequest.md
 docs/SearchMetricsRequest.md
+docs/SearchProcessAiConfigRevisionsRequest.md
 docs/SearchScrapYieldRequest.md
 docs/SearchWindowedMetricTemplateFunctionsRequest.md
 docs/SetCalculatedMetricRequest.md
@@ -117,6 +122,7 @@ docs/SetMetricIntervalTypeMappingRequest.md
 docs/SetMetricsRequest.md
 docs/SetMetricsRequestMetricsInner.md
 docs/SetPerformanceTargetRequest.md
+docs/SetProcessAiConfigRequest.md
 docs/SetScrapYieldRequest.md
 docs/StateCategory.md
 docs/StateCategoryDetail.md
@@ -166,6 +172,7 @@ model_delete_metrics_request.go
 model_device.go
 model_factory.go
 model_generic_error.go
+model_get_process_ai_config_request.go
 model_interval.go
 model_interval_bulk_create.go
 model_interval_bulk_delete.go
@@ -187,6 +194,7 @@ model_metric_interval_type_mapping.go
 model_metric_type.go
 model_oql_query.go
 model_parameter_error.go
+model_process_ai_config.go
 model_product.go
 model_product_attribute.go
 model_product_mapping.go
@@ -205,6 +213,7 @@ model_search_machines_request.go
 model_search_maintenance_work_orders_request.go
 model_search_metric_interval_type_mappings_request.go
 model_search_metrics_request.go
+model_search_process_ai_config_revisions_request.go
 model_search_scrap_yield_request.go
 model_search_windowed_metric_template_functions_request.go
 model_set_calculated_metric_request.go
@@ -223,6 +232,7 @@ model_set_metric_interval_type_mapping_request.go
 model_set_metrics_request.go
 model_set_metrics_request_metrics_inner.go
 model_set_performance_target_request.go
+model_set_process_ai_config_request.go
 model_set_scrap_yield_request.go
 model_state_category.go
 model_state_category_detail.go
@@ -249,6 +259,7 @@ test/api_maintenance_work_orders_test.go
 test/api_metric_groups_test.go
 test/api_metrics_test.go
 test/api_oql_test.go
+test/api_process_ai_test.go
 test/api_product_attributes_test.go
 test/api_product_mappings_test.go
 test/api_products_test.go

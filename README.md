@@ -206,6 +206,9 @@ Class | Method | HTTP request | Description
 *MetricsAPI* | [**SearchMetrics**](docs/MetricsAPI.md#searchmetrics) | **Post** /v2/metrics/search | Search metrics on a line
 *MetricsAPI* | [**SetMetrics**](docs/MetricsAPI.md#setmetrics) | **Post** /v2/metrics/set | Create or update raw metrics on a line
 *OQLAPI* | [**RunOqlQuery**](docs/OQLAPI.md#runoqlquery) | **Post** /v2/oql/query | Run an OQL query
+*ProcessAIAPI* | [**GetProcessAiConfig**](docs/ProcessAIAPI.md#getprocessaiconfig) | **Post** /v2/process_ai_config/search | Get the Process AI config for a line
+*ProcessAIAPI* | [**SearchProcessAiConfigRevisions**](docs/ProcessAIAPI.md#searchprocessaiconfigrevisions) | **Post** /v2/process_ai_config_revisions/search | List revisions of a line&#39;s Process AI config
+*ProcessAIAPI* | [**SetProcessAiConfig**](docs/ProcessAIAPI.md#setprocessaiconfig) | **Post** /v2/process_ai_config/set | Save and publish a line&#39;s Process AI config
 *ProductAttributesAPI* | [**SearchProductAttributes**](docs/ProductAttributesAPI.md#searchproductattributes) | **Post** /v2/product_attribute/search | Search product attributes
 *ProductAttributesAPI* | [**SetProductAttribute**](docs/ProductAttributesAPI.md#setproductattribute) | **Post** /v2/product_attribute/set | Create or update a product attribute
 *ProductMappingsAPI* | [**DeleteProductMapping**](docs/ProductMappingsAPI.md#deleteproductmapping) | **Post** /v2/product_mapping/delete | Unmap a product from a line
@@ -264,6 +267,7 @@ Class | Method | HTTP request | Description
  - [Device](docs/Device.md)
  - [Factory](docs/Factory.md)
  - [GenericError](docs/GenericError.md)
+ - [GetProcessAiConfigRequest](docs/GetProcessAiConfigRequest.md)
  - [Interval](docs/Interval.md)
  - [IntervalBulkCreate](docs/IntervalBulkCreate.md)
  - [IntervalBulkDelete](docs/IntervalBulkDelete.md)
@@ -285,6 +289,7 @@ Class | Method | HTTP request | Description
  - [MetricType](docs/MetricType.md)
  - [OQLQuery](docs/OQLQuery.md)
  - [ParameterError](docs/ParameterError.md)
+ - [ProcessAIConfig](docs/ProcessAIConfig.md)
  - [Product](docs/Product.md)
  - [ProductAttribute](docs/ProductAttribute.md)
  - [ProductMapping](docs/ProductMapping.md)
@@ -303,6 +308,7 @@ Class | Method | HTTP request | Description
  - [SearchMaintenanceWorkOrdersRequest](docs/SearchMaintenanceWorkOrdersRequest.md)
  - [SearchMetricIntervalTypeMappingsRequest](docs/SearchMetricIntervalTypeMappingsRequest.md)
  - [SearchMetricsRequest](docs/SearchMetricsRequest.md)
+ - [SearchProcessAiConfigRevisionsRequest](docs/SearchProcessAiConfigRevisionsRequest.md)
  - [SearchScrapYieldRequest](docs/SearchScrapYieldRequest.md)
  - [SearchWindowedMetricTemplateFunctionsRequest](docs/SearchWindowedMetricTemplateFunctionsRequest.md)
  - [SetCalculatedMetricRequest](docs/SetCalculatedMetricRequest.md)
@@ -321,6 +327,7 @@ Class | Method | HTTP request | Description
  - [SetMetricsRequest](docs/SetMetricsRequest.md)
  - [SetMetricsRequestMetricsInner](docs/SetMetricsRequestMetricsInner.md)
  - [SetPerformanceTargetRequest](docs/SetPerformanceTargetRequest.md)
+ - [SetProcessAiConfigRequest](docs/SetProcessAiConfigRequest.md)
  - [SetScrapYieldRequest](docs/SetScrapYieldRequest.md)
  - [StateCategory](docs/StateCategory.md)
  - [StateCategoryDetail](docs/StateCategoryDetail.md)
