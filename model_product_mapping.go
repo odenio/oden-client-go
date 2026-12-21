@@ -18,7 +18,7 @@ import (
 // checks if the ProductMapping type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &ProductMapping{}
 
-// ProductMapping An entity representing a product/line mapping. Mappings are simple 1:1 relationships, and as such cannot be modified, only created. 
+// ProductMapping An entity representing a product/line mapping. Mappings are simple 1:1 relationships, and as such cannot be modified, only created (`product_mapping/set`) or removed (`product_mapping/delete`). 
 type ProductMapping struct {
 	Product *Product `json:"product,omitempty"`
 	Line *Line `json:"line,omitempty"`

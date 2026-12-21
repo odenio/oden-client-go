@@ -22,6 +22,7 @@ configuration.go
 docs/BatchMetadata.md
 docs/BulkDeleteIntervals200Response.md
 docs/BulkDeleteQualityTestsRequest.md
+docs/BulkSetTargetsRequest.md
 docs/BulkUpdateIntervals200Response.md
 docs/BulkUpdateIntervals200ResponseFailedIntervalsInner.md
 docs/CustomMetadata.md
@@ -97,6 +98,7 @@ docs/SetMetricGroupMappingsRequest.md
 docs/SetMetricGroupRequest.md
 docs/SetMetricsRequest.md
 docs/SetMetricsRequestMetricsInner.md
+docs/SetPerformanceTargetRequest.md
 docs/SetScrapYieldRequest.md
 docs/StateCategory.md
 docs/StateCategoryDetail.md
@@ -119,6 +121,7 @@ go.sum
 model_batch_metadata.go
 model_bulk_delete_intervals_200_response.go
 model_bulk_delete_quality_tests_request.go
+model_bulk_set_targets_request.go
 model_bulk_update_intervals_200_response.go
 model_bulk_update_intervals_200_response_failed_intervals_inner.go
 model_custom_metadata.go
@@ -182,6 +185,7 @@ model_set_metric_group_mappings_request.go
 model_set_metric_group_request.go
 model_set_metrics_request.go
 model_set_metrics_request_metrics_inner.go
+model_set_performance_target_request.go
 model_set_scrap_yield_request.go
 model_state_category.go
 model_state_category_detail.go

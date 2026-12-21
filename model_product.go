@@ -22,6 +22,8 @@ var _ MappedNullable = &Product{}
 type Product struct {
 	Id *string `json:"id,omitempty"`
 	Name *string `json:"name,omitempty"`
+	// How many units of output one production cycle of this product yields (for example, 4 for a four-cavity mold). Used when counting output. Only read by `product/set`; ignored by search and delete. 
+	OutputMultiplier *int64 `json:"output_multiplier,omitempty"`
 	Match *Match `json:"match,omitempty"`
 }
 
@@ -110,6 +112,38 @@ func (o *Product) SetName(v string) {
 	o.Name = &v
 }
 
+// GetOutputMultiplier returns the OutputMultiplier field value if set, zero value otherwise.
+func (o *Product) GetOutputMultiplier() int64 {
+	if o == nil || IsNil(o.OutputMultiplier) {
+		var ret int64
+		return ret
+	}
+	return *o.OutputMultiplier
+}
+
+// GetOutputMultiplierOk returns a tuple with the OutputMultiplier field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *Product) GetOutputMultiplierOk() (*int64, bool) {
+	if o == nil || IsNil(o.OutputMultiplier) {
+		return nil, false
+	}
+	return o.OutputMultiplier, true
+}
+
+// HasOutputMultiplier returns a boolean if a field has been set.
+func (o *Product) HasOutputMultiplier() bool {
+	if o != nil && !IsNil(o.OutputMultiplier) {
+		return true
+	}
+
+	return false
+}
+
+// SetOutputMultiplier gets a reference to the given int64 and assigns it to the OutputMultiplier field.
+func (o *Product) SetOutputMultiplier(v int64) {
+	o.OutputMultiplier = &v
+}
+
 // GetMatch returns the Match field value if set, zero value otherwise.
 func (o *Product) GetMatch() Match {
 	if o == nil || IsNil(o.Match) {
@@ -157,6 +191,9 @@ func (o Product) ToMap() (map[string]interface{}, error) {
 	}
 	if !IsNil(o.Name) {
 		toSerialize["name"] = o.Name
+	}
+	if !IsNil(o.OutputMultiplier) {
+		toSerialize["output_multiplier"] = o.OutputMultiplier
 	}
 	if !IsNil(o.Match) {
 		toSerialize["match"] = o.Match

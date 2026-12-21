@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** |  | [optional] 
 **Name** | Pointer to **string** |  | [optional] 
+**OutputMultiplier** | Pointer to **int64** | How many units of output one production cycle of this product yields (for example, 4 for a four-cavity mold). Used when counting output. Only read by &#x60;product/set&#x60;; ignored by search and delete.  | [optional] 
 **Match** | Pointer to [**Match**](Match.md) |  | [optional] [default to UNIQUE]
 
 ## Methods
@@ -76,6 +77,31 @@ SetName sets Name field to given value.
 `func (o *Product) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetOutputMultiplier
+
+`func (o *Product) GetOutputMultiplier() int64`
+
+GetOutputMultiplier returns the OutputMultiplier field if non-nil, zero value otherwise.
+
+### GetOutputMultiplierOk
+
+`func (o *Product) GetOutputMultiplierOk() (*int64, bool)`
+
+GetOutputMultiplierOk returns a tuple with the OutputMultiplier field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetOutputMultiplier
+
+`func (o *Product) SetOutputMultiplier(v int64)`
+
+SetOutputMultiplier sets OutputMultiplier field to given value.
+
+### HasOutputMultiplier
+
+`func (o *Product) HasOutputMultiplier() bool`
+
+HasOutputMultiplier returns a boolean if a field has been set.
 
 ### GetMatch
 
