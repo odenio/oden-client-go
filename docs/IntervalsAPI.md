@@ -9,10 +9,15 @@ Method | HTTP request | Description
 [**BulkUpdateIntervals**](IntervalsAPI.md#BulkUpdateIntervals) | **Post** /v2/intervals/update | Update a set of intervals
 [**DeleteInterval**](IntervalsAPI.md#DeleteInterval) | **Post** /v2/interval/delete | Delete an interval
 [**DeleteIntervalType**](IntervalsAPI.md#DeleteIntervalType) | **Post** /v2/interval_type/delete | Delete a custom interval type
+[**DeleteMetricIntervalTypeMapping**](IntervalsAPI.md#DeleteMetricIntervalTypeMapping) | **Post** /v2/metric_interval_type_mapping/delete | Unmap a metric from its custom interval type
+[**SearchIntervalTypeLineWorkflows**](IntervalsAPI.md#SearchIntervalTypeLineWorkflows) | **Post** /v2/interval_type_line_workflows/search | Search per-line workflows of custom interval types
 [**SearchIntervalTypes**](IntervalsAPI.md#SearchIntervalTypes) | **Post** /v2/interval_type/search | Search interval types
 [**SearchIntervals**](IntervalsAPI.md#SearchIntervals) | **Post** /v2/interval/search | Search intervals on a line
+[**SearchMetricIntervalTypeMappings**](IntervalsAPI.md#SearchMetricIntervalTypeMappings) | **Post** /v2/metric_interval_type_mapping/search | Search metric to custom interval type mappings
 [**SetInterval**](IntervalsAPI.md#SetInterval) | **Post** /v2/interval/set | Create or update an interval
 [**SetIntervalType**](IntervalsAPI.md#SetIntervalType) | **Post** /v2/interval_type/set | Create or update a custom interval type
+[**SetIntervalTypeLineWorkflows**](IntervalsAPI.md#SetIntervalTypeLineWorkflows) | **Post** /v2/interval_type_line_workflows/set | Set per-line workflows of a custom interval type
+[**SetMetricIntervalTypeMapping**](IntervalsAPI.md#SetMetricIntervalTypeMapping) | **Post** /v2/metric_interval_type_mapping/set | Map a metric to a custom interval type
 [**UpdateInterval**](IntervalsAPI.md#UpdateInterval) | **Post** /v2/interval/update | Update an interval
 
 
@@ -347,6 +352,138 @@ Name | Type | Description  | Notes
 [[Back to README]](../README.md)
 
 
+## DeleteMetricIntervalTypeMapping
+
+> MetricIntervalTypeMapping DeleteMetricIntervalTypeMapping(ctx).DeleteMetricIntervalTypeMappingRequest(deleteMetricIntervalTypeMappingRequest).Execute()
+
+Unmap a metric from its custom interval type
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/odenio/oden-client-go"
+)
+
+func main() {
+	deleteMetricIntervalTypeMappingRequest := *openapiclient.NewDeleteMetricIntervalTypeMappingRequest("MetricId_example") // DeleteMetricIntervalTypeMappingRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.IntervalsAPI.DeleteMetricIntervalTypeMapping(context.Background()).DeleteMetricIntervalTypeMappingRequest(deleteMetricIntervalTypeMappingRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `IntervalsAPI.DeleteMetricIntervalTypeMapping``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `DeleteMetricIntervalTypeMapping`: MetricIntervalTypeMapping
+	fmt.Fprintf(os.Stdout, "Response from `IntervalsAPI.DeleteMetricIntervalTypeMapping`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiDeleteMetricIntervalTypeMappingRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **deleteMetricIntervalTypeMappingRequest** | [**DeleteMetricIntervalTypeMappingRequest**](DeleteMetricIntervalTypeMappingRequest.md) |  | 
+
+### Return type
+
+[**MetricIntervalTypeMapping**](MetricIntervalTypeMapping.md)
+
+### Authorization
+
+[APIKeyAuth](../README.md#APIKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## SearchIntervalTypeLineWorkflows
+
+> []IntervalTypeLineWorkflow SearchIntervalTypeLineWorkflows(ctx).SearchIntervalTypeLineWorkflowsRequest(searchIntervalTypeLineWorkflowsRequest).Execute()
+
+Search per-line workflows of custom interval types
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/odenio/oden-client-go"
+)
+
+func main() {
+	searchIntervalTypeLineWorkflowsRequest := *openapiclient.NewSearchIntervalTypeLineWorkflowsRequest() // SearchIntervalTypeLineWorkflowsRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.IntervalsAPI.SearchIntervalTypeLineWorkflows(context.Background()).SearchIntervalTypeLineWorkflowsRequest(searchIntervalTypeLineWorkflowsRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `IntervalsAPI.SearchIntervalTypeLineWorkflows``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `SearchIntervalTypeLineWorkflows`: []IntervalTypeLineWorkflow
+	fmt.Fprintf(os.Stdout, "Response from `IntervalsAPI.SearchIntervalTypeLineWorkflows`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiSearchIntervalTypeLineWorkflowsRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **searchIntervalTypeLineWorkflowsRequest** | [**SearchIntervalTypeLineWorkflowsRequest**](SearchIntervalTypeLineWorkflowsRequest.md) |  | 
+
+### Return type
+
+[**[]IntervalTypeLineWorkflow**](IntervalTypeLineWorkflow.md)
+
+### Authorization
+
+[APIKeyAuth](../README.md#APIKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
 ## SearchIntervalTypes
 
 > []IntervalType SearchIntervalTypes(ctx).IntervalType(intervalType).Execute()
@@ -479,6 +616,72 @@ Name | Type | Description  | Notes
 [[Back to README]](../README.md)
 
 
+## SearchMetricIntervalTypeMappings
+
+> []MetricIntervalTypeMapping SearchMetricIntervalTypeMappings(ctx).SearchMetricIntervalTypeMappingsRequest(searchMetricIntervalTypeMappingsRequest).Execute()
+
+Search metric to custom interval type mappings
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/odenio/oden-client-go"
+)
+
+func main() {
+	searchMetricIntervalTypeMappingsRequest := *openapiclient.NewSearchMetricIntervalTypeMappingsRequest() // SearchMetricIntervalTypeMappingsRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.IntervalsAPI.SearchMetricIntervalTypeMappings(context.Background()).SearchMetricIntervalTypeMappingsRequest(searchMetricIntervalTypeMappingsRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `IntervalsAPI.SearchMetricIntervalTypeMappings``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `SearchMetricIntervalTypeMappings`: []MetricIntervalTypeMapping
+	fmt.Fprintf(os.Stdout, "Response from `IntervalsAPI.SearchMetricIntervalTypeMappings`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiSearchMetricIntervalTypeMappingsRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **searchMetricIntervalTypeMappingsRequest** | [**SearchMetricIntervalTypeMappingsRequest**](SearchMetricIntervalTypeMappingsRequest.md) |  | 
+
+### Return type
+
+[**[]MetricIntervalTypeMapping**](MetricIntervalTypeMapping.md)
+
+### Authorization
+
+[APIKeyAuth](../README.md#APIKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
 ## SetInterval
 
 > []Interval SetInterval(ctx).Interval(interval).Execute()
@@ -596,6 +799,138 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**IntervalType**](IntervalType.md)
+
+### Authorization
+
+[APIKeyAuth](../README.md#APIKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## SetIntervalTypeLineWorkflows
+
+> []IntervalTypeLineWorkflow SetIntervalTypeLineWorkflows(ctx).SetIntervalTypeLineWorkflowsRequest(setIntervalTypeLineWorkflowsRequest).Execute()
+
+Set per-line workflows of a custom interval type
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/odenio/oden-client-go"
+)
+
+func main() {
+	setIntervalTypeLineWorkflowsRequest := *openapiclient.NewSetIntervalTypeLineWorkflowsRequest(*openapiclient.NewIntervalType(), []openapiclient.SetIntervalTypeLineWorkflowsRequestWorkflowsInner{*openapiclient.NewSetIntervalTypeLineWorkflowsRequestWorkflowsInner(*openapiclient.NewLine(), openapiclient.IntervalTypeWorkflowType("AUTO"))}) // SetIntervalTypeLineWorkflowsRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.IntervalsAPI.SetIntervalTypeLineWorkflows(context.Background()).SetIntervalTypeLineWorkflowsRequest(setIntervalTypeLineWorkflowsRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `IntervalsAPI.SetIntervalTypeLineWorkflows``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `SetIntervalTypeLineWorkflows`: []IntervalTypeLineWorkflow
+	fmt.Fprintf(os.Stdout, "Response from `IntervalsAPI.SetIntervalTypeLineWorkflows`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiSetIntervalTypeLineWorkflowsRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **setIntervalTypeLineWorkflowsRequest** | [**SetIntervalTypeLineWorkflowsRequest**](SetIntervalTypeLineWorkflowsRequest.md) |  | 
+
+### Return type
+
+[**[]IntervalTypeLineWorkflow**](IntervalTypeLineWorkflow.md)
+
+### Authorization
+
+[APIKeyAuth](../README.md#APIKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## SetMetricIntervalTypeMapping
+
+> MetricIntervalTypeMapping SetMetricIntervalTypeMapping(ctx).SetMetricIntervalTypeMappingRequest(setMetricIntervalTypeMappingRequest).Execute()
+
+Map a metric to a custom interval type
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/odenio/oden-client-go"
+)
+
+func main() {
+	setMetricIntervalTypeMappingRequest := *openapiclient.NewSetMetricIntervalTypeMappingRequest("MetricId_example", *openapiclient.NewIntervalType()) // SetMetricIntervalTypeMappingRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.IntervalsAPI.SetMetricIntervalTypeMapping(context.Background()).SetMetricIntervalTypeMappingRequest(setMetricIntervalTypeMappingRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `IntervalsAPI.SetMetricIntervalTypeMapping``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `SetMetricIntervalTypeMapping`: MetricIntervalTypeMapping
+	fmt.Fprintf(os.Stdout, "Response from `IntervalsAPI.SetMetricIntervalTypeMapping`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiSetMetricIntervalTypeMappingRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **setMetricIntervalTypeMappingRequest** | [**SetMetricIntervalTypeMappingRequest**](SetMetricIntervalTypeMappingRequest.md) |  | 
+
+### Return type
+
+[**MetricIntervalTypeMapping**](MetricIntervalTypeMapping.md)
 
 ### Authorization
 

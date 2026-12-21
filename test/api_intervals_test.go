@@ -82,6 +82,30 @@ func Test_oden_IntervalsAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test IntervalsAPIService DeleteMetricIntervalTypeMapping", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.IntervalsAPI.DeleteMetricIntervalTypeMapping(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test IntervalsAPIService SearchIntervalTypeLineWorkflows", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.IntervalsAPI.SearchIntervalTypeLineWorkflows(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test IntervalsAPIService SearchIntervalTypes", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
@@ -106,6 +130,18 @@ func Test_oden_IntervalsAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test IntervalsAPIService SearchMetricIntervalTypeMappings", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.IntervalsAPI.SearchMetricIntervalTypeMappings(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test IntervalsAPIService SetInterval", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
@@ -123,6 +159,30 @@ func Test_oden_IntervalsAPIService(t *testing.T) {
 		t.Skip("skip test")  // remove to run test
 
 		resp, httpRes, err := apiClient.IntervalsAPI.SetIntervalType(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test IntervalsAPIService SetIntervalTypeLineWorkflows", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.IntervalsAPI.SetIntervalTypeLineWorkflows(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test IntervalsAPIService SetMetricIntervalTypeMapping", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.IntervalsAPI.SetMetricIntervalTypeMapping(context.Background()).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)
