@@ -8,6 +8,7 @@ api_intervals.go
 api_machine_groups.go
 api_maintenance_work_orders.go
 api_metric_groups.go
+api_metrics.go
 api_oql.go
 api_product_attributes.go
 api_product_mappings.go
@@ -36,6 +37,7 @@ docs/DashboardExecuteRequestDashboard.md
 docs/DashboardExecuteResult.md
 docs/DashboardExecuteResultRange.md
 docs/DashboardsAPI.md
+docs/DeleteMetricsRequest.md
 docs/Factory.md
 docs/GenericError.md
 docs/Interval.md
@@ -51,8 +53,11 @@ docs/MachineGroupsAPI.md
 docs/MaintenanceWorkOrder.md
 docs/MaintenanceWorkOrdersAPI.md
 docs/Match.md
+docs/Metric.md
 docs/MetricGroup.md
 docs/MetricGroupsAPI.md
+docs/MetricType.md
+docs/MetricsAPI.md
 docs/OQLAPI.md
 docs/OQLQuery.md
 docs/ParameterError.md
@@ -73,7 +78,11 @@ docs/SearchLines400Response.md
 docs/SearchLines409Response.md
 docs/SearchLines500Response.md
 docs/SearchMaintenanceWorkOrdersRequest.md
+docs/SearchMetricsRequest.md
+docs/SearchMetricsRequestMachine.md
 docs/SearchScrapYieldRequest.md
+docs/SetMetricsRequest.md
+docs/SetMetricsRequestMetricsInner.md
 docs/SetScrapYieldRequest.md
 docs/StateCategory.md
 docs/StateCategoryDetail.md
@@ -109,6 +118,7 @@ model_dashboard_execute_request.go
 model_dashboard_execute_request_dashboard.go
 model_dashboard_execute_result.go
 model_dashboard_execute_result_range.go
+model_delete_metrics_request.go
 model_factory.go
 model_generic_error.go
 model_interval.go
@@ -121,7 +131,9 @@ model_interval_type_set.go
 model_line.go
 model_maintenance_work_order.go
 model_match.go
+model_metric.go
 model_metric_group.go
+model_metric_type.go
 model_oql_query.go
 model_parameter_error.go
 model_product.go
@@ -136,7 +148,11 @@ model_search_lines_400_response.go
 model_search_lines_409_response.go
 model_search_lines_500_response.go
 model_search_maintenance_work_orders_request.go
+model_search_metrics_request.go
+model_search_metrics_request_machine.go
 model_search_scrap_yield_request.go
+model_set_metrics_request.go
+model_set_metrics_request_metrics_inner.go
 model_set_scrap_yield_request.go
 model_state_category.go
 model_state_category_detail.go
@@ -156,6 +172,7 @@ test/api_intervals_test.go
 test/api_machine_groups_test.go
 test/api_maintenance_work_orders_test.go
 test/api_metric_groups_test.go
+test/api_metrics_test.go
 test/api_oql_test.go
 test/api_product_attributes_test.go
 test/api_product_mappings_test.go
