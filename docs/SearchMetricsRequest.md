@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **Id** | Pointer to **string** |  | [optional] 
 **Name** | Pointer to **string** | Exact tag name. | [optional] 
 **DisplayName** | Pointer to **string** | Exact display name. | [optional] 
-**Machine** | Pointer to [**SearchMetricsRequestMachine**](SearchMetricsRequestMachine.md) |  | [optional] 
+**Machine** | Pointer to [**SetCalculatedMetricRequestMachine**](SetCalculatedMetricRequestMachine.md) |  | [optional] 
 **MetricGroup** | Pointer to [**MetricGroup**](MetricGroup.md) |  | [optional] 
 
 ## Methods
@@ -127,20 +127,20 @@ HasDisplayName returns a boolean if a field has been set.
 
 ### GetMachine
 
-`func (o *SearchMetricsRequest) GetMachine() SearchMetricsRequestMachine`
+`func (o *SearchMetricsRequest) GetMachine() SetCalculatedMetricRequestMachine`
 
 GetMachine returns the Machine field if non-nil, zero value otherwise.
 
 ### GetMachineOk
 
-`func (o *SearchMetricsRequest) GetMachineOk() (*SearchMetricsRequestMachine, bool)`
+`func (o *SearchMetricsRequest) GetMachineOk() (*SetCalculatedMetricRequestMachine, bool)`
 
 GetMachineOk returns a tuple with the Machine field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMachine
 
-`func (o *SearchMetricsRequest) SetMachine(v SearchMetricsRequestMachine)`
+`func (o *SearchMetricsRequest) SetMachine(v SetCalculatedMetricRequestMachine)`
 
 SetMachine sets Machine field to given value.
 

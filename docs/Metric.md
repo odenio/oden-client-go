@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **DisplayName** | Pointer to **string** |  | [optional] 
 **Kind** | Pointer to **string** | How a metric is produced. Only &#x60;raw&#x60; metrics (tags read from a device) can be written through this API. | [optional] [readonly] 
 **Line** | Pointer to [**Line**](Line.md) |  | [optional] 
-**Machine** | Pointer to [**SearchMetricsRequestMachine**](SearchMetricsRequestMachine.md) |  | [optional] 
+**Machine** | Pointer to [**SetCalculatedMetricRequestMachine**](SetCalculatedMetricRequestMachine.md) |  | [optional] 
 **DeviceId** | Pointer to **string** |  | [optional] [readonly] 
 **Unit** | Pointer to [**Unit**](Unit.md) |  | [optional] 
 **Visible** | Pointer to **bool** |  | [optional] 
@@ -165,20 +165,20 @@ HasLine returns a boolean if a field has been set.
 
 ### GetMachine
 
-`func (o *Metric) GetMachine() SearchMetricsRequestMachine`
+`func (o *Metric) GetMachine() SetCalculatedMetricRequestMachine`
 
 GetMachine returns the Machine field if non-nil, zero value otherwise.
 
 ### GetMachineOk
 
-`func (o *Metric) GetMachineOk() (*SearchMetricsRequestMachine, bool)`
+`func (o *Metric) GetMachineOk() (*SetCalculatedMetricRequestMachine, bool)`
 
 GetMachineOk returns a tuple with the Machine field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMachine
 
-`func (o *Metric) SetMachine(v SearchMetricsRequestMachine)`
+`func (o *Metric) SetMachine(v SetCalculatedMetricRequestMachine)`
 
 SetMachine sets Machine field to given value.
 

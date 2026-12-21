@@ -3,6 +3,7 @@
 .travis.yml
 README.md
 api/openapi.yaml
+api_calculated_metrics.go
 api_dashboards.go
 api_intervals.go
 api_machine_groups.go
@@ -17,6 +18,7 @@ api_quality_test_.go
 api_scrap_yield_data.go
 api_states.go
 api_targets.go
+api_windowed_metrics.go
 client.go
 configuration.go
 docs/BatchMetadata.md
@@ -25,6 +27,8 @@ docs/BulkDeleteQualityTestsRequest.md
 docs/BulkSetTargetsRequest.md
 docs/BulkUpdateIntervals200Response.md
 docs/BulkUpdateIntervals200ResponseFailedIntervalsInner.md
+docs/CalculatedMetric.md
+docs/CalculatedMetricsAPI.md
 docs/CustomMetadata.md
 docs/DashboardColumnSpec.md
 docs/DashboardExecuteFilters.md
@@ -38,6 +42,7 @@ docs/DashboardExecuteRequestDashboard.md
 docs/DashboardExecuteResult.md
 docs/DashboardExecuteResultRange.md
 docs/DashboardsAPI.md
+docs/DeleteCalculatedMetricRequest.md
 docs/DeleteMetricGroupRequest.md
 docs/DeleteMetricsRequest.md
 docs/Device.md
@@ -80,6 +85,7 @@ docs/RunMetadata.md
 docs/ScrapYieldData.md
 docs/ScrapYieldDataAPI.md
 docs/ScrapYieldSchema.md
+docs/SearchCalculatedMetricsRequest.md
 docs/SearchDevicesRequest.md
 docs/SearchLines400Response.md
 docs/SearchLines409Response.md
@@ -87,8 +93,11 @@ docs/SearchLines500Response.md
 docs/SearchMachinesRequest.md
 docs/SearchMaintenanceWorkOrdersRequest.md
 docs/SearchMetricsRequest.md
-docs/SearchMetricsRequestMachine.md
 docs/SearchScrapYieldRequest.md
+docs/SearchWindowedMetricTemplateFunctionsRequest.md
+docs/SetCalculatedMetricRequest.md
+docs/SetCalculatedMetricRequestComponentsInner.md
+docs/SetCalculatedMetricRequestMachine.md
 docs/SetDeviceRequest.md
 docs/SetFactoryRequest.md
 docs/SetLineRequest.md
@@ -114,6 +123,10 @@ docs/StatesAPI.md
 docs/Target.md
 docs/TargetsAPI.md
 docs/Unit.md
+docs/WindowedMetric.md
+docs/WindowedMetricSourceMetricsInner.md
+docs/WindowedMetricTemplateFunction.md
+docs/WindowedMetricsAPI.md
 docs/WorkflowMode.md
 git_push.sh
 go.mod
@@ -124,6 +137,7 @@ model_bulk_delete_quality_tests_request.go
 model_bulk_set_targets_request.go
 model_bulk_update_intervals_200_response.go
 model_bulk_update_intervals_200_response_failed_intervals_inner.go
+model_calculated_metric.go
 model_custom_metadata.go
 model_dashboard_column_spec.go
 model_dashboard_execute_filters.go
@@ -136,6 +150,7 @@ model_dashboard_execute_request.go
 model_dashboard_execute_request_dashboard.go
 model_dashboard_execute_result.go
 model_dashboard_execute_result_range.go
+model_delete_calculated_metric_request.go
 model_delete_metric_group_request.go
 model_delete_metrics_request.go
 model_device.go
@@ -167,6 +182,7 @@ model_quality_test_.go
 model_run_metadata.go
 model_scrap_yield_data.go
 model_scrap_yield_schema.go
+model_search_calculated_metrics_request.go
 model_search_devices_request.go
 model_search_lines_400_response.go
 model_search_lines_409_response.go
@@ -174,8 +190,11 @@ model_search_lines_500_response.go
 model_search_machines_request.go
 model_search_maintenance_work_orders_request.go
 model_search_metrics_request.go
-model_search_metrics_request_machine.go
 model_search_scrap_yield_request.go
+model_search_windowed_metric_template_functions_request.go
+model_set_calculated_metric_request.go
+model_set_calculated_metric_request_components_inner.go
+model_set_calculated_metric_request_machine.go
 model_set_device_request.go
 model_set_factory_request.go
 model_set_line_request.go
@@ -199,8 +218,12 @@ model_state_reason_search.go
 model_state_reason_set.go
 model_target.go
 model_unit.go
+model_windowed_metric.go
+model_windowed_metric_source_metrics_inner.go
+model_windowed_metric_template_function.go
 model_workflow_mode.go
 response.go
+test/api_calculated_metrics_test.go
 test/api_dashboards_test.go
 test/api_intervals_test.go
 test/api_machine_groups_test.go
@@ -215,4 +238,5 @@ test/api_quality_test__test.go
 test/api_scrap_yield_data_test.go
 test/api_states_test.go
 test/api_targets_test.go
+test/api_windowed_metrics_test.go
 utils.go

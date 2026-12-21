@@ -28,7 +28,7 @@ type SearchMetricsRequest struct {
 	Name *string `json:"name,omitempty"`
 	// Exact display name.
 	DisplayName *string `json:"display_name,omitempty"`
-	Machine *SearchMetricsRequestMachine `json:"machine,omitempty"`
+	Machine *SetCalculatedMetricRequestMachine `json:"machine,omitempty"`
 	MetricGroup *MetricGroup `json:"metric_group,omitempty"`
 }
 
@@ -173,9 +173,9 @@ func (o *SearchMetricsRequest) SetDisplayName(v string) {
 }
 
 // GetMachine returns the Machine field value if set, zero value otherwise.
-func (o *SearchMetricsRequest) GetMachine() SearchMetricsRequestMachine {
+func (o *SearchMetricsRequest) GetMachine() SetCalculatedMetricRequestMachine {
 	if o == nil || IsNil(o.Machine) {
-		var ret SearchMetricsRequestMachine
+		var ret SetCalculatedMetricRequestMachine
 		return ret
 	}
 	return *o.Machine
@@ -183,7 +183,7 @@ func (o *SearchMetricsRequest) GetMachine() SearchMetricsRequestMachine {
 
 // GetMachineOk returns a tuple with the Machine field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *SearchMetricsRequest) GetMachineOk() (*SearchMetricsRequestMachine, bool) {
+func (o *SearchMetricsRequest) GetMachineOk() (*SetCalculatedMetricRequestMachine, bool) {
 	if o == nil || IsNil(o.Machine) {
 		return nil, false
 	}
@@ -199,8 +199,8 @@ func (o *SearchMetricsRequest) HasMachine() bool {
 	return false
 }
 
-// SetMachine gets a reference to the given SearchMetricsRequestMachine and assigns it to the Machine field.
-func (o *SearchMetricsRequest) SetMachine(v SearchMetricsRequestMachine) {
+// SetMachine gets a reference to the given SetCalculatedMetricRequestMachine and assigns it to the Machine field.
+func (o *SearchMetricsRequest) SetMachine(v SetCalculatedMetricRequestMachine) {
 	o.Machine = &v
 }
 

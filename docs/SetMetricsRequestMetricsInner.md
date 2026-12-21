@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 **Id** | Pointer to **string** |  | [optional] 
 **Name** | Pointer to **string** | The tag name (the key the device sends). Required on create; cannot be changed. | [optional] 
 **DisplayName** | Pointer to **string** | Defaults to &#x60;name&#x60; on create. | [optional] 
-**Machine** | Pointer to [**SearchMetricsRequestMachine**](SearchMetricsRequestMachine.md) |  | [optional] 
+**Machine** | Pointer to [**SetCalculatedMetricRequestMachine**](SetCalculatedMetricRequestMachine.md) |  | [optional] 
 **Unit** | Pointer to **string** | A unit name such as &#x60;kilogram&#x60; or &#x60;Celsius&#x60;; &#x60;\&quot;\&quot;&#x60; clears the unit. | [optional] 
 **Visible** | Pointer to **bool** | Defaults to true on create. | [optional] 
 **UseDeltasum** | Pointer to **bool** | Defaults to false on create. | [optional] 
@@ -112,20 +112,20 @@ HasDisplayName returns a boolean if a field has been set.
 
 ### GetMachine
 
-`func (o *SetMetricsRequestMetricsInner) GetMachine() SearchMetricsRequestMachine`
+`func (o *SetMetricsRequestMetricsInner) GetMachine() SetCalculatedMetricRequestMachine`
 
 GetMachine returns the Machine field if non-nil, zero value otherwise.
 
 ### GetMachineOk
 
-`func (o *SetMetricsRequestMetricsInner) GetMachineOk() (*SearchMetricsRequestMachine, bool)`
+`func (o *SetMetricsRequestMetricsInner) GetMachineOk() (*SetCalculatedMetricRequestMachine, bool)`
 
 GetMachineOk returns a tuple with the Machine field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMachine
 
-`func (o *SetMetricsRequestMetricsInner) SetMachine(v SearchMetricsRequestMachine)`
+`func (o *SetMetricsRequestMetricsInner) SetMachine(v SetCalculatedMetricRequestMachine)`
 
 SetMachine sets Machine field to given value.
 

@@ -15,66 +15,37 @@ import (
 	"encoding/json"
 )
 
-// checks if the SearchMetricsRequestMachine type satisfies the MappedNullable interface at compile time
-var _ MappedNullable = &SearchMetricsRequestMachine{}
+// checks if the WindowedMetricTemplateFunction type satisfies the MappedNullable interface at compile time
+var _ MappedNullable = &WindowedMetricTemplateFunction{}
 
-// SearchMetricsRequestMachine A machine on the line, by `id` or by `name`. ID takes precedence over name.
-type SearchMetricsRequestMachine struct {
-	Id *string `json:"id,omitempty"`
+// WindowedMetricTemplateFunction A global function a windowed metric's `template_name` can refer to.
+type WindowedMetricTemplateFunction struct {
 	Name *string `json:"name,omitempty"`
+	// The variables the function takes, in order.
+	Variables []string `json:"variables,omitempty"`
+	// A description of each variable, in the same order as `variables`.
+	Descriptions []string `json:"descriptions,omitempty"`
 }
 
-// NewSearchMetricsRequestMachine instantiates a new SearchMetricsRequestMachine object
+// NewWindowedMetricTemplateFunction instantiates a new WindowedMetricTemplateFunction object
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewSearchMetricsRequestMachine() *SearchMetricsRequestMachine {
-	this := SearchMetricsRequestMachine{}
+func NewWindowedMetricTemplateFunction() *WindowedMetricTemplateFunction {
+	this := WindowedMetricTemplateFunction{}
 	return &this
 }
 
-// NewSearchMetricsRequestMachineWithDefaults instantiates a new SearchMetricsRequestMachine object
+// NewWindowedMetricTemplateFunctionWithDefaults instantiates a new WindowedMetricTemplateFunction object
 // This constructor will only assign default values to properties that have it defined,
 // but it doesn't guarantee that properties required by API are set
-func NewSearchMetricsRequestMachineWithDefaults() *SearchMetricsRequestMachine {
-	this := SearchMetricsRequestMachine{}
+func NewWindowedMetricTemplateFunctionWithDefaults() *WindowedMetricTemplateFunction {
+	this := WindowedMetricTemplateFunction{}
 	return &this
-}
-
-// GetId returns the Id field value if set, zero value otherwise.
-func (o *SearchMetricsRequestMachine) GetId() string {
-	if o == nil || IsNil(o.Id) {
-		var ret string
-		return ret
-	}
-	return *o.Id
-}
-
-// GetIdOk returns a tuple with the Id field value if set, nil otherwise
-// and a boolean to check if the value has been set.
-func (o *SearchMetricsRequestMachine) GetIdOk() (*string, bool) {
-	if o == nil || IsNil(o.Id) {
-		return nil, false
-	}
-	return o.Id, true
-}
-
-// HasId returns a boolean if a field has been set.
-func (o *SearchMetricsRequestMachine) HasId() bool {
-	if o != nil && !IsNil(o.Id) {
-		return true
-	}
-
-	return false
-}
-
-// SetId gets a reference to the given string and assigns it to the Id field.
-func (o *SearchMetricsRequestMachine) SetId(v string) {
-	o.Id = &v
 }
 
 // GetName returns the Name field value if set, zero value otherwise.
-func (o *SearchMetricsRequestMachine) GetName() string {
+func (o *WindowedMetricTemplateFunction) GetName() string {
 	if o == nil || IsNil(o.Name) {
 		var ret string
 		return ret
@@ -84,7 +55,7 @@ func (o *SearchMetricsRequestMachine) GetName() string {
 
 // GetNameOk returns a tuple with the Name field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *SearchMetricsRequestMachine) GetNameOk() (*string, bool) {
+func (o *WindowedMetricTemplateFunction) GetNameOk() (*string, bool) {
 	if o == nil || IsNil(o.Name) {
 		return nil, false
 	}
@@ -92,7 +63,7 @@ func (o *SearchMetricsRequestMachine) GetNameOk() (*string, bool) {
 }
 
 // HasName returns a boolean if a field has been set.
-func (o *SearchMetricsRequestMachine) HasName() bool {
+func (o *WindowedMetricTemplateFunction) HasName() bool {
 	if o != nil && !IsNil(o.Name) {
 		return true
 	}
@@ -101,11 +72,75 @@ func (o *SearchMetricsRequestMachine) HasName() bool {
 }
 
 // SetName gets a reference to the given string and assigns it to the Name field.
-func (o *SearchMetricsRequestMachine) SetName(v string) {
+func (o *WindowedMetricTemplateFunction) SetName(v string) {
 	o.Name = &v
 }
 
-func (o SearchMetricsRequestMachine) MarshalJSON() ([]byte, error) {
+// GetVariables returns the Variables field value if set, zero value otherwise.
+func (o *WindowedMetricTemplateFunction) GetVariables() []string {
+	if o == nil || IsNil(o.Variables) {
+		var ret []string
+		return ret
+	}
+	return o.Variables
+}
+
+// GetVariablesOk returns a tuple with the Variables field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *WindowedMetricTemplateFunction) GetVariablesOk() ([]string, bool) {
+	if o == nil || IsNil(o.Variables) {
+		return nil, false
+	}
+	return o.Variables, true
+}
+
+// HasVariables returns a boolean if a field has been set.
+func (o *WindowedMetricTemplateFunction) HasVariables() bool {
+	if o != nil && !IsNil(o.Variables) {
+		return true
+	}
+
+	return false
+}
+
+// SetVariables gets a reference to the given []string and assigns it to the Variables field.
+func (o *WindowedMetricTemplateFunction) SetVariables(v []string) {
+	o.Variables = v
+}
+
+// GetDescriptions returns the Descriptions field value if set, zero value otherwise.
+func (o *WindowedMetricTemplateFunction) GetDescriptions() []string {
+	if o == nil || IsNil(o.Descriptions) {
+		var ret []string
+		return ret
+	}
+	return o.Descriptions
+}
+
+// GetDescriptionsOk returns a tuple with the Descriptions field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *WindowedMetricTemplateFunction) GetDescriptionsOk() ([]string, bool) {
+	if o == nil || IsNil(o.Descriptions) {
+		return nil, false
+	}
+	return o.Descriptions, true
+}
+
+// HasDescriptions returns a boolean if a field has been set.
+func (o *WindowedMetricTemplateFunction) HasDescriptions() bool {
+	if o != nil && !IsNil(o.Descriptions) {
+		return true
+	}
+
+	return false
+}
+
+// SetDescriptions gets a reference to the given []string and assigns it to the Descriptions field.
+func (o *WindowedMetricTemplateFunction) SetDescriptions(v []string) {
+	o.Descriptions = v
+}
+
+func (o WindowedMetricTemplateFunction) MarshalJSON() ([]byte, error) {
 	toSerialize,err := o.ToMap()
 	if err != nil {
 		return []byte{}, err
@@ -113,49 +148,52 @@ func (o SearchMetricsRequestMachine) MarshalJSON() ([]byte, error) {
 	return json.Marshal(toSerialize)
 }
 
-func (o SearchMetricsRequestMachine) ToMap() (map[string]interface{}, error) {
+func (o WindowedMetricTemplateFunction) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Name) {
 		toSerialize["name"] = o.Name
+	}
+	if !IsNil(o.Variables) {
+		toSerialize["variables"] = o.Variables
+	}
+	if !IsNil(o.Descriptions) {
+		toSerialize["descriptions"] = o.Descriptions
 	}
 	return toSerialize, nil
 }
 
-type NullableSearchMetricsRequestMachine struct {
-	value *SearchMetricsRequestMachine
+type NullableWindowedMetricTemplateFunction struct {
+	value *WindowedMetricTemplateFunction
 	isSet bool
 }
 
-func (v NullableSearchMetricsRequestMachine) Get() *SearchMetricsRequestMachine {
+func (v NullableWindowedMetricTemplateFunction) Get() *WindowedMetricTemplateFunction {
 	return v.value
 }
 
-func (v *NullableSearchMetricsRequestMachine) Set(val *SearchMetricsRequestMachine) {
+func (v *NullableWindowedMetricTemplateFunction) Set(val *WindowedMetricTemplateFunction) {
 	v.value = val
 	v.isSet = true
 }
 
-func (v NullableSearchMetricsRequestMachine) IsSet() bool {
+func (v NullableWindowedMetricTemplateFunction) IsSet() bool {
 	return v.isSet
 }
 
-func (v *NullableSearchMetricsRequestMachine) Unset() {
+func (v *NullableWindowedMetricTemplateFunction) Unset() {
 	v.value = nil
 	v.isSet = false
 }
 
-func NewNullableSearchMetricsRequestMachine(val *SearchMetricsRequestMachine) *NullableSearchMetricsRequestMachine {
-	return &NullableSearchMetricsRequestMachine{value: val, isSet: true}
+func NewNullableWindowedMetricTemplateFunction(val *WindowedMetricTemplateFunction) *NullableWindowedMetricTemplateFunction {
+	return &NullableWindowedMetricTemplateFunction{value: val, isSet: true}
 }
 
-func (v NullableSearchMetricsRequestMachine) MarshalJSON() ([]byte, error) {
+func (v NullableWindowedMetricTemplateFunction) MarshalJSON() ([]byte, error) {
 	return json.Marshal(v.value)
 }
 
-func (v *NullableSearchMetricsRequestMachine) UnmarshalJSON(src []byte) error {
+func (v *NullableWindowedMetricTemplateFunction) UnmarshalJSON(src []byte) error {
 	v.isSet = true
 	return json.Unmarshal(src, &v.value)
 }

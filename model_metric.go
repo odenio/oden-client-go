@@ -27,7 +27,7 @@ type Metric struct {
 	// How a metric is produced. Only `raw` metrics (tags read from a device) can be written through this API.
 	Kind *string `json:"kind,omitempty"`
 	Line *Line `json:"line,omitempty"`
-	Machine *SearchMetricsRequestMachine `json:"machine,omitempty"`
+	Machine *SetCalculatedMetricRequestMachine `json:"machine,omitempty"`
 	DeviceId *string `json:"device_id,omitempty"`
 	Unit *Unit `json:"unit,omitempty"`
 	Visible *bool `json:"visible,omitempty"`
@@ -217,9 +217,9 @@ func (o *Metric) SetLine(v Line) {
 }
 
 // GetMachine returns the Machine field value if set, zero value otherwise.
-func (o *Metric) GetMachine() SearchMetricsRequestMachine {
+func (o *Metric) GetMachine() SetCalculatedMetricRequestMachine {
 	if o == nil || IsNil(o.Machine) {
-		var ret SearchMetricsRequestMachine
+		var ret SetCalculatedMetricRequestMachine
 		return ret
 	}
 	return *o.Machine
@@ -227,7 +227,7 @@ func (o *Metric) GetMachine() SearchMetricsRequestMachine {
 
 // GetMachineOk returns a tuple with the Machine field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *Metric) GetMachineOk() (*SearchMetricsRequestMachine, bool) {
+func (o *Metric) GetMachineOk() (*SetCalculatedMetricRequestMachine, bool) {
 	if o == nil || IsNil(o.Machine) {
 		return nil, false
 	}
@@ -243,8 +243,8 @@ func (o *Metric) HasMachine() bool {
 	return false
 }
 
-// SetMachine gets a reference to the given SearchMetricsRequestMachine and assigns it to the Machine field.
-func (o *Metric) SetMachine(v SearchMetricsRequestMachine) {
+// SetMachine gets a reference to the given SetCalculatedMetricRequestMachine and assigns it to the Machine field.
+func (o *Metric) SetMachine(v SetCalculatedMetricRequestMachine) {
 	o.Machine = &v
 }
 

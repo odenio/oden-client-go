@@ -50,6 +50,8 @@ type APIClient struct {
 
 	// API Services
 
+	CalculatedMetricsAPI *CalculatedMetricsAPIService
+
 	DashboardsAPI *DashboardsAPIService
 
 	IntervalsAPI *IntervalsAPIService
@@ -77,6 +79,8 @@ type APIClient struct {
 	StatesAPI *StatesAPIService
 
 	TargetsAPI *TargetsAPIService
+
+	WindowedMetricsAPI *WindowedMetricsAPIService
 }
 
 type service struct {
@@ -95,6 +99,7 @@ func NewAPIClient(cfg *Configuration) *APIClient {
 	c.common.client = c
 
 	// API Services
+	c.CalculatedMetricsAPI = (*CalculatedMetricsAPIService)(&c.common)
 	c.DashboardsAPI = (*DashboardsAPIService)(&c.common)
 	c.IntervalsAPI = (*IntervalsAPIService)(&c.common)
 	c.MachineGroupsAPI = (*MachineGroupsAPIService)(&c.common)
@@ -109,6 +114,7 @@ func NewAPIClient(cfg *Configuration) *APIClient {
 	c.ScrapYieldDataAPI = (*ScrapYieldDataAPIService)(&c.common)
 	c.StatesAPI = (*StatesAPIService)(&c.common)
 	c.TargetsAPI = (*TargetsAPIService)(&c.common)
+	c.WindowedMetricsAPI = (*WindowedMetricsAPIService)(&c.common)
 
 	return c
 }
