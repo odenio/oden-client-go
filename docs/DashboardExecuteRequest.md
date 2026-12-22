@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Dashboard** | [**DashboardExecuteRequestDashboard**](DashboardExecuteRequestDashboard.md) |  | 
+**Dashboard** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
 **Range** | Pointer to [**DashboardExecuteRange**](DashboardExecuteRange.md) |  | [optional] 
 **Filters** | Pointer to [**DashboardExecuteFilters**](DashboardExecuteFilters.md) |  | [optional] 
 
@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 
 ### NewDashboardExecuteRequest
 
-`func NewDashboardExecuteRequest(dashboard DashboardExecuteRequestDashboard, ) *DashboardExecuteRequest`
+`func NewDashboardExecuteRequest(dashboard DisableAlertRequest, ) *DashboardExecuteRequest`
 
 NewDashboardExecuteRequest instantiates a new DashboardExecuteRequest object
 This constructor will assign default values to properties that have it defined,
@@ -29,20 +29,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetDashboard
 
-`func (o *DashboardExecuteRequest) GetDashboard() DashboardExecuteRequestDashboard`
+`func (o *DashboardExecuteRequest) GetDashboard() DisableAlertRequest`
 
 GetDashboard returns the Dashboard field if non-nil, zero value otherwise.
 
 ### GetDashboardOk
 
-`func (o *DashboardExecuteRequest) GetDashboardOk() (*DashboardExecuteRequestDashboard, bool)`
+`func (o *DashboardExecuteRequest) GetDashboardOk() (*DisableAlertRequest, bool)`
 
 GetDashboardOk returns a tuple with the Dashboard field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDashboard
 
-`func (o *DashboardExecuteRequest) SetDashboard(v DashboardExecuteRequestDashboard)`
+`func (o *DashboardExecuteRequest) SetDashboard(v DisableAlertRequest)`
 
 SetDashboard sets Dashboard field to given value.
 

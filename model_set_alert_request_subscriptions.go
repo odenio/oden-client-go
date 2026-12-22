@@ -13,63 +13,132 @@ package oden
 
 import (
 	"encoding/json"
-	"bytes"
-	"fmt"
 )
 
-// checks if the DashboardExecuteRequestDashboard type satisfies the MappedNullable interface at compile time
-var _ MappedNullable = &DashboardExecuteRequestDashboard{}
+// checks if the SetAlertRequestSubscriptions type satisfies the MappedNullable interface at compile time
+var _ MappedNullable = &SetAlertRequestSubscriptions{}
 
-// DashboardExecuteRequestDashboard struct for DashboardExecuteRequestDashboard
-type DashboardExecuteRequestDashboard struct {
-	Id string `json:"id"`
+// SetAlertRequestSubscriptions Email subscribers to add or update. Emails already subscribed get the settings given here. Subscribers not listed are kept. 
+type SetAlertRequestSubscriptions struct {
+	Emails []string `json:"emails,omitempty"`
+	AutoSnoozeSeconds *int32 `json:"auto_snooze_seconds,omitempty"`
+	OncePerViolation *bool `json:"once_per_violation,omitempty"`
 }
 
-type _DashboardExecuteRequestDashboard DashboardExecuteRequestDashboard
-
-// NewDashboardExecuteRequestDashboard instantiates a new DashboardExecuteRequestDashboard object
+// NewSetAlertRequestSubscriptions instantiates a new SetAlertRequestSubscriptions object
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewDashboardExecuteRequestDashboard(id string) *DashboardExecuteRequestDashboard {
-	this := DashboardExecuteRequestDashboard{}
-	this.Id = id
+func NewSetAlertRequestSubscriptions() *SetAlertRequestSubscriptions {
+	this := SetAlertRequestSubscriptions{}
 	return &this
 }
 
-// NewDashboardExecuteRequestDashboardWithDefaults instantiates a new DashboardExecuteRequestDashboard object
+// NewSetAlertRequestSubscriptionsWithDefaults instantiates a new SetAlertRequestSubscriptions object
 // This constructor will only assign default values to properties that have it defined,
 // but it doesn't guarantee that properties required by API are set
-func NewDashboardExecuteRequestDashboardWithDefaults() *DashboardExecuteRequestDashboard {
-	this := DashboardExecuteRequestDashboard{}
+func NewSetAlertRequestSubscriptionsWithDefaults() *SetAlertRequestSubscriptions {
+	this := SetAlertRequestSubscriptions{}
 	return &this
 }
 
-// GetId returns the Id field value
-func (o *DashboardExecuteRequestDashboard) GetId() string {
-	if o == nil {
-		var ret string
+// GetEmails returns the Emails field value if set, zero value otherwise.
+func (o *SetAlertRequestSubscriptions) GetEmails() []string {
+	if o == nil || IsNil(o.Emails) {
+		var ret []string
 		return ret
 	}
-
-	return o.Id
+	return o.Emails
 }
 
-// GetIdOk returns a tuple with the Id field value
+// GetEmailsOk returns a tuple with the Emails field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *DashboardExecuteRequestDashboard) GetIdOk() (*string, bool) {
-	if o == nil {
+func (o *SetAlertRequestSubscriptions) GetEmailsOk() ([]string, bool) {
+	if o == nil || IsNil(o.Emails) {
 		return nil, false
 	}
-	return &o.Id, true
+	return o.Emails, true
 }
 
-// SetId sets field value
-func (o *DashboardExecuteRequestDashboard) SetId(v string) {
-	o.Id = v
+// HasEmails returns a boolean if a field has been set.
+func (o *SetAlertRequestSubscriptions) HasEmails() bool {
+	if o != nil && !IsNil(o.Emails) {
+		return true
+	}
+
+	return false
 }
 
-func (o DashboardExecuteRequestDashboard) MarshalJSON() ([]byte, error) {
+// SetEmails gets a reference to the given []string and assigns it to the Emails field.
+func (o *SetAlertRequestSubscriptions) SetEmails(v []string) {
+	o.Emails = v
+}
+
+// GetAutoSnoozeSeconds returns the AutoSnoozeSeconds field value if set, zero value otherwise.
+func (o *SetAlertRequestSubscriptions) GetAutoSnoozeSeconds() int32 {
+	if o == nil || IsNil(o.AutoSnoozeSeconds) {
+		var ret int32
+		return ret
+	}
+	return *o.AutoSnoozeSeconds
+}
+
+// GetAutoSnoozeSecondsOk returns a tuple with the AutoSnoozeSeconds field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *SetAlertRequestSubscriptions) GetAutoSnoozeSecondsOk() (*int32, bool) {
+	if o == nil || IsNil(o.AutoSnoozeSeconds) {
+		return nil, false
+	}
+	return o.AutoSnoozeSeconds, true
+}
+
+// HasAutoSnoozeSeconds returns a boolean if a field has been set.
+func (o *SetAlertRequestSubscriptions) HasAutoSnoozeSeconds() bool {
+	if o != nil && !IsNil(o.AutoSnoozeSeconds) {
+		return true
+	}
+
+	return false
+}
+
+// SetAutoSnoozeSeconds gets a reference to the given int32 and assigns it to the AutoSnoozeSeconds field.
+func (o *SetAlertRequestSubscriptions) SetAutoSnoozeSeconds(v int32) {
+	o.AutoSnoozeSeconds = &v
+}
+
+// GetOncePerViolation returns the OncePerViolation field value if set, zero value otherwise.
+func (o *SetAlertRequestSubscriptions) GetOncePerViolation() bool {
+	if o == nil || IsNil(o.OncePerViolation) {
+		var ret bool
+		return ret
+	}
+	return *o.OncePerViolation
+}
+
+// GetOncePerViolationOk returns a tuple with the OncePerViolation field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *SetAlertRequestSubscriptions) GetOncePerViolationOk() (*bool, bool) {
+	if o == nil || IsNil(o.OncePerViolation) {
+		return nil, false
+	}
+	return o.OncePerViolation, true
+}
+
+// HasOncePerViolation returns a boolean if a field has been set.
+func (o *SetAlertRequestSubscriptions) HasOncePerViolation() bool {
+	if o != nil && !IsNil(o.OncePerViolation) {
+		return true
+	}
+
+	return false
+}
+
+// SetOncePerViolation gets a reference to the given bool and assigns it to the OncePerViolation field.
+func (o *SetAlertRequestSubscriptions) SetOncePerViolation(v bool) {
+	o.OncePerViolation = &v
+}
+
+func (o SetAlertRequestSubscriptions) MarshalJSON() ([]byte, error) {
 	toSerialize,err := o.ToMap()
 	if err != nil {
 		return []byte{}, err
@@ -77,81 +146,52 @@ func (o DashboardExecuteRequestDashboard) MarshalJSON() ([]byte, error) {
 	return json.Marshal(toSerialize)
 }
 
-func (o DashboardExecuteRequestDashboard) ToMap() (map[string]interface{}, error) {
+func (o SetAlertRequestSubscriptions) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
-	toSerialize["id"] = o.Id
+	if !IsNil(o.Emails) {
+		toSerialize["emails"] = o.Emails
+	}
+	if !IsNil(o.AutoSnoozeSeconds) {
+		toSerialize["auto_snooze_seconds"] = o.AutoSnoozeSeconds
+	}
+	if !IsNil(o.OncePerViolation) {
+		toSerialize["once_per_violation"] = o.OncePerViolation
+	}
 	return toSerialize, nil
 }
 
-func (o *DashboardExecuteRequestDashboard) UnmarshalJSON(data []byte) (err error) {
-	// This validates that all required properties are included in the JSON object
-	// by unmarshalling the object into a generic map with string keys and checking
-	// that every required field exists as a key in the generic map.
-	requiredProperties := []string{
-		"id",
-	}
-
-	allProperties := make(map[string]interface{})
-
-	err = json.Unmarshal(data, &allProperties)
-
-	if err != nil {
-		return err;
-	}
-
-	for _, requiredProperty := range(requiredProperties) {
-		if _, exists := allProperties[requiredProperty]; !exists {
-			return fmt.Errorf("no value given for required property %v", requiredProperty)
-		}
-	}
-
-	varDashboardExecuteRequestDashboard := _DashboardExecuteRequestDashboard{}
-
-	decoder := json.NewDecoder(bytes.NewReader(data))
-	decoder.DisallowUnknownFields()
-	err = decoder.Decode(&varDashboardExecuteRequestDashboard)
-
-	if err != nil {
-		return err
-	}
-
-	*o = DashboardExecuteRequestDashboard(varDashboardExecuteRequestDashboard)
-
-	return err
-}
-
-type NullableDashboardExecuteRequestDashboard struct {
-	value *DashboardExecuteRequestDashboard
+type NullableSetAlertRequestSubscriptions struct {
+	value *SetAlertRequestSubscriptions
 	isSet bool
 }
 
-func (v NullableDashboardExecuteRequestDashboard) Get() *DashboardExecuteRequestDashboard {
+func (v NullableSetAlertRequestSubscriptions) Get() *SetAlertRequestSubscriptions {
 	return v.value
 }
 
-func (v *NullableDashboardExecuteRequestDashboard) Set(val *DashboardExecuteRequestDashboard) {
+func (v *NullableSetAlertRequestSubscriptions) Set(val *SetAlertRequestSubscriptions) {
 	v.value = val
 	v.isSet = true
 }
 
-func (v NullableDashboardExecuteRequestDashboard) IsSet() bool {
+func (v NullableSetAlertRequestSubscriptions) IsSet() bool {
 	return v.isSet
 }
 
-func (v *NullableDashboardExecuteRequestDashboard) Unset() {
+func (v *NullableSetAlertRequestSubscriptions) Unset() {
 	v.value = nil
 	v.isSet = false
 }
 
-func NewNullableDashboardExecuteRequestDashboard(val *DashboardExecuteRequestDashboard) *NullableDashboardExecuteRequestDashboard {
-	return &NullableDashboardExecuteRequestDashboard{value: val, isSet: true}
+func NewNullableSetAlertRequestSubscriptions(val *SetAlertRequestSubscriptions) *NullableSetAlertRequestSubscriptions {
+	return &NullableSetAlertRequestSubscriptions{value: val, isSet: true}
 }
 
-func (v NullableDashboardExecuteRequestDashboard) MarshalJSON() ([]byte, error) {
+func (v NullableSetAlertRequestSubscriptions) MarshalJSON() ([]byte, error) {
 	return json.Marshal(v.value)
 }
 
-func (v *NullableDashboardExecuteRequestDashboard) UnmarshalJSON(src []byte) error {
+func (v *NullableSetAlertRequestSubscriptions) UnmarshalJSON(src []byte) error {
 	v.isSet = true
 	return json.Unmarshal(src, &v.value)
 }

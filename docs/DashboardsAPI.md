@@ -29,7 +29,7 @@ import (
 )
 
 func main() {
-	dashboardExecuteRequest := *openapiclient.NewDashboardExecuteRequest(*openapiclient.NewDashboardExecuteRequestDashboard("Id_example")) // DashboardExecuteRequest | 
+	dashboardExecuteRequest := *openapiclient.NewDashboardExecuteRequest(*openapiclient.NewDisableAlertRequest("Id_example")) // DashboardExecuteRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)

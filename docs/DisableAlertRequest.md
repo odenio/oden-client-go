@@ -1,4 +1,4 @@
-# DashboardExecuteRequestDashboard
+# DisableAlertRequest
 
 ## Properties
 
@@ -8,39 +8,39 @@ Name | Type | Description | Notes
 
 ## Methods
 
-### NewDashboardExecuteRequestDashboard
+### NewDisableAlertRequest
 
-`func NewDashboardExecuteRequestDashboard(id string, ) *DashboardExecuteRequestDashboard`
+`func NewDisableAlertRequest(id string, ) *DisableAlertRequest`
 
-NewDashboardExecuteRequestDashboard instantiates a new DashboardExecuteRequestDashboard object
+NewDisableAlertRequest instantiates a new DisableAlertRequest object
 This constructor will assign default values to properties that have it defined,
 and makes sure properties required by API are set, but the set of arguments
 will change when the set of required properties is changed
 
-### NewDashboardExecuteRequestDashboardWithDefaults
+### NewDisableAlertRequestWithDefaults
 
-`func NewDashboardExecuteRequestDashboardWithDefaults() *DashboardExecuteRequestDashboard`
+`func NewDisableAlertRequestWithDefaults() *DisableAlertRequest`
 
-NewDashboardExecuteRequestDashboardWithDefaults instantiates a new DashboardExecuteRequestDashboard object
+NewDisableAlertRequestWithDefaults instantiates a new DisableAlertRequest object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
 ### GetId
 
-`func (o *DashboardExecuteRequestDashboard) GetId() string`
+`func (o *DisableAlertRequest) GetId() string`
 
 GetId returns the Id field if non-nil, zero value otherwise.
 
 ### GetIdOk
 
-`func (o *DashboardExecuteRequestDashboard) GetIdOk() (*string, bool)`
+`func (o *DisableAlertRequest) GetIdOk() (*string, bool)`
 
 GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetId
 
-`func (o *DashboardExecuteRequestDashboard) SetId(v string)`
+`func (o *DisableAlertRequest) SetId(v string)`
 
 SetId sets Id field to given value.
 

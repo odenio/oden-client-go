@@ -166,6 +166,9 @@ All URIs are relative to *https://api.oden.app*
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
+*AlertsAPI* | [**DisableAlert**](docs/AlertsAPI.md#disablealert) | **Post** /v2/alert/disable | Disable a threshold alert
+*AlertsAPI* | [**SearchAlerts**](docs/AlertsAPI.md#searchalerts) | **Post** /v2/alert/search | Search threshold alerts
+*AlertsAPI* | [**SetAlert**](docs/AlertsAPI.md#setalert) | **Post** /v2/alert/set | Create or update a threshold alert
 *CalculatedMetricsAPI* | [**DeleteCalculatedMetric**](docs/CalculatedMetricsAPI.md#deletecalculatedmetric) | **Post** /v2/calculated_metric/delete | Delete a calculated metric
 *CalculatedMetricsAPI* | [**SearchCalculatedMetrics**](docs/CalculatedMetricsAPI.md#searchcalculatedmetrics) | **Post** /v2/calculated_metric/search | Search calculated metrics on a line
 *CalculatedMetricsAPI* | [**SetCalculatedMetric**](docs/CalculatedMetricsAPI.md#setcalculatedmetric) | **Post** /v2/calculated_metric/set | Create or update a calculated metric
@@ -244,6 +247,10 @@ Class | Method | HTTP request | Description
 
 ## Documentation For Models
 
+ - [Alert](docs/Alert.md)
+ - [AlertBound](docs/AlertBound.md)
+ - [AlertKind](docs/AlertKind.md)
+ - [AlertSubscription](docs/AlertSubscription.md)
  - [BatchMetadata](docs/BatchMetadata.md)
  - [BulkDeleteIntervals200Response](docs/BulkDeleteIntervals200Response.md)
  - [BulkDeleteQualityTestsRequest](docs/BulkDeleteQualityTestsRequest.md)
@@ -260,7 +267,6 @@ Class | Method | HTTP request | Description
  - [DashboardExecuteFiltersStatesStateCategoryAndReasonsInner](docs/DashboardExecuteFiltersStatesStateCategoryAndReasonsInner.md)
  - [DashboardExecuteRange](docs/DashboardExecuteRange.md)
  - [DashboardExecuteRequest](docs/DashboardExecuteRequest.md)
- - [DashboardExecuteRequestDashboard](docs/DashboardExecuteRequestDashboard.md)
  - [DashboardExecuteResult](docs/DashboardExecuteResult.md)
  - [DashboardExecuteResultRange](docs/DashboardExecuteResultRange.md)
  - [DeleteCalculatedMetricRequest](docs/DeleteCalculatedMetricRequest.md)
@@ -269,6 +275,7 @@ Class | Method | HTTP request | Description
  - [DeleteMetricsRequest](docs/DeleteMetricsRequest.md)
  - [DeleteStateReasonsRequest](docs/DeleteStateReasonsRequest.md)
  - [Device](docs/Device.md)
+ - [DisableAlertRequest](docs/DisableAlertRequest.md)
  - [Factory](docs/Factory.md)
  - [GenericError](docs/GenericError.md)
  - [GetProcessAiConfigRequest](docs/GetProcessAiConfigRequest.md)
@@ -302,6 +309,7 @@ Class | Method | HTTP request | Description
  - [RunMetadata](docs/RunMetadata.md)
  - [ScrapYieldData](docs/ScrapYieldData.md)
  - [ScrapYieldSchema](docs/ScrapYieldSchema.md)
+ - [SearchAlertsRequest](docs/SearchAlertsRequest.md)
  - [SearchCalculatedMetricsRequest](docs/SearchCalculatedMetricsRequest.md)
  - [SearchDevicesRequest](docs/SearchDevicesRequest.md)
  - [SearchIntervalTypeLineWorkflowsRequest](docs/SearchIntervalTypeLineWorkflowsRequest.md)
@@ -315,6 +323,8 @@ Class | Method | HTTP request | Description
  - [SearchProcessAiConfigRevisionsRequest](docs/SearchProcessAiConfigRevisionsRequest.md)
  - [SearchScrapYieldRequest](docs/SearchScrapYieldRequest.md)
  - [SearchWindowedMetricTemplateFunctionsRequest](docs/SearchWindowedMetricTemplateFunctionsRequest.md)
+ - [SetAlertRequest](docs/SetAlertRequest.md)
+ - [SetAlertRequestSubscriptions](docs/SetAlertRequestSubscriptions.md)
  - [SetCalculatedMetricRequest](docs/SetCalculatedMetricRequest.md)
  - [SetCalculatedMetricRequestComponentsInner](docs/SetCalculatedMetricRequestComponentsInner.md)
  - [SetCalculatedMetricRequestMachine](docs/SetCalculatedMetricRequestMachine.md)
