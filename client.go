@@ -82,6 +82,8 @@ type APIClient struct {
 
 	ScrapYieldDataAPI *ScrapYieldDataAPIService
 
+	ShiftsAPI *ShiftsAPIService
+
 	StatesAPI *StatesAPIService
 
 	TargetsAPI *TargetsAPIService
@@ -123,6 +125,7 @@ func NewAPIClient(cfg *Configuration) *APIClient {
 	c.ProductsAPI = (*ProductsAPIService)(&c.common)
 	c.QualityTestAPI = (*QualityTestAPIService)(&c.common)
 	c.ScrapYieldDataAPI = (*ScrapYieldDataAPIService)(&c.common)
+	c.ShiftsAPI = (*ShiftsAPIService)(&c.common)
 	c.StatesAPI = (*StatesAPIService)(&c.common)
 	c.TargetsAPI = (*TargetsAPIService)(&c.common)
 	c.TurbineAPI = (*TurbineAPIService)(&c.common)

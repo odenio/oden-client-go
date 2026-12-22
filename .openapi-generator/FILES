@@ -19,6 +19,7 @@ api_product_mappings.go
 api_products.go
 api_quality_test_.go
 api_scrap_yield_data.go
+api_shifts.go
 api_states.go
 api_targets.go
 api_turbine.go
@@ -61,6 +62,8 @@ docs/DeleteCalculatedMetricRequest.md
 docs/DeleteMetricGroupRequest.md
 docs/DeleteMetricIntervalTypeMappingRequest.md
 docs/DeleteMetricsRequest.md
+docs/DeleteShiftGroup200Response.md
+docs/DeleteShiftGroupRequest.md
 docs/DeleteStateReasonsRequest.md
 docs/Device.md
 docs/DisableAlertRequest.md
@@ -150,6 +153,7 @@ docs/SearchScheduledQueriesRequest.md
 docs/SearchScheduledQueryTasksRequest.md
 docs/SearchScrapCodesRequest.md
 docs/SearchScrapYieldRequest.md
+docs/SearchShiftGroupsRequest.md
 docs/SearchWindowedMetricTemplateFunctionsRequest.md
 docs/SetAlertRequest.md
 docs/SetAlertRequestSubscriptions.md
@@ -177,6 +181,9 @@ docs/SetProcessAiConfigRequest.md
 docs/SetScrapCodesRequest.md
 docs/SetScrapCodesRequestScrapCodesInner.md
 docs/SetScrapYieldRequest.md
+docs/Shift.md
+docs/ShiftGroup.md
+docs/ShiftsAPI.md
 docs/StateCategory.md
 docs/StateCategoryDetail.md
 docs/StateCategorySearch.md
@@ -236,6 +243,8 @@ model_delete_calculated_metric_request.go
 model_delete_metric_group_request.go
 model_delete_metric_interval_type_mapping_request.go
 model_delete_metrics_request.go
+model_delete_shift_group_200_response.go
+model_delete_shift_group_request.go
 model_delete_state_reasons_request.go
 model_device.go
 model_disable_alert_request.go
@@ -312,6 +321,7 @@ model_search_scheduled_queries_request.go
 model_search_scheduled_query_tasks_request.go
 model_search_scrap_codes_request.go
 model_search_scrap_yield_request.go
+model_search_shift_groups_request.go
 model_search_windowed_metric_template_functions_request.go
 model_set_alert_request.go
 model_set_alert_request_subscriptions.go
@@ -339,6 +349,8 @@ model_set_process_ai_config_request.go
 model_set_scrap_codes_request.go
 model_set_scrap_codes_request_scrap_codes_inner.go
 model_set_scrap_yield_request.go
+model_shift.go
+model_shift_group.go
 model_state_category.go
 model_state_category_detail.go
 model_state_category_search.go
@@ -375,6 +387,7 @@ test/api_product_mappings_test.go
 test/api_products_test.go
 test/api_quality_test__test.go
 test/api_scrap_yield_data_test.go
+test/api_shifts_test.go
 test/api_states_test.go
 test/api_targets_test.go
 test/api_turbine_test.go
