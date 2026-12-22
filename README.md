@@ -240,6 +240,13 @@ Class | Method | HTTP request | Description
 *TargetsAPI* | [**SearchTargets**](docs/TargetsAPI.md#searchtargets) | **Post** /v2/target/search | Search metric targets
 *TargetsAPI* | [**SetPerformanceTarget**](docs/TargetsAPI.md#setperformancetarget) | **Post** /v2/performance_target/set | Create or update a line&#39;s performance (rate) target for a product
 *TargetsAPI* | [**SetTarget**](docs/TargetsAPI.md#settarget) | **Post** /v2/target/set | Create or update a metric target
+*TurbineAPI* | [**DeleteOqlGeneratedMetric**](docs/TurbineAPI.md#deleteoqlgeneratedmetric) | **Post** /v2/oql_generated_metric/delete | Delete an OQL-generated metric
+*TurbineAPI* | [**DeleteScheduledQuery**](docs/TurbineAPI.md#deletescheduledquery) | **Post** /v2/scheduled_query/delete | Delete a scheduled OQL query
+*TurbineAPI* | [**SearchOqlGeneratedMetrics**](docs/TurbineAPI.md#searchoqlgeneratedmetrics) | **Post** /v2/oql_generated_metric/search | Search OQL-generated metrics
+*TurbineAPI* | [**SearchScheduledQueries**](docs/TurbineAPI.md#searchscheduledqueries) | **Post** /v2/scheduled_query/search | Search scheduled OQL queries
+*TurbineAPI* | [**SearchScheduledQueryTasks**](docs/TurbineAPI.md#searchscheduledquerytasks) | **Post** /v2/scheduled_query_task/search | Search scheduled query executions
+*TurbineAPI* | [**SetOqlGeneratedMetric**](docs/TurbineAPI.md#setoqlgeneratedmetric) | **Post** /v2/oql_generated_metric/set | Create or update an OQL-generated metric
+*TurbineAPI* | [**SetScheduledQuery**](docs/TurbineAPI.md#setscheduledquery) | **Post** /v2/scheduled_query/set | Create or update a scheduled OQL query
 *WindowedMetricsAPI* | [**DeleteWindowedMetric**](docs/WindowedMetricsAPI.md#deletewindowedmetric) | **Post** /v2/windowed_metric/delete | Delete a windowed metric
 *WindowedMetricsAPI* | [**SearchWindowedMetricTemplateFunctions**](docs/WindowedMetricsAPI.md#searchwindowedmetrictemplatefunctions) | **Post** /v2/windowed_metric_template_function/search | List windowed metric template functions
 *WindowedMetricsAPI* | [**SearchWindowedMetrics**](docs/WindowedMetricsAPI.md#searchwindowedmetrics) | **Post** /v2/windowed_metric/search | Search windowed metrics on a line
@@ -298,6 +305,7 @@ Class | Method | HTTP request | Description
  - [MetricGroupMapping](docs/MetricGroupMapping.md)
  - [MetricIntervalTypeMapping](docs/MetricIntervalTypeMapping.md)
  - [MetricType](docs/MetricType.md)
+ - [OQLGeneratedMetric](docs/OQLGeneratedMetric.md)
  - [OQLQuery](docs/OQLQuery.md)
  - [ParameterError](docs/ParameterError.md)
  - [ProcessAIConfig](docs/ProcessAIConfig.md)
@@ -307,6 +315,9 @@ Class | Method | HTTP request | Description
  - [QualitySchema](docs/QualitySchema.md)
  - [QualityTest](docs/QualityTest.md)
  - [RunMetadata](docs/RunMetadata.md)
+ - [ScheduledQuery](docs/ScheduledQuery.md)
+ - [ScheduledQueryTask](docs/ScheduledQueryTask.md)
+ - [ScheduledQueryTaskStatus](docs/ScheduledQueryTaskStatus.md)
  - [ScrapYieldData](docs/ScrapYieldData.md)
  - [ScrapYieldSchema](docs/ScrapYieldSchema.md)
  - [SearchAlertsRequest](docs/SearchAlertsRequest.md)
@@ -320,7 +331,10 @@ Class | Method | HTTP request | Description
  - [SearchMaintenanceWorkOrdersRequest](docs/SearchMaintenanceWorkOrdersRequest.md)
  - [SearchMetricIntervalTypeMappingsRequest](docs/SearchMetricIntervalTypeMappingsRequest.md)
  - [SearchMetricsRequest](docs/SearchMetricsRequest.md)
+ - [SearchOqlGeneratedMetricsRequest](docs/SearchOqlGeneratedMetricsRequest.md)
  - [SearchProcessAiConfigRevisionsRequest](docs/SearchProcessAiConfigRevisionsRequest.md)
+ - [SearchScheduledQueriesRequest](docs/SearchScheduledQueriesRequest.md)
+ - [SearchScheduledQueryTasksRequest](docs/SearchScheduledQueryTasksRequest.md)
  - [SearchScrapYieldRequest](docs/SearchScrapYieldRequest.md)
  - [SearchWindowedMetricTemplateFunctionsRequest](docs/SearchWindowedMetricTemplateFunctionsRequest.md)
  - [SetAlertRequest](docs/SetAlertRequest.md)

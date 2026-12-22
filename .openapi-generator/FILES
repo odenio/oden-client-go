@@ -20,6 +20,7 @@ api_quality_test_.go
 api_scrap_yield_data.go
 api_states.go
 api_targets.go
+api_turbine.go
 api_windowed_metrics.go
 client.go
 configuration.go
@@ -83,6 +84,7 @@ docs/MetricIntervalTypeMapping.md
 docs/MetricType.md
 docs/MetricsAPI.md
 docs/OQLAPI.md
+docs/OQLGeneratedMetric.md
 docs/OQLQuery.md
 docs/ParameterError.md
 docs/ProcessAIAPI.md
@@ -97,6 +99,9 @@ docs/QualitySchema.md
 docs/QualityTest.md
 docs/QualityTestAPI.md
 docs/RunMetadata.md
+docs/ScheduledQuery.md
+docs/ScheduledQueryTask.md
+docs/ScheduledQueryTaskStatus.md
 docs/ScrapYieldData.md
 docs/ScrapYieldDataAPI.md
 docs/ScrapYieldSchema.md
@@ -111,7 +116,10 @@ docs/SearchMachinesRequest.md
 docs/SearchMaintenanceWorkOrdersRequest.md
 docs/SearchMetricIntervalTypeMappingsRequest.md
 docs/SearchMetricsRequest.md
+docs/SearchOqlGeneratedMetricsRequest.md
 docs/SearchProcessAiConfigRevisionsRequest.md
+docs/SearchScheduledQueriesRequest.md
+docs/SearchScheduledQueryTasksRequest.md
 docs/SearchScrapYieldRequest.md
 docs/SearchWindowedMetricTemplateFunctionsRequest.md
 docs/SetAlertRequest.md
@@ -147,6 +155,7 @@ docs/StateReasonSet.md
 docs/StatesAPI.md
 docs/Target.md
 docs/TargetsAPI.md
+docs/TurbineAPI.md
 docs/Unit.md
 docs/UpdateStateReasonsRequest.md
 docs/WindowedMetric.md
@@ -208,6 +217,7 @@ model_metric_group_label.go
 model_metric_group_mapping.go
 model_metric_interval_type_mapping.go
 model_metric_type.go
+model_oql_generated_metric.go
 model_oql_query.go
 model_parameter_error.go
 model_process_ai_config.go
@@ -217,6 +227,9 @@ model_product_mapping.go
 model_quality_schema.go
 model_quality_test_.go
 model_run_metadata.go
+model_scheduled_query.go
+model_scheduled_query_task.go
+model_scheduled_query_task_status.go
 model_scrap_yield_data.go
 model_scrap_yield_schema.go
 model_search_alerts_request.go
@@ -230,7 +243,10 @@ model_search_machines_request.go
 model_search_maintenance_work_orders_request.go
 model_search_metric_interval_type_mappings_request.go
 model_search_metrics_request.go
+model_search_oql_generated_metrics_request.go
 model_search_process_ai_config_revisions_request.go
+model_search_scheduled_queries_request.go
+model_search_scheduled_query_tasks_request.go
 model_search_scrap_yield_request.go
 model_search_windowed_metric_template_functions_request.go
 model_set_alert_request.go
@@ -288,5 +304,6 @@ test/api_quality_test__test.go
 test/api_scrap_yield_data_test.go
 test/api_states_test.go
 test/api_targets_test.go
+test/api_turbine_test.go
 test/api_windowed_metrics_test.go
 utils.go
