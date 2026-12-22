@@ -208,7 +208,12 @@ Class | Method | HTTP request | Description
 *MetricsAPI* | [**DeleteMetrics**](docs/MetricsAPI.md#deletemetrics) | **Post** /v2/metrics/delete | Delete raw metrics from a line
 *MetricsAPI* | [**SearchMetrics**](docs/MetricsAPI.md#searchmetrics) | **Post** /v2/metrics/search | Search metrics on a line
 *MetricsAPI* | [**SetMetrics**](docs/MetricsAPI.md#setmetrics) | **Post** /v2/metrics/set | Create or update raw metrics on a line
+*OQLAPI* | [**DeleteOqlMacro**](docs/OQLAPI.md#deleteoqlmacro) | **Post** /v2/oql_macro/delete | Delete an OQL macro
+*OQLAPI* | [**RestoreOqlMacroRevision**](docs/OQLAPI.md#restoreoqlmacrorevision) | **Post** /v2/oql_macro_revision/restore | Restore an OQL macro to an earlier revision
 *OQLAPI* | [**RunOqlQuery**](docs/OQLAPI.md#runoqlquery) | **Post** /v2/oql/query | Run an OQL query
+*OQLAPI* | [**SearchOqlMacroRevisions**](docs/OQLAPI.md#searchoqlmacrorevisions) | **Post** /v2/oql_macro_revision/search | List an OQL macro&#39;s revisions
+*OQLAPI* | [**SearchOqlMacros**](docs/OQLAPI.md#searchoqlmacros) | **Post** /v2/oql_macro/search | Search OQL macros
+*OQLAPI* | [**SetOqlMacro**](docs/OQLAPI.md#setoqlmacro) | **Post** /v2/oql_macro/set | Create or update an OQL macro
 *ProcessAIAPI* | [**GetProcessAiConfig**](docs/ProcessAIAPI.md#getprocessaiconfig) | **Post** /v2/process_ai_config/search | Get the Process AI config for a line
 *ProcessAIAPI* | [**SearchProcessAiConfigRevisions**](docs/ProcessAIAPI.md#searchprocessaiconfigrevisions) | **Post** /v2/process_ai_config_revisions/search | List revisions of a line&#39;s Process AI config
 *ProcessAIAPI* | [**SetProcessAiConfig**](docs/ProcessAIAPI.md#setprocessaiconfig) | **Post** /v2/process_ai_config/set | Save and publish a line&#39;s Process AI config
@@ -306,6 +311,8 @@ Class | Method | HTTP request | Description
  - [MetricIntervalTypeMapping](docs/MetricIntervalTypeMapping.md)
  - [MetricType](docs/MetricType.md)
  - [OQLGeneratedMetric](docs/OQLGeneratedMetric.md)
+ - [OQLMacro](docs/OQLMacro.md)
+ - [OQLMacroRevision](docs/OQLMacroRevision.md)
  - [OQLQuery](docs/OQLQuery.md)
  - [ParameterError](docs/ParameterError.md)
  - [ProcessAIConfig](docs/ProcessAIConfig.md)
@@ -314,6 +321,7 @@ Class | Method | HTTP request | Description
  - [ProductMapping](docs/ProductMapping.md)
  - [QualitySchema](docs/QualitySchema.md)
  - [QualityTest](docs/QualityTest.md)
+ - [RestoreOqlMacroRevisionRequest](docs/RestoreOqlMacroRevisionRequest.md)
  - [RunMetadata](docs/RunMetadata.md)
  - [ScheduledQuery](docs/ScheduledQuery.md)
  - [ScheduledQueryTask](docs/ScheduledQueryTask.md)
@@ -332,6 +340,8 @@ Class | Method | HTTP request | Description
  - [SearchMetricIntervalTypeMappingsRequest](docs/SearchMetricIntervalTypeMappingsRequest.md)
  - [SearchMetricsRequest](docs/SearchMetricsRequest.md)
  - [SearchOqlGeneratedMetricsRequest](docs/SearchOqlGeneratedMetricsRequest.md)
+ - [SearchOqlMacroRevisionsRequest](docs/SearchOqlMacroRevisionsRequest.md)
+ - [SearchOqlMacrosRequest](docs/SearchOqlMacrosRequest.md)
  - [SearchProcessAiConfigRevisionsRequest](docs/SearchProcessAiConfigRevisionsRequest.md)
  - [SearchScheduledQueriesRequest](docs/SearchScheduledQueriesRequest.md)
  - [SearchScheduledQueryTasksRequest](docs/SearchScheduledQueryTasksRequest.md)
@@ -354,6 +364,7 @@ Class | Method | HTTP request | Description
  - [SetMetricIntervalTypeMappingRequest](docs/SetMetricIntervalTypeMappingRequest.md)
  - [SetMetricsRequest](docs/SetMetricsRequest.md)
  - [SetMetricsRequestMetricsInner](docs/SetMetricsRequestMetricsInner.md)
+ - [SetOqlMacroRequest](docs/SetOqlMacroRequest.md)
  - [SetPerformanceTargetRequest](docs/SetPerformanceTargetRequest.md)
  - [SetProcessAiConfigRequest](docs/SetProcessAiConfigRequest.md)
  - [SetScrapYieldRequest](docs/SetScrapYieldRequest.md)
