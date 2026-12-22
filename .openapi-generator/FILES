@@ -105,6 +105,7 @@ docs/RunMetadata.md
 docs/ScheduledQuery.md
 docs/ScheduledQueryTask.md
 docs/ScheduledQueryTaskStatus.md
+docs/ScrapCode.md
 docs/ScrapYieldData.md
 docs/ScrapYieldDataAPI.md
 docs/ScrapYieldSchema.md
@@ -125,6 +126,7 @@ docs/SearchOqlMacrosRequest.md
 docs/SearchProcessAiConfigRevisionsRequest.md
 docs/SearchScheduledQueriesRequest.md
 docs/SearchScheduledQueryTasksRequest.md
+docs/SearchScrapCodesRequest.md
 docs/SearchScrapYieldRequest.md
 docs/SearchWindowedMetricTemplateFunctionsRequest.md
 docs/SetAlertRequest.md
@@ -147,6 +149,8 @@ docs/SetMetricsRequestMetricsInner.md
 docs/SetOqlMacroRequest.md
 docs/SetPerformanceTargetRequest.md
 docs/SetProcessAiConfigRequest.md
+docs/SetScrapCodesRequest.md
+docs/SetScrapCodesRequestScrapCodesInner.md
 docs/SetScrapYieldRequest.md
 docs/StateCategory.md
 docs/StateCategoryDetail.md
@@ -239,6 +243,7 @@ model_run_metadata.go
 model_scheduled_query.go
 model_scheduled_query_task.go
 model_scheduled_query_task_status.go
+model_scrap_code.go
 model_scrap_yield_data.go
 model_scrap_yield_schema.go
 model_search_alerts_request.go
@@ -258,6 +263,7 @@ model_search_oql_macros_request.go
 model_search_process_ai_config_revisions_request.go
 model_search_scheduled_queries_request.go
 model_search_scheduled_query_tasks_request.go
+model_search_scrap_codes_request.go
 model_search_scrap_yield_request.go
 model_search_windowed_metric_template_functions_request.go
 model_set_alert_request.go
@@ -280,6 +286,8 @@ model_set_metrics_request_metrics_inner.go
 model_set_oql_macro_request.go
 model_set_performance_target_request.go
 model_set_process_ai_config_request.go
+model_set_scrap_codes_request.go
+model_set_scrap_codes_request_scrap_codes_inner.go
 model_set_scrap_yield_request.go
 model_state_category.go
 model_state_category_detail.go

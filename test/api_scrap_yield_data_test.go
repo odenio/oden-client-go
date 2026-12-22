@@ -33,6 +33,30 @@ func Test_oden_ScrapYieldDataAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test ScrapYieldDataAPIService DeleteScrapYieldSchema", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.ScrapYieldDataAPI.DeleteScrapYieldSchema(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test ScrapYieldDataAPIService SearchScrapCodes", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.ScrapYieldDataAPI.SearchScrapCodes(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test ScrapYieldDataAPIService SearchScrapYield", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
@@ -44,6 +68,30 @@ func Test_oden_ScrapYieldDataAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test ScrapYieldDataAPIService SearchScrapYieldSchemas", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.ScrapYieldDataAPI.SearchScrapYieldSchemas(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test ScrapYieldDataAPIService SetScrapCodes", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.ScrapYieldDataAPI.SetScrapCodes(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test ScrapYieldDataAPIService SetScrapYield", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
@@ -51,6 +99,18 @@ func Test_oden_ScrapYieldDataAPIService(t *testing.T) {
 		httpRes, err := apiClient.ScrapYieldDataAPI.SetScrapYield(context.Background()).Execute()
 
 		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test ScrapYieldDataAPIService SetScrapYieldSchema", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.ScrapYieldDataAPI.SetScrapYieldSchema(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})

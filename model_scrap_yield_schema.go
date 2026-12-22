@@ -18,14 +18,20 @@ import (
 // checks if the ScrapYieldSchema type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &ScrapYieldSchema{}
 
-// ScrapYieldSchema Scrap yield schema represents a factory's scrap/yield data ingestion configuration. 
+// ScrapYieldSchema Scrap yield schema represents a factory's scrap/yield data ingestion configuration. The json paths are top-level keys of a scrap/yield record's `raw_data`. 
 type ScrapYieldSchema struct {
 	Id *string `json:"id,omitempty"`
 	Factory *Factory `json:"factory,omitempty"`
+	// Top-level raw_data key holding the scrap amount.
+	ScrapJsonPath *string `json:"scrap_json_path,omitempty"`
 	ScrapConversionFactor *float64 `json:"scrap_conversion_factor,omitempty"`
 	ScrapUnit *Unit `json:"scrap_unit,omitempty"`
+	// Top-level raw_data key holding the yield amount.
+	YieldJsonPath *string `json:"yield_json_path,omitempty"`
 	YieldConversionFactor *float64 `json:"yield_conversion_factor,omitempty"`
 	YieldUnit *Unit `json:"yield_unit,omitempty"`
+	// Top-level raw_data key holding the scrap code; empty when unused.
+	ScrapCodeJsonPath *string `json:"scrap_code_json_path,omitempty"`
 }
 
 // NewScrapYieldSchema instantiates a new ScrapYieldSchema object
@@ -109,6 +115,38 @@ func (o *ScrapYieldSchema) SetFactory(v Factory) {
 	o.Factory = &v
 }
 
+// GetScrapJsonPath returns the ScrapJsonPath field value if set, zero value otherwise.
+func (o *ScrapYieldSchema) GetScrapJsonPath() string {
+	if o == nil || IsNil(o.ScrapJsonPath) {
+		var ret string
+		return ret
+	}
+	return *o.ScrapJsonPath
+}
+
+// GetScrapJsonPathOk returns a tuple with the ScrapJsonPath field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *ScrapYieldSchema) GetScrapJsonPathOk() (*string, bool) {
+	if o == nil || IsNil(o.ScrapJsonPath) {
+		return nil, false
+	}
+	return o.ScrapJsonPath, true
+}
+
+// HasScrapJsonPath returns a boolean if a field has been set.
+func (o *ScrapYieldSchema) HasScrapJsonPath() bool {
+	if o != nil && !IsNil(o.ScrapJsonPath) {
+		return true
+	}
+
+	return false
+}
+
+// SetScrapJsonPath gets a reference to the given string and assigns it to the ScrapJsonPath field.
+func (o *ScrapYieldSchema) SetScrapJsonPath(v string) {
+	o.ScrapJsonPath = &v
+}
+
 // GetScrapConversionFactor returns the ScrapConversionFactor field value if set, zero value otherwise.
 func (o *ScrapYieldSchema) GetScrapConversionFactor() float64 {
 	if o == nil || IsNil(o.ScrapConversionFactor) {
@@ -171,6 +209,38 @@ func (o *ScrapYieldSchema) HasScrapUnit() bool {
 // SetScrapUnit gets a reference to the given Unit and assigns it to the ScrapUnit field.
 func (o *ScrapYieldSchema) SetScrapUnit(v Unit) {
 	o.ScrapUnit = &v
+}
+
+// GetYieldJsonPath returns the YieldJsonPath field value if set, zero value otherwise.
+func (o *ScrapYieldSchema) GetYieldJsonPath() string {
+	if o == nil || IsNil(o.YieldJsonPath) {
+		var ret string
+		return ret
+	}
+	return *o.YieldJsonPath
+}
+
+// GetYieldJsonPathOk returns a tuple with the YieldJsonPath field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *ScrapYieldSchema) GetYieldJsonPathOk() (*string, bool) {
+	if o == nil || IsNil(o.YieldJsonPath) {
+		return nil, false
+	}
+	return o.YieldJsonPath, true
+}
+
+// HasYieldJsonPath returns a boolean if a field has been set.
+func (o *ScrapYieldSchema) HasYieldJsonPath() bool {
+	if o != nil && !IsNil(o.YieldJsonPath) {
+		return true
+	}
+
+	return false
+}
+
+// SetYieldJsonPath gets a reference to the given string and assigns it to the YieldJsonPath field.
+func (o *ScrapYieldSchema) SetYieldJsonPath(v string) {
+	o.YieldJsonPath = &v
 }
 
 // GetYieldConversionFactor returns the YieldConversionFactor field value if set, zero value otherwise.
@@ -237,6 +307,38 @@ func (o *ScrapYieldSchema) SetYieldUnit(v Unit) {
 	o.YieldUnit = &v
 }
 
+// GetScrapCodeJsonPath returns the ScrapCodeJsonPath field value if set, zero value otherwise.
+func (o *ScrapYieldSchema) GetScrapCodeJsonPath() string {
+	if o == nil || IsNil(o.ScrapCodeJsonPath) {
+		var ret string
+		return ret
+	}
+	return *o.ScrapCodeJsonPath
+}
+
+// GetScrapCodeJsonPathOk returns a tuple with the ScrapCodeJsonPath field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *ScrapYieldSchema) GetScrapCodeJsonPathOk() (*string, bool) {
+	if o == nil || IsNil(o.ScrapCodeJsonPath) {
+		return nil, false
+	}
+	return o.ScrapCodeJsonPath, true
+}
+
+// HasScrapCodeJsonPath returns a boolean if a field has been set.
+func (o *ScrapYieldSchema) HasScrapCodeJsonPath() bool {
+	if o != nil && !IsNil(o.ScrapCodeJsonPath) {
+		return true
+	}
+
+	return false
+}
+
+// SetScrapCodeJsonPath gets a reference to the given string and assigns it to the ScrapCodeJsonPath field.
+func (o *ScrapYieldSchema) SetScrapCodeJsonPath(v string) {
+	o.ScrapCodeJsonPath = &v
+}
+
 func (o ScrapYieldSchema) MarshalJSON() ([]byte, error) {
 	toSerialize,err := o.ToMap()
 	if err != nil {
@@ -253,17 +355,26 @@ func (o ScrapYieldSchema) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Factory) {
 		toSerialize["factory"] = o.Factory
 	}
+	if !IsNil(o.ScrapJsonPath) {
+		toSerialize["scrap_json_path"] = o.ScrapJsonPath
+	}
 	if !IsNil(o.ScrapConversionFactor) {
 		toSerialize["scrap_conversion_factor"] = o.ScrapConversionFactor
 	}
 	if !IsNil(o.ScrapUnit) {
 		toSerialize["scrap_unit"] = o.ScrapUnit
 	}
+	if !IsNil(o.YieldJsonPath) {
+		toSerialize["yield_json_path"] = o.YieldJsonPath
+	}
 	if !IsNil(o.YieldConversionFactor) {
 		toSerialize["yield_conversion_factor"] = o.YieldConversionFactor
 	}
 	if !IsNil(o.YieldUnit) {
 		toSerialize["yield_unit"] = o.YieldUnit
+	}
+	if !IsNil(o.ScrapCodeJsonPath) {
+		toSerialize["scrap_code_json_path"] = o.ScrapCodeJsonPath
 	}
 	return toSerialize, nil
 }

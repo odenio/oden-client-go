@@ -66,6 +66,18 @@ func Test_oden_QualityTestAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test QualityTestAPIService SetQualitySchema", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.QualityTestAPI.SetQualitySchema(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test QualityTestAPIService SetQualityTest", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test

@@ -6,10 +6,13 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** |  | [optional] 
 **Factory** | Pointer to [**Factory**](Factory.md) |  | [optional] 
+**ScrapJsonPath** | Pointer to **string** | Top-level raw_data key holding the scrap amount. | [optional] 
 **ScrapConversionFactor** | Pointer to **float64** |  | [optional] 
 **ScrapUnit** | Pointer to [**Unit**](Unit.md) |  | [optional] 
+**YieldJsonPath** | Pointer to **string** | Top-level raw_data key holding the yield amount. | [optional] 
 **YieldConversionFactor** | Pointer to **float64** |  | [optional] 
 **YieldUnit** | Pointer to [**Unit**](Unit.md) |  | [optional] 
+**ScrapCodeJsonPath** | Pointer to **string** | Top-level raw_data key holding the scrap code; empty when unused. | [optional] 
 
 ## Methods
 
@@ -80,6 +83,31 @@ SetFactory sets Factory field to given value.
 
 HasFactory returns a boolean if a field has been set.
 
+### GetScrapJsonPath
+
+`func (o *ScrapYieldSchema) GetScrapJsonPath() string`
+
+GetScrapJsonPath returns the ScrapJsonPath field if non-nil, zero value otherwise.
+
+### GetScrapJsonPathOk
+
+`func (o *ScrapYieldSchema) GetScrapJsonPathOk() (*string, bool)`
+
+GetScrapJsonPathOk returns a tuple with the ScrapJsonPath field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetScrapJsonPath
+
+`func (o *ScrapYieldSchema) SetScrapJsonPath(v string)`
+
+SetScrapJsonPath sets ScrapJsonPath field to given value.
+
+### HasScrapJsonPath
+
+`func (o *ScrapYieldSchema) HasScrapJsonPath() bool`
+
+HasScrapJsonPath returns a boolean if a field has been set.
+
 ### GetScrapConversionFactor
 
 `func (o *ScrapYieldSchema) GetScrapConversionFactor() float64`
@@ -130,6 +158,31 @@ SetScrapUnit sets ScrapUnit field to given value.
 
 HasScrapUnit returns a boolean if a field has been set.
 
+### GetYieldJsonPath
+
+`func (o *ScrapYieldSchema) GetYieldJsonPath() string`
+
+GetYieldJsonPath returns the YieldJsonPath field if non-nil, zero value otherwise.
+
+### GetYieldJsonPathOk
+
+`func (o *ScrapYieldSchema) GetYieldJsonPathOk() (*string, bool)`
+
+GetYieldJsonPathOk returns a tuple with the YieldJsonPath field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetYieldJsonPath
+
+`func (o *ScrapYieldSchema) SetYieldJsonPath(v string)`
+
+SetYieldJsonPath sets YieldJsonPath field to given value.
+
+### HasYieldJsonPath
+
+`func (o *ScrapYieldSchema) HasYieldJsonPath() bool`
+
+HasYieldJsonPath returns a boolean if a field has been set.
+
 ### GetYieldConversionFactor
 
 `func (o *ScrapYieldSchema) GetYieldConversionFactor() float64`
@@ -179,6 +232,31 @@ SetYieldUnit sets YieldUnit field to given value.
 `func (o *ScrapYieldSchema) HasYieldUnit() bool`
 
 HasYieldUnit returns a boolean if a field has been set.
+
+### GetScrapCodeJsonPath
+
+`func (o *ScrapYieldSchema) GetScrapCodeJsonPath() string`
+
+GetScrapCodeJsonPath returns the ScrapCodeJsonPath field if non-nil, zero value otherwise.
+
+### GetScrapCodeJsonPathOk
+
+`func (o *ScrapYieldSchema) GetScrapCodeJsonPathOk() (*string, bool)`
+
+GetScrapCodeJsonPathOk returns a tuple with the ScrapCodeJsonPath field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetScrapCodeJsonPath
+
+`func (o *ScrapYieldSchema) SetScrapCodeJsonPath(v string)`
+
+SetScrapCodeJsonPath sets ScrapCodeJsonPath field to given value.
+
+### HasScrapCodeJsonPath
+
+`func (o *ScrapYieldSchema) HasScrapCodeJsonPath() bool`
+
+HasScrapCodeJsonPath returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
