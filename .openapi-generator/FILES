@@ -38,7 +38,11 @@ docs/BulkUpdateIntervals200Response.md
 docs/BulkUpdateIntervals200ResponseFailedIntervalsInner.md
 docs/CalculatedMetric.md
 docs/CalculatedMetricsAPI.md
+docs/CloneDashboardRequest.md
+docs/CreateDashboardModuleRequest.md
+docs/CreateDashboardRequest.md
 docs/CustomMetadata.md
+docs/Dashboard.md
 docs/DashboardColumnSpec.md
 docs/DashboardExecuteFilters.md
 docs/DashboardExecuteFiltersCustomIntervalsInner.md
@@ -49,6 +53,9 @@ docs/DashboardExecuteRange.md
 docs/DashboardExecuteRequest.md
 docs/DashboardExecuteResult.md
 docs/DashboardExecuteResultRange.md
+docs/DashboardModule.md
+docs/DashboardUsergroupsInner.md
+docs/DashboardVariable.md
 docs/DashboardsAPI.md
 docs/DeleteCalculatedMetricRequest.md
 docs/DeleteMetricGroupRequest.md
@@ -59,6 +66,7 @@ docs/Device.md
 docs/DisableAlertRequest.md
 docs/Factory.md
 docs/GenericError.md
+docs/GetDashboardRequest.md
 docs/GetPageRequest.md
 docs/GetProcessAiConfigRequest.md
 docs/Interval.md
@@ -122,6 +130,7 @@ docs/ScrapYieldDataAPI.md
 docs/ScrapYieldSchema.md
 docs/SearchAlertsRequest.md
 docs/SearchCalculatedMetricsRequest.md
+docs/SearchDashboardsRequest.md
 docs/SearchDevicesRequest.md
 docs/SearchIntervalTypeLineWorkflowsRequest.md
 docs/SearchLines400Response.md
@@ -183,6 +192,8 @@ docs/Target.md
 docs/TargetsAPI.md
 docs/TurbineAPI.md
 docs/Unit.md
+docs/UpdateDashboardModuleRequest.md
+docs/UpdateDashboardRequest.md
 docs/UpdateStateReasonsRequest.md
 docs/WindowedMetric.md
 docs/WindowedMetricSourceMetricsInner.md
@@ -203,7 +214,11 @@ model_bulk_set_targets_request.go
 model_bulk_update_intervals_200_response.go
 model_bulk_update_intervals_200_response_failed_intervals_inner.go
 model_calculated_metric.go
+model_clone_dashboard_request.go
+model_create_dashboard_module_request.go
+model_create_dashboard_request.go
 model_custom_metadata.go
+model_dashboard.go
 model_dashboard_column_spec.go
 model_dashboard_execute_filters.go
 model_dashboard_execute_filters_custom_intervals_inner.go
@@ -214,6 +229,9 @@ model_dashboard_execute_range.go
 model_dashboard_execute_request.go
 model_dashboard_execute_result.go
 model_dashboard_execute_result_range.go
+model_dashboard_module.go
+model_dashboard_usergroups_inner.go
+model_dashboard_variable.go
 model_delete_calculated_metric_request.go
 model_delete_metric_group_request.go
 model_delete_metric_interval_type_mapping_request.go
@@ -223,6 +241,7 @@ model_device.go
 model_disable_alert_request.go
 model_factory.go
 model_generic_error.go
+model_get_dashboard_request.go
 model_get_page_request.go
 model_get_process_ai_config_request.go
 model_interval.go
@@ -273,6 +292,7 @@ model_scrap_yield_data.go
 model_scrap_yield_schema.go
 model_search_alerts_request.go
 model_search_calculated_metrics_request.go
+model_search_dashboards_request.go
 model_search_devices_request.go
 model_search_interval_type_line_workflows_request.go
 model_search_lines_400_response.go
@@ -331,6 +351,8 @@ model_state_reason_search.go
 model_state_reason_set.go
 model_target.go
 model_unit.go
+model_update_dashboard_module_request.go
+model_update_dashboard_request.go
 model_update_state_reasons_request.go
 model_windowed_metric.go
 model_windowed_metric_source_metrics_inner.go
