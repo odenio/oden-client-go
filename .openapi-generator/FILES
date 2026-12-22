@@ -73,7 +73,8 @@ docs/DeleteShiftGroup200Response.md
 docs/DeleteShiftGroupRequest.md
 docs/DeleteStateReasonsRequest.md
 docs/Device.md
-docs/DisableAlertRequest.md
+docs/DeviceTags.md
+docs/DeviceTagsDevice.md
 docs/Factory.md
 docs/GenericError.md
 docs/GetDashboardRequest.md
@@ -168,6 +169,8 @@ docs/SearchScheduledQueryTasksRequest.md
 docs/SearchScrapCodesRequest.md
 docs/SearchScrapYieldRequest.md
 docs/SearchShiftGroupsRequest.md
+docs/SearchUnmappedTagsRequest.md
+docs/SearchUnmappedTagsRequestDevicesInner.md
 docs/SearchWindowedMetricTemplateFunctionsRequest.md
 docs/SetActionSchemaRequest.md
 docs/SetAlertRequest.md
@@ -267,7 +270,8 @@ model_delete_shift_group_200_response.go
 model_delete_shift_group_request.go
 model_delete_state_reasons_request.go
 model_device.go
-model_disable_alert_request.go
+model_device_tags.go
+model_device_tags_device.go
 model_factory.go
 model_generic_error.go
 model_get_dashboard_request.go
@@ -348,6 +352,8 @@ model_search_scheduled_query_tasks_request.go
 model_search_scrap_codes_request.go
 model_search_scrap_yield_request.go
 model_search_shift_groups_request.go
+model_search_unmapped_tags_request.go
+model_search_unmapped_tags_request_devices_inner.go
 model_search_windowed_metric_template_functions_request.go
 model_set_action_schema_request.go
 model_set_alert_request.go

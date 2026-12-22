@@ -22,7 +22,7 @@ var _ MappedNullable = &DashboardExecuteRequest{}
 
 // DashboardExecuteRequest Request envelope for executing every module in a dashboard. 
 type DashboardExecuteRequest struct {
-	Dashboard DisableAlertRequest `json:"dashboard"`
+	Dashboard SearchUnmappedTagsRequestDevicesInner `json:"dashboard"`
 	Range *DashboardExecuteRange `json:"range,omitempty"`
 	Filters *DashboardExecuteFilters `json:"filters,omitempty"`
 }
@@ -33,7 +33,7 @@ type _DashboardExecuteRequest DashboardExecuteRequest
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewDashboardExecuteRequest(dashboard DisableAlertRequest) *DashboardExecuteRequest {
+func NewDashboardExecuteRequest(dashboard SearchUnmappedTagsRequestDevicesInner) *DashboardExecuteRequest {
 	this := DashboardExecuteRequest{}
 	this.Dashboard = dashboard
 	return &this
@@ -48,9 +48,9 @@ func NewDashboardExecuteRequestWithDefaults() *DashboardExecuteRequest {
 }
 
 // GetDashboard returns the Dashboard field value
-func (o *DashboardExecuteRequest) GetDashboard() DisableAlertRequest {
+func (o *DashboardExecuteRequest) GetDashboard() SearchUnmappedTagsRequestDevicesInner {
 	if o == nil {
-		var ret DisableAlertRequest
+		var ret SearchUnmappedTagsRequestDevicesInner
 		return ret
 	}
 
@@ -59,7 +59,7 @@ func (o *DashboardExecuteRequest) GetDashboard() DisableAlertRequest {
 
 // GetDashboardOk returns a tuple with the Dashboard field value
 // and a boolean to check if the value has been set.
-func (o *DashboardExecuteRequest) GetDashboardOk() (*DisableAlertRequest, bool) {
+func (o *DashboardExecuteRequest) GetDashboardOk() (*SearchUnmappedTagsRequestDevicesInner, bool) {
 	if o == nil {
 		return nil, false
 	}
@@ -67,7 +67,7 @@ func (o *DashboardExecuteRequest) GetDashboardOk() (*DisableAlertRequest, bool) 
 }
 
 // SetDashboard sets field value
-func (o *DashboardExecuteRequest) SetDashboard(v DisableAlertRequest) {
+func (o *DashboardExecuteRequest) SetDashboard(v SearchUnmappedTagsRequestDevicesInner) {
 	o.Dashboard = v
 }
 

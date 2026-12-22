@@ -22,7 +22,7 @@ var _ MappedNullable = &GetDashboardRequest{}
 
 // GetDashboardRequest struct for GetDashboardRequest
 type GetDashboardRequest struct {
-	Dashboard DisableAlertRequest `json:"dashboard"`
+	Dashboard SearchUnmappedTagsRequestDevicesInner `json:"dashboard"`
 }
 
 type _GetDashboardRequest GetDashboardRequest
@@ -31,7 +31,7 @@ type _GetDashboardRequest GetDashboardRequest
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewGetDashboardRequest(dashboard DisableAlertRequest) *GetDashboardRequest {
+func NewGetDashboardRequest(dashboard SearchUnmappedTagsRequestDevicesInner) *GetDashboardRequest {
 	this := GetDashboardRequest{}
 	this.Dashboard = dashboard
 	return &this
@@ -46,9 +46,9 @@ func NewGetDashboardRequestWithDefaults() *GetDashboardRequest {
 }
 
 // GetDashboard returns the Dashboard field value
-func (o *GetDashboardRequest) GetDashboard() DisableAlertRequest {
+func (o *GetDashboardRequest) GetDashboard() SearchUnmappedTagsRequestDevicesInner {
 	if o == nil {
-		var ret DisableAlertRequest
+		var ret SearchUnmappedTagsRequestDevicesInner
 		return ret
 	}
 
@@ -57,7 +57,7 @@ func (o *GetDashboardRequest) GetDashboard() DisableAlertRequest {
 
 // GetDashboardOk returns a tuple with the Dashboard field value
 // and a boolean to check if the value has been set.
-func (o *GetDashboardRequest) GetDashboardOk() (*DisableAlertRequest, bool) {
+func (o *GetDashboardRequest) GetDashboardOk() (*SearchUnmappedTagsRequestDevicesInner, bool) {
 	if o == nil {
 		return nil, false
 	}
@@ -65,7 +65,7 @@ func (o *GetDashboardRequest) GetDashboardOk() (*DisableAlertRequest, bool) {
 }
 
 // SetDashboard sets field value
-func (o *GetDashboardRequest) SetDashboard(v DisableAlertRequest) {
+func (o *GetDashboardRequest) SetDashboard(v SearchUnmappedTagsRequestDevicesInner) {
 	o.Dashboard = v
 }
 

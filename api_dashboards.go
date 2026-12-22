@@ -26,11 +26,11 @@ type DashboardsAPIService service
 type ApiArchiveDashboardRequest struct {
 	ctx context.Context
 	ApiService *DashboardsAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiArchiveDashboardRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiArchiveDashboardRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiArchiveDashboardRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiArchiveDashboardRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
@@ -80,8 +80,8 @@ func (a *DashboardsAPIService) ArchiveDashboardExecute(r ApiArchiveDashboardRequ
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -102,7 +102,7 @@ func (a *DashboardsAPIService) ArchiveDashboardExecute(r ApiArchiveDashboardRequ
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {
@@ -775,11 +775,11 @@ func (a *DashboardsAPIService) CreateDashboardModuleExecute(r ApiCreateDashboard
 type ApiDeleteDashboardModuleRequest struct {
 	ctx context.Context
 	ApiService *DashboardsAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiDeleteDashboardModuleRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiDeleteDashboardModuleRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiDeleteDashboardModuleRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiDeleteDashboardModuleRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
@@ -828,8 +828,8 @@ func (a *DashboardsAPIService) DeleteDashboardModuleExecute(r ApiDeleteDashboard
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -850,7 +850,7 @@ func (a *DashboardsAPIService) DeleteDashboardModuleExecute(r ApiDeleteDashboard
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {

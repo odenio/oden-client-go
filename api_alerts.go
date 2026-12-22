@@ -26,11 +26,11 @@ type AlertsAPIService service
 type ApiDisableAlertRequest struct {
 	ctx context.Context
 	ApiService *AlertsAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiDisableAlertRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiDisableAlertRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiDisableAlertRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiDisableAlertRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
@@ -82,8 +82,8 @@ func (a *AlertsAPIService) DisableAlertExecute(r ApiDisableAlertRequest) (*Alert
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -104,7 +104,7 @@ func (a *AlertsAPIService) DisableAlertExecute(r ApiDisableAlertRequest) (*Alert
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {

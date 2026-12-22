@@ -16,7 +16,7 @@ Method | HTTP request | Description
 
 ## DeleteOqlGeneratedMetric
 
-> OQLGeneratedMetric DeleteOqlGeneratedMetric(ctx).DisableAlertRequest(disableAlertRequest).Execute()
+> OQLGeneratedMetric DeleteOqlGeneratedMetric(ctx).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 
 Delete an OQL-generated metric
 
@@ -35,11 +35,11 @@ import (
 )
 
 func main() {
-	disableAlertRequest := *openapiclient.NewDisableAlertRequest("Id_example") // DisableAlertRequest | 
+	searchUnmappedTagsRequestDevicesInner := *openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example") // SearchUnmappedTagsRequestDevicesInner | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.TurbineAPI.DeleteOqlGeneratedMetric(context.Background()).DisableAlertRequest(disableAlertRequest).Execute()
+	resp, r, err := apiClient.TurbineAPI.DeleteOqlGeneratedMetric(context.Background()).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `TurbineAPI.DeleteOqlGeneratedMetric``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -60,7 +60,7 @@ Other parameters are passed through a pointer to a apiDeleteOqlGeneratedMetricRe
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **disableAlertRequest** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+ **searchUnmappedTagsRequestDevicesInner** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ### Return type
 
@@ -82,7 +82,7 @@ Name | Type | Description  | Notes
 
 ## DeleteScheduledQuery
 
-> ScheduledQuery DeleteScheduledQuery(ctx).DisableAlertRequest(disableAlertRequest).Execute()
+> ScheduledQuery DeleteScheduledQuery(ctx).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 
 Delete a scheduled OQL query
 
@@ -101,11 +101,11 @@ import (
 )
 
 func main() {
-	disableAlertRequest := *openapiclient.NewDisableAlertRequest("Id_example") // DisableAlertRequest | 
+	searchUnmappedTagsRequestDevicesInner := *openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example") // SearchUnmappedTagsRequestDevicesInner | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.TurbineAPI.DeleteScheduledQuery(context.Background()).DisableAlertRequest(disableAlertRequest).Execute()
+	resp, r, err := apiClient.TurbineAPI.DeleteScheduledQuery(context.Background()).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `TurbineAPI.DeleteScheduledQuery``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -126,7 +126,7 @@ Other parameters are passed through a pointer to a apiDeleteScheduledQueryReques
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **disableAlertRequest** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+ **searchUnmappedTagsRequestDevicesInner** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ### Return type
 

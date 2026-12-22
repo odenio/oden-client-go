@@ -26,11 +26,11 @@ type ActionSchemasAPIService service
 type ApiDeleteActionSchemaRequest struct {
 	ctx context.Context
 	ApiService *ActionSchemasAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiDeleteActionSchemaRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiDeleteActionSchemaRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiDeleteActionSchemaRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiDeleteActionSchemaRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
@@ -80,8 +80,8 @@ func (a *ActionSchemasAPIService) DeleteActionSchemaExecute(r ApiDeleteActionSch
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -102,7 +102,7 @@ func (a *ActionSchemasAPIService) DeleteActionSchemaExecute(r ApiDeleteActionSch
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {

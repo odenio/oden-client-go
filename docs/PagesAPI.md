@@ -20,7 +20,7 @@ Method | HTTP request | Description
 
 ## DeletePage
 
-> DisableAlertRequest DeletePage(ctx).DisableAlertRequest(disableAlertRequest).Execute()
+> SearchUnmappedTagsRequestDevicesInner DeletePage(ctx).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 
 Delete a page
 
@@ -39,16 +39,16 @@ import (
 )
 
 func main() {
-	disableAlertRequest := *openapiclient.NewDisableAlertRequest("Id_example") // DisableAlertRequest | 
+	searchUnmappedTagsRequestDevicesInner := *openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example") // SearchUnmappedTagsRequestDevicesInner | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PagesAPI.DeletePage(context.Background()).DisableAlertRequest(disableAlertRequest).Execute()
+	resp, r, err := apiClient.PagesAPI.DeletePage(context.Background()).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PagesAPI.DeletePage``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// response from `DeletePage`: DisableAlertRequest
+	// response from `DeletePage`: SearchUnmappedTagsRequestDevicesInner
 	fmt.Fprintf(os.Stdout, "Response from `PagesAPI.DeletePage`: %v\n", resp)
 }
 ```
@@ -64,11 +64,11 @@ Other parameters are passed through a pointer to a apiDeletePageRequest struct v
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **disableAlertRequest** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+ **searchUnmappedTagsRequestDevicesInner** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ### Return type
 
-[**DisableAlertRequest**](DisableAlertRequest.md)
+[**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md)
 
 ### Authorization
 
@@ -86,7 +86,7 @@ Name | Type | Description  | Notes
 
 ## DeletePageComponentTemplate
 
-> DisableAlertRequest DeletePageComponentTemplate(ctx).DisableAlertRequest(disableAlertRequest).Execute()
+> SearchUnmappedTagsRequestDevicesInner DeletePageComponentTemplate(ctx).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 
 Delete a page component template
 
@@ -105,16 +105,16 @@ import (
 )
 
 func main() {
-	disableAlertRequest := *openapiclient.NewDisableAlertRequest("Id_example") // DisableAlertRequest | 
+	searchUnmappedTagsRequestDevicesInner := *openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example") // SearchUnmappedTagsRequestDevicesInner | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PagesAPI.DeletePageComponentTemplate(context.Background()).DisableAlertRequest(disableAlertRequest).Execute()
+	resp, r, err := apiClient.PagesAPI.DeletePageComponentTemplate(context.Background()).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PagesAPI.DeletePageComponentTemplate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// response from `DeletePageComponentTemplate`: DisableAlertRequest
+	// response from `DeletePageComponentTemplate`: SearchUnmappedTagsRequestDevicesInner
 	fmt.Fprintf(os.Stdout, "Response from `PagesAPI.DeletePageComponentTemplate`: %v\n", resp)
 }
 ```
@@ -130,11 +130,11 @@ Other parameters are passed through a pointer to a apiDeletePageComponentTemplat
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **disableAlertRequest** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+ **searchUnmappedTagsRequestDevicesInner** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ### Return type
 
-[**DisableAlertRequest**](DisableAlertRequest.md)
+[**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md)
 
 ### Authorization
 

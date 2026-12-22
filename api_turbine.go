@@ -26,11 +26,11 @@ type TurbineAPIService service
 type ApiDeleteOqlGeneratedMetricRequest struct {
 	ctx context.Context
 	ApiService *TurbineAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiDeleteOqlGeneratedMetricRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiDeleteOqlGeneratedMetricRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiDeleteOqlGeneratedMetricRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiDeleteOqlGeneratedMetricRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
@@ -77,8 +77,8 @@ func (a *TurbineAPIService) DeleteOqlGeneratedMetricExecute(r ApiDeleteOqlGenera
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -99,7 +99,7 @@ func (a *TurbineAPIService) DeleteOqlGeneratedMetricExecute(r ApiDeleteOqlGenera
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {
@@ -197,11 +197,11 @@ func (a *TurbineAPIService) DeleteOqlGeneratedMetricExecute(r ApiDeleteOqlGenera
 type ApiDeleteScheduledQueryRequest struct {
 	ctx context.Context
 	ApiService *TurbineAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiDeleteScheduledQueryRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiDeleteScheduledQueryRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiDeleteScheduledQueryRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiDeleteScheduledQueryRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
@@ -248,8 +248,8 @@ func (a *TurbineAPIService) DeleteScheduledQueryExecute(r ApiDeleteScheduledQuer
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -270,7 +270,7 @@ func (a *TurbineAPIService) DeleteScheduledQueryExecute(r ApiDeleteScheduledQuer
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {

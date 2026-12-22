@@ -14,7 +14,7 @@ Method | HTTP request | Description
 
 ## DeleteActionSchema
 
-> ActionSchema DeleteActionSchema(ctx).DisableAlertRequest(disableAlertRequest).Execute()
+> ActionSchema DeleteActionSchema(ctx).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 
 Delete an action schema
 
@@ -33,11 +33,11 @@ import (
 )
 
 func main() {
-	disableAlertRequest := *openapiclient.NewDisableAlertRequest("Id_example") // DisableAlertRequest | 
+	searchUnmappedTagsRequestDevicesInner := *openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example") // SearchUnmappedTagsRequestDevicesInner | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ActionSchemasAPI.DeleteActionSchema(context.Background()).DisableAlertRequest(disableAlertRequest).Execute()
+	resp, r, err := apiClient.ActionSchemasAPI.DeleteActionSchema(context.Background()).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ActionSchemasAPI.DeleteActionSchema``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -58,7 +58,7 @@ Other parameters are passed through a pointer to a apiDeleteActionSchemaRequest 
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **disableAlertRequest** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+ **searchUnmappedTagsRequestDevicesInner** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ### Return type
 

@@ -19,7 +19,7 @@ Method | HTTP request | Description
 
 ## ArchiveDashboard
 
-> Dashboard ArchiveDashboard(ctx).DisableAlertRequest(disableAlertRequest).Execute()
+> Dashboard ArchiveDashboard(ctx).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 
 Archive a dashboard
 
@@ -38,11 +38,11 @@ import (
 )
 
 func main() {
-	disableAlertRequest := *openapiclient.NewDisableAlertRequest("Id_example") // DisableAlertRequest | 
+	searchUnmappedTagsRequestDevicesInner := *openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example") // SearchUnmappedTagsRequestDevicesInner | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.DashboardsAPI.ArchiveDashboard(context.Background()).DisableAlertRequest(disableAlertRequest).Execute()
+	resp, r, err := apiClient.DashboardsAPI.ArchiveDashboard(context.Background()).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `DashboardsAPI.ArchiveDashboard``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -63,7 +63,7 @@ Other parameters are passed through a pointer to a apiArchiveDashboardRequest st
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **disableAlertRequest** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+ **searchUnmappedTagsRequestDevicesInner** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ### Return type
 
@@ -283,7 +283,7 @@ Name | Type | Description  | Notes
 
 ## DeleteDashboardModule
 
-> DashboardModule DeleteDashboardModule(ctx).DisableAlertRequest(disableAlertRequest).Execute()
+> DashboardModule DeleteDashboardModule(ctx).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 
 Delete an OQL dashboard module
 
@@ -302,11 +302,11 @@ import (
 )
 
 func main() {
-	disableAlertRequest := *openapiclient.NewDisableAlertRequest("Id_example") // DisableAlertRequest | 
+	searchUnmappedTagsRequestDevicesInner := *openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example") // SearchUnmappedTagsRequestDevicesInner | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.DashboardsAPI.DeleteDashboardModule(context.Background()).DisableAlertRequest(disableAlertRequest).Execute()
+	resp, r, err := apiClient.DashboardsAPI.DeleteDashboardModule(context.Background()).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `DashboardsAPI.DeleteDashboardModule``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -327,7 +327,7 @@ Other parameters are passed through a pointer to a apiDeleteDashboardModuleReque
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **disableAlertRequest** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+ **searchUnmappedTagsRequestDevicesInner** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ### Return type
 
@@ -368,7 +368,7 @@ import (
 )
 
 func main() {
-	dashboardExecuteRequest := *openapiclient.NewDashboardExecuteRequest(*openapiclient.NewDisableAlertRequest("Id_example")) // DashboardExecuteRequest | 
+	dashboardExecuteRequest := *openapiclient.NewDashboardExecuteRequest(*openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example")) // DashboardExecuteRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -434,7 +434,7 @@ import (
 )
 
 func main() {
-	getDashboardRequest := *openapiclient.NewGetDashboardRequest(*openapiclient.NewDisableAlertRequest("Id_example")) // GetDashboardRequest | 
+	getDashboardRequest := *openapiclient.NewGetDashboardRequest(*openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example")) // GetDashboardRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)

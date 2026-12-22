@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ScheduledQuery** | Pointer to [**DisableAlertRequest**](DisableAlertRequest.md) |  | [optional] 
+**ScheduledQuery** | Pointer to [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | [optional] 
 **Start** | **time.Time** |  | 
 **End** | **time.Time** | Exclusive; at most 24 hours after &#x60;start&#x60;. | 
 **Status** | Pointer to [**[]ScheduledQueryTaskStatus**](ScheduledQueryTaskStatus.md) | Defaults to &#x60;[failed]&#x60;. | [optional] 
@@ -30,20 +30,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetScheduledQuery
 
-`func (o *SearchScheduledQueryTasksRequest) GetScheduledQuery() DisableAlertRequest`
+`func (o *SearchScheduledQueryTasksRequest) GetScheduledQuery() SearchUnmappedTagsRequestDevicesInner`
 
 GetScheduledQuery returns the ScheduledQuery field if non-nil, zero value otherwise.
 
 ### GetScheduledQueryOk
 
-`func (o *SearchScheduledQueryTasksRequest) GetScheduledQueryOk() (*DisableAlertRequest, bool)`
+`func (o *SearchScheduledQueryTasksRequest) GetScheduledQueryOk() (*SearchUnmappedTagsRequestDevicesInner, bool)`
 
 GetScheduledQueryOk returns a tuple with the ScheduledQuery field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetScheduledQuery
 
-`func (o *SearchScheduledQueryTasksRequest) SetScheduledQuery(v DisableAlertRequest)`
+`func (o *SearchScheduledQueryTasksRequest) SetScheduledQuery(v SearchUnmappedTagsRequestDevicesInner)`
 
 SetScheduledQuery sets ScheduledQuery field to given value.
 

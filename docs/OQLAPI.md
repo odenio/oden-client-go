@@ -15,7 +15,7 @@ Method | HTTP request | Description
 
 ## DeleteOqlMacro
 
-> OQLMacro DeleteOqlMacro(ctx).DisableAlertRequest(disableAlertRequest).Execute()
+> OQLMacro DeleteOqlMacro(ctx).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 
 Delete an OQL macro
 
@@ -34,11 +34,11 @@ import (
 )
 
 func main() {
-	disableAlertRequest := *openapiclient.NewDisableAlertRequest("Id_example") // DisableAlertRequest | 
+	searchUnmappedTagsRequestDevicesInner := *openapiclient.NewSearchUnmappedTagsRequestDevicesInner("Id_example") // SearchUnmappedTagsRequestDevicesInner | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.OQLAPI.DeleteOqlMacro(context.Background()).DisableAlertRequest(disableAlertRequest).Execute()
+	resp, r, err := apiClient.OQLAPI.DeleteOqlMacro(context.Background()).SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `OQLAPI.DeleteOqlMacro``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -59,7 +59,7 @@ Other parameters are passed through a pointer to a apiDeleteOqlMacroRequest stru
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **disableAlertRequest** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+ **searchUnmappedTagsRequestDevicesInner** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ### Return type
 

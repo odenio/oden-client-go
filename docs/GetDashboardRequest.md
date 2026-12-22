@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Dashboard** | [**DisableAlertRequest**](DisableAlertRequest.md) |  | 
+**Dashboard** | [**SearchUnmappedTagsRequestDevicesInner**](SearchUnmappedTagsRequestDevicesInner.md) |  | 
 
 ## Methods
 
 ### NewGetDashboardRequest
 
-`func NewGetDashboardRequest(dashboard DisableAlertRequest, ) *GetDashboardRequest`
+`func NewGetDashboardRequest(dashboard SearchUnmappedTagsRequestDevicesInner, ) *GetDashboardRequest`
 
 NewGetDashboardRequest instantiates a new GetDashboardRequest object
 This constructor will assign default values to properties that have it defined,
@@ -27,20 +27,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetDashboard
 
-`func (o *GetDashboardRequest) GetDashboard() DisableAlertRequest`
+`func (o *GetDashboardRequest) GetDashboard() SearchUnmappedTagsRequestDevicesInner`
 
 GetDashboard returns the Dashboard field if non-nil, zero value otherwise.
 
 ### GetDashboardOk
 
-`func (o *GetDashboardRequest) GetDashboardOk() (*DisableAlertRequest, bool)`
+`func (o *GetDashboardRequest) GetDashboardOk() (*SearchUnmappedTagsRequestDevicesInner, bool)`
 
 GetDashboardOk returns a tuple with the Dashboard field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDashboard
 
-`func (o *GetDashboardRequest) SetDashboard(v DisableAlertRequest)`
+`func (o *GetDashboardRequest) SetDashboard(v SearchUnmappedTagsRequestDevicesInner)`
 
 SetDashboard sets Dashboard field to given value.
 

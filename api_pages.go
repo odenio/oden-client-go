@@ -26,15 +26,15 @@ type PagesAPIService service
 type ApiDeletePageRequest struct {
 	ctx context.Context
 	ApiService *PagesAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiDeletePageRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiDeletePageRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiDeletePageRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiDeletePageRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
-func (r ApiDeletePageRequest) Execute() (*DisableAlertRequest, *http.Response, error) {
+func (r ApiDeletePageRequest) Execute() (*SearchUnmappedTagsRequestDevicesInner, *http.Response, error) {
 	return r.ApiService.DeletePageExecute(r)
 }
 
@@ -60,13 +60,13 @@ func (a *PagesAPIService) DeletePage(ctx context.Context) ApiDeletePageRequest {
 }
 
 // Execute executes the request
-//  @return DisableAlertRequest
-func (a *PagesAPIService) DeletePageExecute(r ApiDeletePageRequest) (*DisableAlertRequest, *http.Response, error) {
+//  @return SearchUnmappedTagsRequestDevicesInner
+func (a *PagesAPIService) DeletePageExecute(r ApiDeletePageRequest) (*SearchUnmappedTagsRequestDevicesInner, *http.Response, error) {
 	var (
 		localVarHTTPMethod   = http.MethodPost
 		localVarPostBody     interface{}
 		formFiles            []formFile
-		localVarReturnValue  *DisableAlertRequest
+		localVarReturnValue  *SearchUnmappedTagsRequestDevicesInner
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "PagesAPIService.DeletePage")
@@ -79,8 +79,8 @@ func (a *PagesAPIService) DeletePageExecute(r ApiDeletePageRequest) (*DisableAle
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -101,7 +101,7 @@ func (a *PagesAPIService) DeletePageExecute(r ApiDeletePageRequest) (*DisableAle
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {
@@ -210,15 +210,15 @@ func (a *PagesAPIService) DeletePageExecute(r ApiDeletePageRequest) (*DisableAle
 type ApiDeletePageComponentTemplateRequest struct {
 	ctx context.Context
 	ApiService *PagesAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiDeletePageComponentTemplateRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiDeletePageComponentTemplateRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiDeletePageComponentTemplateRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiDeletePageComponentTemplateRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
-func (r ApiDeletePageComponentTemplateRequest) Execute() (*DisableAlertRequest, *http.Response, error) {
+func (r ApiDeletePageComponentTemplateRequest) Execute() (*SearchUnmappedTagsRequestDevicesInner, *http.Response, error) {
 	return r.ApiService.DeletePageComponentTemplateExecute(r)
 }
 
@@ -243,13 +243,13 @@ func (a *PagesAPIService) DeletePageComponentTemplate(ctx context.Context) ApiDe
 }
 
 // Execute executes the request
-//  @return DisableAlertRequest
-func (a *PagesAPIService) DeletePageComponentTemplateExecute(r ApiDeletePageComponentTemplateRequest) (*DisableAlertRequest, *http.Response, error) {
+//  @return SearchUnmappedTagsRequestDevicesInner
+func (a *PagesAPIService) DeletePageComponentTemplateExecute(r ApiDeletePageComponentTemplateRequest) (*SearchUnmappedTagsRequestDevicesInner, *http.Response, error) {
 	var (
 		localVarHTTPMethod   = http.MethodPost
 		localVarPostBody     interface{}
 		formFiles            []formFile
-		localVarReturnValue  *DisableAlertRequest
+		localVarReturnValue  *SearchUnmappedTagsRequestDevicesInner
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "PagesAPIService.DeletePageComponentTemplate")
@@ -262,8 +262,8 @@ func (a *PagesAPIService) DeletePageComponentTemplateExecute(r ApiDeletePageComp
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -284,7 +284,7 @@ func (a *PagesAPIService) DeletePageComponentTemplateExecute(r ApiDeletePageComp
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {

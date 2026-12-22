@@ -228,6 +228,7 @@ Class | Method | HTTP request | Description
 *MetricGroupsAPI* | [**SetMetricGroupMappings**](docs/MetricGroupsAPI.md#setmetricgroupmappings) | **Post** /v2/metric_group_mappings/set | Map metrics into metric groups
 *MetricsAPI* | [**DeleteMetrics**](docs/MetricsAPI.md#deletemetrics) | **Post** /v2/metrics/delete | Delete raw metrics from a line
 *MetricsAPI* | [**SearchMetrics**](docs/MetricsAPI.md#searchmetrics) | **Post** /v2/metrics/search | Search metrics on a line
+*MetricsAPI* | [**SearchUnmappedTags**](docs/MetricsAPI.md#searchunmappedtags) | **Post** /v2/unmapped_tag/search | Search the unmapped tags devices are streaming
 *MetricsAPI* | [**SetMetrics**](docs/MetricsAPI.md#setmetrics) | **Post** /v2/metrics/set | Create or update raw metrics on a line
 *OQLAPI* | [**DeleteOqlMacro**](docs/OQLAPI.md#deleteoqlmacro) | **Post** /v2/oql_macro/delete | Delete an OQL macro
 *OQLAPI* | [**RestoreOqlMacroRevision**](docs/OQLAPI.md#restoreoqlmacrorevision) | **Post** /v2/oql_macro_revision/restore | Restore an OQL macro to an earlier revision
@@ -341,7 +342,8 @@ Class | Method | HTTP request | Description
  - [DeleteShiftGroupRequest](docs/DeleteShiftGroupRequest.md)
  - [DeleteStateReasonsRequest](docs/DeleteStateReasonsRequest.md)
  - [Device](docs/Device.md)
- - [DisableAlertRequest](docs/DisableAlertRequest.md)
+ - [DeviceTags](docs/DeviceTags.md)
+ - [DeviceTagsDevice](docs/DeviceTagsDevice.md)
  - [Factory](docs/Factory.md)
  - [GenericError](docs/GenericError.md)
  - [GetDashboardRequest](docs/GetDashboardRequest.md)
@@ -422,6 +424,8 @@ Class | Method | HTTP request | Description
  - [SearchScrapCodesRequest](docs/SearchScrapCodesRequest.md)
  - [SearchScrapYieldRequest](docs/SearchScrapYieldRequest.md)
  - [SearchShiftGroupsRequest](docs/SearchShiftGroupsRequest.md)
+ - [SearchUnmappedTagsRequest](docs/SearchUnmappedTagsRequest.md)
+ - [SearchUnmappedTagsRequestDevicesInner](docs/SearchUnmappedTagsRequestDevicesInner.md)
  - [SearchWindowedMetricTemplateFunctionsRequest](docs/SearchWindowedMetricTemplateFunctionsRequest.md)
  - [SetActionSchemaRequest](docs/SetActionSchemaRequest.md)
  - [SetAlertRequest](docs/SetAlertRequest.md)

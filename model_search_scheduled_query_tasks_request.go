@@ -23,7 +23,7 @@ var _ MappedNullable = &SearchScheduledQueryTasksRequest{}
 
 // SearchScheduledQueryTasksRequest Filters for a scheduled query task search.
 type SearchScheduledQueryTasksRequest struct {
-	ScheduledQuery *DisableAlertRequest `json:"scheduled_query,omitempty"`
+	ScheduledQuery *SearchUnmappedTagsRequestDevicesInner `json:"scheduled_query,omitempty"`
 	Start time.Time `json:"start"`
 	// Exclusive; at most 24 hours after `start`.
 	End time.Time `json:"end"`
@@ -53,9 +53,9 @@ func NewSearchScheduledQueryTasksRequestWithDefaults() *SearchScheduledQueryTask
 }
 
 // GetScheduledQuery returns the ScheduledQuery field value if set, zero value otherwise.
-func (o *SearchScheduledQueryTasksRequest) GetScheduledQuery() DisableAlertRequest {
+func (o *SearchScheduledQueryTasksRequest) GetScheduledQuery() SearchUnmappedTagsRequestDevicesInner {
 	if o == nil || IsNil(o.ScheduledQuery) {
-		var ret DisableAlertRequest
+		var ret SearchUnmappedTagsRequestDevicesInner
 		return ret
 	}
 	return *o.ScheduledQuery
@@ -63,7 +63,7 @@ func (o *SearchScheduledQueryTasksRequest) GetScheduledQuery() DisableAlertReque
 
 // GetScheduledQueryOk returns a tuple with the ScheduledQuery field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *SearchScheduledQueryTasksRequest) GetScheduledQueryOk() (*DisableAlertRequest, bool) {
+func (o *SearchScheduledQueryTasksRequest) GetScheduledQueryOk() (*SearchUnmappedTagsRequestDevicesInner, bool) {
 	if o == nil || IsNil(o.ScheduledQuery) {
 		return nil, false
 	}
@@ -79,8 +79,8 @@ func (o *SearchScheduledQueryTasksRequest) HasScheduledQuery() bool {
 	return false
 }
 
-// SetScheduledQuery gets a reference to the given DisableAlertRequest and assigns it to the ScheduledQuery field.
-func (o *SearchScheduledQueryTasksRequest) SetScheduledQuery(v DisableAlertRequest) {
+// SetScheduledQuery gets a reference to the given SearchUnmappedTagsRequestDevicesInner and assigns it to the ScheduledQuery field.
+func (o *SearchScheduledQueryTasksRequest) SetScheduledQuery(v SearchUnmappedTagsRequestDevicesInner) {
 	o.ScheduledQuery = &v
 }
 

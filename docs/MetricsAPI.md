@@ -6,6 +6,7 @@ Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**DeleteMetrics**](MetricsAPI.md#DeleteMetrics) | **Post** /v2/metrics/delete | Delete raw metrics from a line
 [**SearchMetrics**](MetricsAPI.md#SearchMetrics) | **Post** /v2/metrics/search | Search metrics on a line
+[**SearchUnmappedTags**](MetricsAPI.md#SearchUnmappedTags) | **Post** /v2/unmapped_tag/search | Search the unmapped tags devices are streaming
 [**SetMetrics**](MetricsAPI.md#SetMetrics) | **Post** /v2/metrics/set | Create or update raw metrics on a line
 
 
@@ -127,6 +128,72 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**[]Metric**](Metric.md)
+
+### Authorization
+
+[APIKeyAuth](../README.md#APIKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## SearchUnmappedTags
+
+> []DeviceTags SearchUnmappedTags(ctx).SearchUnmappedTagsRequest(searchUnmappedTagsRequest).Execute()
+
+Search the unmapped tags devices are streaming
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/odenio/oden-client-go"
+)
+
+func main() {
+	searchUnmappedTagsRequest := *openapiclient.NewSearchUnmappedTagsRequest() // SearchUnmappedTagsRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.MetricsAPI.SearchUnmappedTags(context.Background()).SearchUnmappedTagsRequest(searchUnmappedTagsRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `MetricsAPI.SearchUnmappedTags``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `SearchUnmappedTags`: []DeviceTags
+	fmt.Fprintf(os.Stdout, "Response from `MetricsAPI.SearchUnmappedTags`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiSearchUnmappedTagsRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **searchUnmappedTagsRequest** | [**SearchUnmappedTagsRequest**](SearchUnmappedTagsRequest.md) |  | 
+
+### Return type
+
+[**[]DeviceTags**](DeviceTags.md)
 
 ### Authorization
 

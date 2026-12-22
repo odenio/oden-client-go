@@ -26,11 +26,11 @@ type OQLAPIService service
 type ApiDeleteOqlMacroRequest struct {
 	ctx context.Context
 	ApiService *OQLAPIService
-	disableAlertRequest *DisableAlertRequest
+	searchUnmappedTagsRequestDevicesInner *SearchUnmappedTagsRequestDevicesInner
 }
 
-func (r ApiDeleteOqlMacroRequest) DisableAlertRequest(disableAlertRequest DisableAlertRequest) ApiDeleteOqlMacroRequest {
-	r.disableAlertRequest = &disableAlertRequest
+func (r ApiDeleteOqlMacroRequest) SearchUnmappedTagsRequestDevicesInner(searchUnmappedTagsRequestDevicesInner SearchUnmappedTagsRequestDevicesInner) ApiDeleteOqlMacroRequest {
+	r.searchUnmappedTagsRequestDevicesInner = &searchUnmappedTagsRequestDevicesInner
 	return r
 }
 
@@ -81,8 +81,8 @@ func (a *OQLAPIService) DeleteOqlMacroExecute(r ApiDeleteOqlMacroRequest) (*OQLM
 	localVarHeaderParams := make(map[string]string)
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
-	if r.disableAlertRequest == nil {
-		return localVarReturnValue, nil, reportError("disableAlertRequest is required and must be specified")
+	if r.searchUnmappedTagsRequestDevicesInner == nil {
+		return localVarReturnValue, nil, reportError("searchUnmappedTagsRequestDevicesInner is required and must be specified")
 	}
 
 	// to determine the Content-Type header
@@ -103,7 +103,7 @@ func (a *OQLAPIService) DeleteOqlMacroExecute(r ApiDeleteOqlMacroRequest) (*OQLM
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
 	}
 	// body params
-	localVarPostBody = r.disableAlertRequest
+	localVarPostBody = r.searchUnmappedTagsRequestDevicesInner
 	if r.ctx != nil {
 		// API Key Authentication
 		if auth, ok := r.ctx.Value(ContextAPIKeys).(map[string]APIKey); ok {

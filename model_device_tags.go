@@ -17,59 +17,193 @@ import (
 	"fmt"
 )
 
-// checks if the DisableAlertRequest type satisfies the MappedNullable interface at compile time
-var _ MappedNullable = &DisableAlertRequest{}
+// checks if the DeviceTags type satisfies the MappedNullable interface at compile time
+var _ MappedNullable = &DeviceTags{}
 
-// DisableAlertRequest struct for DisableAlertRequest
-type DisableAlertRequest struct {
-	Id string `json:"id"`
+// DeviceTags The tags one device is streaming, split into those no active metric maps and a count of those it does. 
+type DeviceTags struct {
+	Device DeviceTagsDevice `json:"device"`
+	Factory Factory `json:"factory"`
+	// Streaming tag names with no active metric mapped to them, sorted.
+	UnmappedTags []string `json:"unmapped_tags"`
+	// Number of tags in the device's message this hour.
+	ObservedTagCount int32 `json:"observed_tag_count"`
+	// How many of the observed tags are mapped to a metric (`observed_tag_count` minus unmapped).
+	MappedTagCount int32 `json:"mapped_tag_count"`
+	// False when the device sent no telemetry this hour, in which case the tag lists are empty because nothing was observed, not because everything is mapped. 
+	HasRecentMessage bool `json:"has_recent_message"`
 }
 
-type _DisableAlertRequest DisableAlertRequest
+type _DeviceTags DeviceTags
 
-// NewDisableAlertRequest instantiates a new DisableAlertRequest object
+// NewDeviceTags instantiates a new DeviceTags object
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewDisableAlertRequest(id string) *DisableAlertRequest {
-	this := DisableAlertRequest{}
-	this.Id = id
+func NewDeviceTags(device DeviceTagsDevice, factory Factory, unmappedTags []string, observedTagCount int32, mappedTagCount int32, hasRecentMessage bool) *DeviceTags {
+	this := DeviceTags{}
+	this.Device = device
+	this.Factory = factory
+	this.UnmappedTags = unmappedTags
+	this.ObservedTagCount = observedTagCount
+	this.MappedTagCount = mappedTagCount
+	this.HasRecentMessage = hasRecentMessage
 	return &this
 }
 
-// NewDisableAlertRequestWithDefaults instantiates a new DisableAlertRequest object
+// NewDeviceTagsWithDefaults instantiates a new DeviceTags object
 // This constructor will only assign default values to properties that have it defined,
 // but it doesn't guarantee that properties required by API are set
-func NewDisableAlertRequestWithDefaults() *DisableAlertRequest {
-	this := DisableAlertRequest{}
+func NewDeviceTagsWithDefaults() *DeviceTags {
+	this := DeviceTags{}
 	return &this
 }
 
-// GetId returns the Id field value
-func (o *DisableAlertRequest) GetId() string {
+// GetDevice returns the Device field value
+func (o *DeviceTags) GetDevice() DeviceTagsDevice {
 	if o == nil {
-		var ret string
+		var ret DeviceTagsDevice
 		return ret
 	}
 
-	return o.Id
+	return o.Device
 }
 
-// GetIdOk returns a tuple with the Id field value
+// GetDeviceOk returns a tuple with the Device field value
 // and a boolean to check if the value has been set.
-func (o *DisableAlertRequest) GetIdOk() (*string, bool) {
+func (o *DeviceTags) GetDeviceOk() (*DeviceTagsDevice, bool) {
 	if o == nil {
 		return nil, false
 	}
-	return &o.Id, true
+	return &o.Device, true
 }
 
-// SetId sets field value
-func (o *DisableAlertRequest) SetId(v string) {
-	o.Id = v
+// SetDevice sets field value
+func (o *DeviceTags) SetDevice(v DeviceTagsDevice) {
+	o.Device = v
 }
 
-func (o DisableAlertRequest) MarshalJSON() ([]byte, error) {
+// GetFactory returns the Factory field value
+func (o *DeviceTags) GetFactory() Factory {
+	if o == nil {
+		var ret Factory
+		return ret
+	}
+
+	return o.Factory
+}
+
+// GetFactoryOk returns a tuple with the Factory field value
+// and a boolean to check if the value has been set.
+func (o *DeviceTags) GetFactoryOk() (*Factory, bool) {
+	if o == nil {
+		return nil, false
+	}
+	return &o.Factory, true
+}
+
+// SetFactory sets field value
+func (o *DeviceTags) SetFactory(v Factory) {
+	o.Factory = v
+}
+
+// GetUnmappedTags returns the UnmappedTags field value
+func (o *DeviceTags) GetUnmappedTags() []string {
+	if o == nil {
+		var ret []string
+		return ret
+	}
+
+	return o.UnmappedTags
+}
+
+// GetUnmappedTagsOk returns a tuple with the UnmappedTags field value
+// and a boolean to check if the value has been set.
+func (o *DeviceTags) GetUnmappedTagsOk() ([]string, bool) {
+	if o == nil {
+		return nil, false
+	}
+	return o.UnmappedTags, true
+}
+
+// SetUnmappedTags sets field value
+func (o *DeviceTags) SetUnmappedTags(v []string) {
+	o.UnmappedTags = v
+}
+
+// GetObservedTagCount returns the ObservedTagCount field value
+func (o *DeviceTags) GetObservedTagCount() int32 {
+	if o == nil {
+		var ret int32
+		return ret
+	}
+
+	return o.ObservedTagCount
+}
+
+// GetObservedTagCountOk returns a tuple with the ObservedTagCount field value
+// and a boolean to check if the value has been set.
+func (o *DeviceTags) GetObservedTagCountOk() (*int32, bool) {
+	if o == nil {
+		return nil, false
+	}
+	return &o.ObservedTagCount, true
+}
+
+// SetObservedTagCount sets field value
+func (o *DeviceTags) SetObservedTagCount(v int32) {
+	o.ObservedTagCount = v
+}
+
+// GetMappedTagCount returns the MappedTagCount field value
+func (o *DeviceTags) GetMappedTagCount() int32 {
+	if o == nil {
+		var ret int32
+		return ret
+	}
+
+	return o.MappedTagCount
+}
+
+// GetMappedTagCountOk returns a tuple with the MappedTagCount field value
+// and a boolean to check if the value has been set.
+func (o *DeviceTags) GetMappedTagCountOk() (*int32, bool) {
+	if o == nil {
+		return nil, false
+	}
+	return &o.MappedTagCount, true
+}
+
+// SetMappedTagCount sets field value
+func (o *DeviceTags) SetMappedTagCount(v int32) {
+	o.MappedTagCount = v
+}
+
+// GetHasRecentMessage returns the HasRecentMessage field value
+func (o *DeviceTags) GetHasRecentMessage() bool {
+	if o == nil {
+		var ret bool
+		return ret
+	}
+
+	return o.HasRecentMessage
+}
+
+// GetHasRecentMessageOk returns a tuple with the HasRecentMessage field value
+// and a boolean to check if the value has been set.
+func (o *DeviceTags) GetHasRecentMessageOk() (*bool, bool) {
+	if o == nil {
+		return nil, false
+	}
+	return &o.HasRecentMessage, true
+}
+
+// SetHasRecentMessage sets field value
+func (o *DeviceTags) SetHasRecentMessage(v bool) {
+	o.HasRecentMessage = v
+}
+
+func (o DeviceTags) MarshalJSON() ([]byte, error) {
 	toSerialize,err := o.ToMap()
 	if err != nil {
 		return []byte{}, err
@@ -77,18 +211,28 @@ func (o DisableAlertRequest) MarshalJSON() ([]byte, error) {
 	return json.Marshal(toSerialize)
 }
 
-func (o DisableAlertRequest) ToMap() (map[string]interface{}, error) {
+func (o DeviceTags) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
-	toSerialize["id"] = o.Id
+	toSerialize["device"] = o.Device
+	toSerialize["factory"] = o.Factory
+	toSerialize["unmapped_tags"] = o.UnmappedTags
+	toSerialize["observed_tag_count"] = o.ObservedTagCount
+	toSerialize["mapped_tag_count"] = o.MappedTagCount
+	toSerialize["has_recent_message"] = o.HasRecentMessage
 	return toSerialize, nil
 }
 
-func (o *DisableAlertRequest) UnmarshalJSON(data []byte) (err error) {
+func (o *DeviceTags) UnmarshalJSON(data []byte) (err error) {
 	// This validates that all required properties are included in the JSON object
 	// by unmarshalling the object into a generic map with string keys and checking
 	// that every required field exists as a key in the generic map.
 	requiredProperties := []string{
-		"id",
+		"device",
+		"factory",
+		"unmapped_tags",
+		"observed_tag_count",
+		"mapped_tag_count",
+		"has_recent_message",
 	}
 
 	allProperties := make(map[string]interface{})
@@ -105,53 +249,53 @@ func (o *DisableAlertRequest) UnmarshalJSON(data []byte) (err error) {
 		}
 	}
 
-	varDisableAlertRequest := _DisableAlertRequest{}
+	varDeviceTags := _DeviceTags{}
 
 	decoder := json.NewDecoder(bytes.NewReader(data))
 	decoder.DisallowUnknownFields()
-	err = decoder.Decode(&varDisableAlertRequest)
+	err = decoder.Decode(&varDeviceTags)
 
 	if err != nil {
 		return err
 	}
 
-	*o = DisableAlertRequest(varDisableAlertRequest)
+	*o = DeviceTags(varDeviceTags)
 
 	return err
 }
 
-type NullableDisableAlertRequest struct {
-	value *DisableAlertRequest
+type NullableDeviceTags struct {
+	value *DeviceTags
 	isSet bool
 }
 
-func (v NullableDisableAlertRequest) Get() *DisableAlertRequest {
+func (v NullableDeviceTags) Get() *DeviceTags {
 	return v.value
 }
 
-func (v *NullableDisableAlertRequest) Set(val *DisableAlertRequest) {
+func (v *NullableDeviceTags) Set(val *DeviceTags) {
 	v.value = val
 	v.isSet = true
 }
 
-func (v NullableDisableAlertRequest) IsSet() bool {
+func (v NullableDeviceTags) IsSet() bool {
 	return v.isSet
 }
 
-func (v *NullableDisableAlertRequest) Unset() {
+func (v *NullableDeviceTags) Unset() {
 	v.value = nil
 	v.isSet = false
 }
 
-func NewNullableDisableAlertRequest(val *DisableAlertRequest) *NullableDisableAlertRequest {
-	return &NullableDisableAlertRequest{value: val, isSet: true}
+func NewNullableDeviceTags(val *DeviceTags) *NullableDeviceTags {
+	return &NullableDeviceTags{value: val, isSet: true}
 }
 
-func (v NullableDisableAlertRequest) MarshalJSON() ([]byte, error) {
+func (v NullableDeviceTags) MarshalJSON() ([]byte, error) {
 	return json.Marshal(v.value)
 }
 
-func (v *NullableDisableAlertRequest) UnmarshalJSON(src []byte) error {
+func (v *NullableDeviceTags) UnmarshalJSON(src []byte) error {
 	v.isSet = true
 	return json.Unmarshal(src, &v.value)
 }
