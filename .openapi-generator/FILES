@@ -8,6 +8,7 @@ api_alerts.go
 api_calculated_metrics.go
 api_dashboards.go
 api_intervals.go
+api_line_attributes.go
 api_machine_groups.go
 api_maintenance_work_orders.go
 api_metric_groups.go
@@ -35,6 +36,7 @@ docs/AlertBound.md
 docs/AlertKind.md
 docs/AlertSubscription.md
 docs/AlertsAPI.md
+docs/AttributeType.md
 docs/BatchMetadata.md
 docs/BulkDeleteIntervals200Response.md
 docs/BulkDeleteQualityTestsRequest.md
@@ -63,6 +65,7 @@ docs/DashboardUsergroupsInner.md
 docs/DashboardVariable.md
 docs/DashboardsAPI.md
 docs/DeleteCalculatedMetricRequest.md
+docs/DeleteLineAttributesRequest.md
 docs/DeleteMetricGroupRequest.md
 docs/DeleteMetricIntervalTypeMappingRequest.md
 docs/DeleteMetricsRequest.md
@@ -87,6 +90,8 @@ docs/IntervalTypeSet.md
 docs/IntervalTypeWorkflowType.md
 docs/IntervalsAPI.md
 docs/Line.md
+docs/LineAttribute.md
+docs/LineAttributesAPI.md
 docs/Machine.md
 docs/MachineGroupsAPI.md
 docs/MaintenanceWorkOrder.md
@@ -141,9 +146,13 @@ docs/SearchCalculatedMetricsRequest.md
 docs/SearchDashboardsRequest.md
 docs/SearchDevicesRequest.md
 docs/SearchIntervalTypeLineWorkflowsRequest.md
+docs/SearchLineAttributes200ResponseInner.md
+docs/SearchLineAttributesRequest.md
 docs/SearchLines400Response.md
 docs/SearchLines409Response.md
 docs/SearchLines500Response.md
+docs/SearchLinesByAttributeRequest.md
+docs/SearchLinesByAttributeRequestConditionsInner.md
 docs/SearchMachinesRequest.md
 docs/SearchMaintenanceWorkOrdersRequest.md
 docs/SearchMetricIntervalTypeMappingsRequest.md
@@ -170,6 +179,7 @@ docs/SetDeviceRequest.md
 docs/SetFactoryRequest.md
 docs/SetIntervalTypeLineWorkflowsRequest.md
 docs/SetIntervalTypeLineWorkflowsRequestWorkflowsInner.md
+docs/SetLineAttributesRequest.md
 docs/SetLineRequest.md
 docs/SetMachineRequest.md
 docs/SetMetricGroupLabelsRequest.md
@@ -222,6 +232,7 @@ model_alert.go
 model_alert_bound.go
 model_alert_kind.go
 model_alert_subscription.go
+model_attribute_type.go
 model_batch_metadata.go
 model_bulk_delete_intervals_200_response.go
 model_bulk_delete_quality_tests_request.go
@@ -248,6 +259,7 @@ model_dashboard_module.go
 model_dashboard_usergroups_inner.go
 model_dashboard_variable.go
 model_delete_calculated_metric_request.go
+model_delete_line_attributes_request.go
 model_delete_metric_group_request.go
 model_delete_metric_interval_type_mapping_request.go
 model_delete_metrics_request.go
@@ -271,6 +283,7 @@ model_interval_type_line_workflow.go
 model_interval_type_set.go
 model_interval_type_workflow_type.go
 model_line.go
+model_line_attribute.go
 model_machine.go
 model_maintenance_work_order.go
 model_match.go
@@ -313,9 +326,13 @@ model_search_calculated_metrics_request.go
 model_search_dashboards_request.go
 model_search_devices_request.go
 model_search_interval_type_line_workflows_request.go
+model_search_line_attributes_200_response_inner.go
+model_search_line_attributes_request.go
 model_search_lines_400_response.go
 model_search_lines_409_response.go
 model_search_lines_500_response.go
+model_search_lines_by_attribute_request.go
+model_search_lines_by_attribute_request_conditions_inner.go
 model_search_machines_request.go
 model_search_maintenance_work_orders_request.go
 model_search_metric_interval_type_mappings_request.go
@@ -342,6 +359,7 @@ model_set_device_request.go
 model_set_factory_request.go
 model_set_interval_type_line_workflows_request.go
 model_set_interval_type_line_workflows_request_workflows_inner.go
+model_set_line_attributes_request.go
 model_set_line_request.go
 model_set_machine_request.go
 model_set_metric_group_labels_request.go
@@ -386,6 +404,7 @@ test/api_alerts_test.go
 test/api_calculated_metrics_test.go
 test/api_dashboards_test.go
 test/api_intervals_test.go
+test/api_line_attributes_test.go
 test/api_machine_groups_test.go
 test/api_maintenance_work_orders_test.go
 test/api_metric_groups_test.go

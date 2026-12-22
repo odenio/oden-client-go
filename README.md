@@ -202,6 +202,13 @@ Class | Method | HTTP request | Description
 *IntervalsAPI* | [**SetIntervalTypeLineWorkflows**](docs/IntervalsAPI.md#setintervaltypelineworkflows) | **Post** /v2/interval_type_line_workflows/set | Set per-line workflows of a custom interval type
 *IntervalsAPI* | [**SetMetricIntervalTypeMapping**](docs/IntervalsAPI.md#setmetricintervaltypemapping) | **Post** /v2/metric_interval_type_mapping/set | Map a metric to a custom interval type
 *IntervalsAPI* | [**UpdateInterval**](docs/IntervalsAPI.md#updateinterval) | **Post** /v2/interval/update | Update an interval
+*LineAttributesAPI* | [**DeleteAttributeType**](docs/LineAttributesAPI.md#deleteattributetype) | **Post** /v2/attribute_type/delete | Delete a line attribute type
+*LineAttributesAPI* | [**DeleteLineAttributes**](docs/LineAttributesAPI.md#deletelineattributes) | **Post** /v2/line_attributes/delete | Remove attribute values from a line
+*LineAttributesAPI* | [**SearchAttributeTypes**](docs/LineAttributesAPI.md#searchattributetypes) | **Post** /v2/attribute_type/search | Search line attribute types
+*LineAttributesAPI* | [**SearchLineAttributes**](docs/LineAttributesAPI.md#searchlineattributes) | **Post** /v2/line_attributes/search | Get the attribute values set on lines
+*LineAttributesAPI* | [**SearchLinesByAttribute**](docs/LineAttributesAPI.md#searchlinesbyattribute) | **Post** /v2/line/search_by_attributes | Find lines by attribute value
+*LineAttributesAPI* | [**SetAttributeType**](docs/LineAttributesAPI.md#setattributetype) | **Post** /v2/attribute_type/set | Create or update a line attribute type
+*LineAttributesAPI* | [**SetLineAttributes**](docs/LineAttributesAPI.md#setlineattributes) | **Post** /v2/line_attributes/set | Set attribute values on a line
 *MachineGroupsAPI* | [**SearchDevices**](docs/MachineGroupsAPI.md#searchdevices) | **Post** /v2/device/search | Search devices
 *MachineGroupsAPI* | [**SearchFactories**](docs/MachineGroupsAPI.md#searchfactories) | **Post** /v2/factory/search | Search factories
 *MachineGroupsAPI* | [**SearchLines**](docs/MachineGroupsAPI.md#searchlines) | **Post** /v2/line/search | Search production lines
@@ -299,6 +306,7 @@ Class | Method | HTTP request | Description
  - [AlertBound](docs/AlertBound.md)
  - [AlertKind](docs/AlertKind.md)
  - [AlertSubscription](docs/AlertSubscription.md)
+ - [AttributeType](docs/AttributeType.md)
  - [BatchMetadata](docs/BatchMetadata.md)
  - [BulkDeleteIntervals200Response](docs/BulkDeleteIntervals200Response.md)
  - [BulkDeleteQualityTestsRequest](docs/BulkDeleteQualityTestsRequest.md)
@@ -325,6 +333,7 @@ Class | Method | HTTP request | Description
  - [DashboardUsergroupsInner](docs/DashboardUsergroupsInner.md)
  - [DashboardVariable](docs/DashboardVariable.md)
  - [DeleteCalculatedMetricRequest](docs/DeleteCalculatedMetricRequest.md)
+ - [DeleteLineAttributesRequest](docs/DeleteLineAttributesRequest.md)
  - [DeleteMetricGroupRequest](docs/DeleteMetricGroupRequest.md)
  - [DeleteMetricIntervalTypeMappingRequest](docs/DeleteMetricIntervalTypeMappingRequest.md)
  - [DeleteMetricsRequest](docs/DeleteMetricsRequest.md)
@@ -348,6 +357,7 @@ Class | Method | HTTP request | Description
  - [IntervalTypeSet](docs/IntervalTypeSet.md)
  - [IntervalTypeWorkflowType](docs/IntervalTypeWorkflowType.md)
  - [Line](docs/Line.md)
+ - [LineAttribute](docs/LineAttribute.md)
  - [Machine](docs/Machine.md)
  - [MaintenanceWorkOrder](docs/MaintenanceWorkOrder.md)
  - [Match](docs/Match.md)
@@ -390,9 +400,13 @@ Class | Method | HTTP request | Description
  - [SearchDashboardsRequest](docs/SearchDashboardsRequest.md)
  - [SearchDevicesRequest](docs/SearchDevicesRequest.md)
  - [SearchIntervalTypeLineWorkflowsRequest](docs/SearchIntervalTypeLineWorkflowsRequest.md)
+ - [SearchLineAttributes200ResponseInner](docs/SearchLineAttributes200ResponseInner.md)
+ - [SearchLineAttributesRequest](docs/SearchLineAttributesRequest.md)
  - [SearchLines400Response](docs/SearchLines400Response.md)
  - [SearchLines409Response](docs/SearchLines409Response.md)
  - [SearchLines500Response](docs/SearchLines500Response.md)
+ - [SearchLinesByAttributeRequest](docs/SearchLinesByAttributeRequest.md)
+ - [SearchLinesByAttributeRequestConditionsInner](docs/SearchLinesByAttributeRequestConditionsInner.md)
  - [SearchMachinesRequest](docs/SearchMachinesRequest.md)
  - [SearchMaintenanceWorkOrdersRequest](docs/SearchMaintenanceWorkOrdersRequest.md)
  - [SearchMetricIntervalTypeMappingsRequest](docs/SearchMetricIntervalTypeMappingsRequest.md)
@@ -419,6 +433,7 @@ Class | Method | HTTP request | Description
  - [SetFactoryRequest](docs/SetFactoryRequest.md)
  - [SetIntervalTypeLineWorkflowsRequest](docs/SetIntervalTypeLineWorkflowsRequest.md)
  - [SetIntervalTypeLineWorkflowsRequestWorkflowsInner](docs/SetIntervalTypeLineWorkflowsRequestWorkflowsInner.md)
+ - [SetLineAttributesRequest](docs/SetLineAttributesRequest.md)
  - [SetLineRequest](docs/SetLineRequest.md)
  - [SetMachineRequest](docs/SetMachineRequest.md)
  - [SetMetricGroupLabelsRequest](docs/SetMetricGroupLabelsRequest.md)
