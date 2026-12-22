@@ -50,6 +50,8 @@ type APIClient struct {
 
 	// API Services
 
+	ActionSchemasAPI *ActionSchemasAPIService
+
 	AlertsAPI *AlertsAPIService
 
 	CalculatedMetricsAPI *CalculatedMetricsAPIService
@@ -109,6 +111,7 @@ func NewAPIClient(cfg *Configuration) *APIClient {
 	c.common.client = c
 
 	// API Services
+	c.ActionSchemasAPI = (*ActionSchemasAPIService)(&c.common)
 	c.AlertsAPI = (*AlertsAPIService)(&c.common)
 	c.CalculatedMetricsAPI = (*CalculatedMetricsAPIService)(&c.common)
 	c.DashboardsAPI = (*DashboardsAPIService)(&c.common)

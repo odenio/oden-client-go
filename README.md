@@ -166,6 +166,11 @@ All URIs are relative to *https://api.oden.app*
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
+*ActionSchemasAPI* | [**DeleteActionSchema**](docs/ActionSchemasAPI.md#deleteactionschema) | **Post** /v2/action_schema/delete | Delete an action schema
+*ActionSchemasAPI* | [**RestoreActionSchemaRevision**](docs/ActionSchemasAPI.md#restoreactionschemarevision) | **Post** /v2/action_schema_revision/restore | Restore an action schema to an earlier revision
+*ActionSchemasAPI* | [**SearchActionSchemaRevisions**](docs/ActionSchemasAPI.md#searchactionschemarevisions) | **Post** /v2/action_schema_revision/search | List an action schema&#39;s revisions
+*ActionSchemasAPI* | [**SearchActionSchemas**](docs/ActionSchemasAPI.md#searchactionschemas) | **Post** /v2/action_schema/search | Search action schemas
+*ActionSchemasAPI* | [**SetActionSchema**](docs/ActionSchemasAPI.md#setactionschema) | **Post** /v2/action_schema/set | Create or update an action schema
 *AlertsAPI* | [**DisableAlert**](docs/AlertsAPI.md#disablealert) | **Post** /v2/alert/disable | Disable a threshold alert
 *AlertsAPI* | [**SearchAlerts**](docs/AlertsAPI.md#searchalerts) | **Post** /v2/alert/search | Search threshold alerts
 *AlertsAPI* | [**SetAlert**](docs/AlertsAPI.md#setalert) | **Post** /v2/alert/set | Create or update a threshold alert
@@ -288,6 +293,8 @@ Class | Method | HTTP request | Description
 
 ## Documentation For Models
 
+ - [ActionSchema](docs/ActionSchema.md)
+ - [ActionSchemaRevision](docs/ActionSchemaRevision.md)
  - [Alert](docs/Alert.md)
  - [AlertBound](docs/AlertBound.md)
  - [AlertKind](docs/AlertKind.md)
@@ -368,6 +375,7 @@ Class | Method | HTTP request | Description
  - [PublishPageRequest](docs/PublishPageRequest.md)
  - [QualitySchema](docs/QualitySchema.md)
  - [QualityTest](docs/QualityTest.md)
+ - [RestoreActionSchemaRevisionRequest](docs/RestoreActionSchemaRevisionRequest.md)
  - [RestoreOqlMacroRevisionRequest](docs/RestoreOqlMacroRevisionRequest.md)
  - [RestorePageRevisionRequest](docs/RestorePageRevisionRequest.md)
  - [RunMetadata](docs/RunMetadata.md)
@@ -401,6 +409,7 @@ Class | Method | HTTP request | Description
  - [SearchScrapYieldRequest](docs/SearchScrapYieldRequest.md)
  - [SearchShiftGroupsRequest](docs/SearchShiftGroupsRequest.md)
  - [SearchWindowedMetricTemplateFunctionsRequest](docs/SearchWindowedMetricTemplateFunctionsRequest.md)
+ - [SetActionSchemaRequest](docs/SetActionSchemaRequest.md)
  - [SetAlertRequest](docs/SetAlertRequest.md)
  - [SetAlertRequestSubscriptions](docs/SetAlertRequestSubscriptions.md)
  - [SetCalculatedMetricRequest](docs/SetCalculatedMetricRequest.md)

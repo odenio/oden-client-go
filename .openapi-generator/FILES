@@ -3,6 +3,7 @@
 .travis.yml
 README.md
 api/openapi.yaml
+api_action_schemas.go
 api_alerts.go
 api_calculated_metrics.go
 api_dashboards.go
@@ -26,6 +27,9 @@ api_turbine.go
 api_windowed_metrics.go
 client.go
 configuration.go
+docs/ActionSchema.md
+docs/ActionSchemaRevision.md
+docs/ActionSchemasAPI.md
 docs/Alert.md
 docs/AlertBound.md
 docs/AlertKind.md
@@ -121,6 +125,7 @@ docs/PublishPageRequest.md
 docs/QualitySchema.md
 docs/QualityTest.md
 docs/QualityTestAPI.md
+docs/RestoreActionSchemaRevisionRequest.md
 docs/RestoreOqlMacroRevisionRequest.md
 docs/RestorePageRevisionRequest.md
 docs/RunMetadata.md
@@ -155,6 +160,7 @@ docs/SearchScrapCodesRequest.md
 docs/SearchScrapYieldRequest.md
 docs/SearchShiftGroupsRequest.md
 docs/SearchWindowedMetricTemplateFunctionsRequest.md
+docs/SetActionSchemaRequest.md
 docs/SetAlertRequest.md
 docs/SetAlertRequestSubscriptions.md
 docs/SetCalculatedMetricRequest.md
@@ -210,6 +216,8 @@ docs/WorkflowMode.md
 git_push.sh
 go.mod
 go.sum
+model_action_schema.go
+model_action_schema_revision.go
 model_alert.go
 model_alert_bound.go
 model_alert_kind.go
@@ -290,6 +298,7 @@ model_product_mapping.go
 model_publish_page_request.go
 model_quality_schema.go
 model_quality_test_.go
+model_restore_action_schema_revision_request.go
 model_restore_oql_macro_revision_request.go
 model_restore_page_revision_request.go
 model_run_metadata.go
@@ -323,6 +332,7 @@ model_search_scrap_codes_request.go
 model_search_scrap_yield_request.go
 model_search_shift_groups_request.go
 model_search_windowed_metric_template_functions_request.go
+model_set_action_schema_request.go
 model_set_alert_request.go
 model_set_alert_request_subscriptions.go
 model_set_calculated_metric_request.go
@@ -371,6 +381,7 @@ model_windowed_metric_source_metrics_inner.go
 model_windowed_metric_template_function.go
 model_workflow_mode.go
 response.go
+test/api_action_schemas_test.go
 test/api_alerts_test.go
 test/api_calculated_metrics_test.go
 test/api_dashboards_test.go
