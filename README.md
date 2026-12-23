@@ -294,6 +294,13 @@ Class | Method | HTTP request | Description
 *TurbineAPI* | [**SearchScheduledQueryTasks**](docs/TurbineAPI.md#searchscheduledquerytasks) | **Post** /v2/scheduled_query_task/search | Search scheduled query executions
 *TurbineAPI* | [**SetOqlGeneratedMetric**](docs/TurbineAPI.md#setoqlgeneratedmetric) | **Post** /v2/oql_generated_metric/set | Create or update an OQL-generated metric
 *TurbineAPI* | [**SetScheduledQuery**](docs/TurbineAPI.md#setscheduledquery) | **Post** /v2/scheduled_query/set | Create or update a scheduled OQL query
+*UsersAPI* | [**CreateFactoryUser**](docs/UsersAPI.md#createfactoryuser) | **Post** /v2/factory_user/create | Create an operator or monitor login for a factory
+*UsersAPI* | [**CreateUser**](docs/UsersAPI.md#createuser) | **Post** /v2/user/create | Create a user and email them an invite
+*UsersAPI* | [**DeleteUser**](docs/UsersAPI.md#deleteuser) | **Post** /v2/user/delete | Delete a user
+*UsersAPI* | [**ResendUserInvite**](docs/UsersAPI.md#resenduserinvite) | **Post** /v2/user_invite/resend | Email a user a new invite
+*UsersAPI* | [**SearchUsers**](docs/UsersAPI.md#searchusers) | **Post** /v2/user/search | Search the users of your organization
+*UsersAPI* | [**UpdateFactoryUser**](docs/UsersAPI.md#updatefactoryuser) | **Post** /v2/factory_user/update | Change the username, password or factory of an operator or monitor login
+*UsersAPI* | [**UpdateUser**](docs/UsersAPI.md#updateuser) | **Post** /v2/user/update | Grant or remove a user&#39;s organization admin status
 *WindowedMetricsAPI* | [**DeleteWindowedMetric**](docs/WindowedMetricsAPI.md#deletewindowedmetric) | **Post** /v2/windowed_metric/delete | Delete a windowed metric
 *WindowedMetricsAPI* | [**SearchWindowedMetricTemplateFunctions**](docs/WindowedMetricsAPI.md#searchwindowedmetrictemplatefunctions) | **Post** /v2/windowed_metric_template_function/search | List windowed metric template functions
 *WindowedMetricsAPI* | [**SearchWindowedMetrics**](docs/WindowedMetricsAPI.md#searchwindowedmetrics) | **Post** /v2/windowed_metric/search | Search windowed metrics on a line
@@ -318,6 +325,8 @@ Class | Method | HTTP request | Description
  - [CloneDashboardRequest](docs/CloneDashboardRequest.md)
  - [CreateDashboardModuleRequest](docs/CreateDashboardModuleRequest.md)
  - [CreateDashboardRequest](docs/CreateDashboardRequest.md)
+ - [CreateFactoryUserRequest](docs/CreateFactoryUserRequest.md)
+ - [CreateUserRequest](docs/CreateUserRequest.md)
  - [CustomMetadata](docs/CustomMetadata.md)
  - [Dashboard](docs/Dashboard.md)
  - [DashboardColumnSpec](docs/DashboardColumnSpec.md)
@@ -341,6 +350,7 @@ Class | Method | HTTP request | Description
  - [DeleteShiftGroup200Response](docs/DeleteShiftGroup200Response.md)
  - [DeleteShiftGroupRequest](docs/DeleteShiftGroupRequest.md)
  - [DeleteStateReasonsRequest](docs/DeleteStateReasonsRequest.md)
+ - [DeleteUser200Response](docs/DeleteUser200Response.md)
  - [Device](docs/Device.md)
  - [DeviceTags](docs/DeviceTags.md)
  - [DeviceTagsDevice](docs/DeviceTagsDevice.md)
@@ -426,6 +436,7 @@ Class | Method | HTTP request | Description
  - [SearchShiftGroupsRequest](docs/SearchShiftGroupsRequest.md)
  - [SearchUnmappedTagsRequest](docs/SearchUnmappedTagsRequest.md)
  - [SearchUnmappedTagsRequestDevicesInner](docs/SearchUnmappedTagsRequestDevicesInner.md)
+ - [SearchUsersRequest](docs/SearchUsersRequest.md)
  - [SearchWindowedMetricTemplateFunctionsRequest](docs/SearchWindowedMetricTemplateFunctionsRequest.md)
  - [SetActionSchemaRequest](docs/SetActionSchemaRequest.md)
  - [SetAlertRequest](docs/SetAlertRequest.md)
@@ -471,7 +482,12 @@ Class | Method | HTTP request | Description
  - [Unit](docs/Unit.md)
  - [UpdateDashboardModuleRequest](docs/UpdateDashboardModuleRequest.md)
  - [UpdateDashboardRequest](docs/UpdateDashboardRequest.md)
+ - [UpdateFactoryUserRequest](docs/UpdateFactoryUserRequest.md)
  - [UpdateStateReasonsRequest](docs/UpdateStateReasonsRequest.md)
+ - [UpdateUserRequest](docs/UpdateUserRequest.md)
+ - [User](docs/User.md)
+ - [UserTeam](docs/UserTeam.md)
+ - [UserType](docs/UserType.md)
  - [WindowedMetric](docs/WindowedMetric.md)
  - [WindowedMetricSourceMetricsInner](docs/WindowedMetricSourceMetricsInner.md)
  - [WindowedMetricTemplateFunction](docs/WindowedMetricTemplateFunction.md)

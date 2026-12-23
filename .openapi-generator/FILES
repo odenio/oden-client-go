@@ -25,6 +25,7 @@ api_shifts.go
 api_states.go
 api_targets.go
 api_turbine.go
+api_users.go
 api_windowed_metrics.go
 client.go
 configuration.go
@@ -48,6 +49,8 @@ docs/CalculatedMetricsAPI.md
 docs/CloneDashboardRequest.md
 docs/CreateDashboardModuleRequest.md
 docs/CreateDashboardRequest.md
+docs/CreateFactoryUserRequest.md
+docs/CreateUserRequest.md
 docs/CustomMetadata.md
 docs/Dashboard.md
 docs/DashboardColumnSpec.md
@@ -72,6 +75,7 @@ docs/DeleteMetricsRequest.md
 docs/DeleteShiftGroup200Response.md
 docs/DeleteShiftGroupRequest.md
 docs/DeleteStateReasonsRequest.md
+docs/DeleteUser200Response.md
 docs/Device.md
 docs/DeviceTags.md
 docs/DeviceTagsDevice.md
@@ -171,6 +175,7 @@ docs/SearchScrapYieldRequest.md
 docs/SearchShiftGroupsRequest.md
 docs/SearchUnmappedTagsRequest.md
 docs/SearchUnmappedTagsRequestDevicesInner.md
+docs/SearchUsersRequest.md
 docs/SearchWindowedMetricTemplateFunctionsRequest.md
 docs/SetActionSchemaRequest.md
 docs/SetAlertRequest.md
@@ -220,7 +225,13 @@ docs/TurbineAPI.md
 docs/Unit.md
 docs/UpdateDashboardModuleRequest.md
 docs/UpdateDashboardRequest.md
+docs/UpdateFactoryUserRequest.md
 docs/UpdateStateReasonsRequest.md
+docs/UpdateUserRequest.md
+docs/User.md
+docs/UserTeam.md
+docs/UserType.md
+docs/UsersAPI.md
 docs/WindowedMetric.md
 docs/WindowedMetricSourceMetricsInner.md
 docs/WindowedMetricTemplateFunction.md
@@ -246,6 +257,8 @@ model_calculated_metric.go
 model_clone_dashboard_request.go
 model_create_dashboard_module_request.go
 model_create_dashboard_request.go
+model_create_factory_user_request.go
+model_create_user_request.go
 model_custom_metadata.go
 model_dashboard.go
 model_dashboard_column_spec.go
@@ -269,6 +282,7 @@ model_delete_metrics_request.go
 model_delete_shift_group_200_response.go
 model_delete_shift_group_request.go
 model_delete_state_reasons_request.go
+model_delete_user_200_response.go
 model_device.go
 model_device_tags.go
 model_device_tags_device.go
@@ -354,6 +368,7 @@ model_search_scrap_yield_request.go
 model_search_shift_groups_request.go
 model_search_unmapped_tags_request.go
 model_search_unmapped_tags_request_devices_inner.go
+model_search_users_request.go
 model_search_windowed_metric_template_functions_request.go
 model_set_action_schema_request.go
 model_set_alert_request.go
@@ -399,7 +414,12 @@ model_target.go
 model_unit.go
 model_update_dashboard_module_request.go
 model_update_dashboard_request.go
+model_update_factory_user_request.go
 model_update_state_reasons_request.go
+model_update_user_request.go
+model_user.go
+model_user_team.go
+model_user_type.go
 model_windowed_metric.go
 model_windowed_metric_source_metrics_inner.go
 model_windowed_metric_template_function.go
@@ -427,5 +447,6 @@ test/api_shifts_test.go
 test/api_states_test.go
 test/api_targets_test.go
 test/api_turbine_test.go
+test/api_users_test.go
 test/api_windowed_metrics_test.go
 utils.go

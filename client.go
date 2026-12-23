@@ -94,6 +94,8 @@ type APIClient struct {
 
 	TurbineAPI *TurbineAPIService
 
+	UsersAPI *UsersAPIService
+
 	WindowedMetricsAPI *WindowedMetricsAPIService
 }
 
@@ -135,6 +137,7 @@ func NewAPIClient(cfg *Configuration) *APIClient {
 	c.StatesAPI = (*StatesAPIService)(&c.common)
 	c.TargetsAPI = (*TargetsAPIService)(&c.common)
 	c.TurbineAPI = (*TurbineAPIService)(&c.common)
+	c.UsersAPI = (*UsersAPIService)(&c.common)
 	c.WindowedMetricsAPI = (*WindowedMetricsAPIService)(&c.common)
 
 	return c
