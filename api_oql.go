@@ -42,8 +42,9 @@ func (r ApiDeleteOqlMacroRequest) Execute() (*OQLMacro, *http.Response, error) {
 DeleteOqlMacro Delete an OQL macro
 
 Deletes a macro by `id` (required) and returns it as it was before deletion.
-Page Builder components, dashboards and scheduled queries that reference the
-macro stop working. The revision history is kept, and
+A macro that is still in use, for example by a page, an app, a scheduled query
+or an OQL-generated metric, is not deleted: the call returns a 412 that says
+what uses it. Remove those uses first. The revision history is kept, and
 `search_oql_macro_revisions` still lists it. Deleting an already deleted
 macro, or another organization's macro, is a 404.
 
@@ -163,6 +164,17 @@ func (a *OQLAPIService) DeleteOqlMacroExecute(r ApiDeleteOqlMacroRequest) (*OQLM
 			return localVarReturnValue, localVarHTTPResponse, newErr
 		}
 		if localVarHTTPResponse.StatusCode == 404 {
+			var v GenericError
+			err = a.client.decode(&v, localVarBody, localVarHTTPResponse.Header.Get("Content-Type"))
+			if err != nil {
+				newErr.error = err.Error()
+				return localVarReturnValue, localVarHTTPResponse, newErr
+			}
+					newErr.error = formatErrorMessage(localVarHTTPResponse.Status, &v)
+					newErr.model = v
+			return localVarReturnValue, localVarHTTPResponse, newErr
+		}
+		if localVarHTTPResponse.StatusCode == 412 {
 			var v GenericError
 			err = a.client.decode(&v, localVarBody, localVarHTTPResponse.Header.Get("Content-Type"))
 			if err != nil {
